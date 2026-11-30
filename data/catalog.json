@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:10:11+09:00",
+ "updated": "2026-12-01T07:45:00+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -1563,6 +1563,14 @@
      "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
     }
    ]
   },
@@ -3991,6 +3999,14 @@
      "venue": "別府ビーコンプラザ（大分県）",
      "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
     }
    ]
   },
@@ -27625,6 +27641,14 @@
      "venue": "YUMORI ONSEN HOSTEL（福島市土湯温泉町）（福島県）",
      "source_url": "https://www.arafudo.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
     }
    ]
   },
@@ -34198,6 +34222,14 @@
      "venue": "長崎市民会館（長崎県）",
      "source_url": "https://www.fmnagasaki.co.jp/concert/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-04",
+     "title": "Brewin' Groove Festival",
+     "kind": "フェス",
+     "venue": "立川ステージガーデン（東京都）",
+     "source_url": "https://brewingroove.com",
+     "confidence": "high"
     }
    ]
   },
@@ -40230,6 +40262,71 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "キャノーズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
+    }
+   ]
+  },
+  "Youth of Roots": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
+    }
+   ]
+  },
+  "D.W.ニコルズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
+    }
+   ]
+  },
+  "Summer Eye": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-04",
+     "title": "Brewin' Groove Festival",
+     "kind": "フェス",
+     "venue": "立川ステージガーデン（東京都）",
+     "source_url": "https://brewingroove.com",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DJやついいちろう": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-04",
+     "title": "Brewin' Groove Festival",
+     "kind": "フェス",
+     "venue": "立川ステージガーデン（東京都）",
+     "source_url": "https://brewingroove.com",
      "confidence": "high"
     }
    ]
