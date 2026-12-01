@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:45:00+09:00",
+ "updated": "2026-12-01T20:06:45+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -1084,7 +1084,9 @@
    ]
   },
   "04 Limited Sazabys": {
-   "aliases": [],
+   "aliases": [
+    "フォーリミ"
+   ],
    "events": [
     {
      "date": "2026-12-04",
@@ -1367,6 +1369,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ（千葉）",
      "source_url": "https://festival-life.com/168983",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
      "confidence": "high"
     },
     {
@@ -3993,20 +4003,20 @@
      "confidence": "high"
     },
     {
-     "date": "2027-05-22",
-     "title": "電撃BEPPU",
-     "kind": "フェス",
-     "venue": "別府ビーコンプラザ（大分県）",
-     "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
-     "confidence": "high"
-    },
-    {
      "date": "2027-04-09",
      "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
      "kind": "フェス",
      "venue": "ふもとっぱら（静岡県）",
      "source_url": "https://festival-life.com/169924",
      "confidence": "low"
+    },
+    {
+     "date": "2027-05-22",
+     "title": "電撃BEPPU",
+     "kind": "フェス",
+     "venue": "別府ビーコンプラザ（大分県）",
+     "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
+     "confidence": "high"
     }
    ]
   },
@@ -4178,7 +4188,9 @@
    ]
   },
   "ヤバイTシャツ屋さん": {
-   "aliases": [],
+   "aliases": [
+    "ヤバT"
+   ],
    "events": [
     {
      "date": "2026-12-12",
@@ -9304,6 +9316,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -12926,6 +12946,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -14950,6 +14978,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -14962,6 +14998,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -14976,6 +15020,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -14989,6 +15041,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15001,6 +15061,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     },
     {
@@ -15023,6 +15091,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15035,6 +15111,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15049,6 +15133,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15061,6 +15153,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15088,6 +15188,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15100,6 +15208,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15114,6 +15230,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15126,6 +15250,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15140,6 +15272,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15152,6 +15292,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15166,6 +15314,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15178,6 +15334,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15192,6 +15356,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15204,6 +15376,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15218,6 +15398,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15230,6 +15418,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15244,6 +15440,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15256,6 +15460,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15270,6 +15482,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15282,6 +15502,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -15296,6 +15524,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15309,6 +15545,14 @@
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -15321,6 +15565,14 @@
      "kind": "フェス",
      "venue": "沖縄市 コザ ミュージックタウンほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "high"
     }
    ]
@@ -17986,6 +18238,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19180,6 +19440,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19193,6 +19461,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19206,6 +19482,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19219,6 +19503,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19232,6 +19524,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19245,6 +19545,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19258,6 +19566,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19271,6 +19587,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19284,6 +19608,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19297,6 +19629,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19310,6 +19650,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19333,6 +19681,14 @@
      "confidence": "low"
     },
     {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
      "kind": "フェス",
@@ -19352,6 +19708,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19365,6 +19729,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19378,6 +19750,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19391,6 +19771,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19404,6 +19792,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19417,6 +19813,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19430,6 +19834,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19443,6 +19855,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19456,6 +19876,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19469,6 +19897,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19482,6 +19918,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19495,6 +19939,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "Music Lane Festival Okinawa（1/24）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -19508,6 +19960,14 @@
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-23",
+     "title": "Music Lane Festival Okinawa（1/23）",
+     "kind": "フェス",
+     "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
+     "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
     }
    ]
   },
@@ -23894,6 +24354,14 @@
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
     }
    ]
   },
@@ -23906,6 +24374,14 @@
      "kind": "フェス",
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
      "confidence": "high"
     }
    ]
@@ -23920,6 +24396,14 @@
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
     }
    ]
   },
@@ -23932,6 +24416,14 @@
      "kind": "フェス",
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
      "confidence": "high"
     }
    ]
@@ -23946,6 +24438,14 @@
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
     }
    ]
   },
@@ -23958,6 +24458,14 @@
      "kind": "フェス",
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
      "confidence": "high"
     }
    ]
@@ -23972,6 +24480,14 @@
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
     }
    ]
   },
@@ -23984,6 +24500,14 @@
      "kind": "フェス",
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://news.mynavi.jp/article/20260926-5025747/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
      "confidence": "high"
     }
    ]
@@ -40327,6 +40851,461 @@
      "kind": "フェス",
      "venue": "立川ステージガーデン（東京都）",
      "source_url": "https://brewingroove.com",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Alex Paterson": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "flows 2026",
+     "kind": "フェス",
+     "venue": "恵比寿 ザ・ガーデンホール（東京都）",
+     "source_url": "https://flows-jp.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "なかみぞーン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Revia": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "女声合唱団マザーズとひなこ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ぱんじょはん": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KABUKI age": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "稲田中学校吹奏楽部": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中野島中学校合唱部": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "音のシャワー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "和太鼓 青富士": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "New Lily Ensemble": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "箏アンサンブル・いとのね": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "きらら弦楽合奏団": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Ensemble le fleuve": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "AYAケンハモチーム49": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "じんかる": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ウクレレ1910": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "のぼりとウクレレアンサンブル": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ほくほくアンサンブル": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TORIOセレンディピティ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "quechwa": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "たま音楽祭",
+     "kind": "フェス",
+     "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MoJo": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "つるの剛士": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "出口たかし": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "吉田達彦": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "吉田仁美": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "伊勢大貴": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "鎌田章吾": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Sister MAYO☆": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "サイキックラバー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-20",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/20）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "YUTA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "イマジンズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "宮内タカユキ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-21",
+     "title": "超英雄祭 ALL HEROES LIVE & SHOW 2027（1/21）",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://natalie.mu/eiga/news/698052",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DADADA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-20",
+     "title": "浮現祭 EMERGE FEST 2027（出演日未発表）",
+     "kind": "フェス",
+     "venue": "台中・清水鰲峰山運動公園（台湾）",
+     "source_url": "https://natalie.mu/music/news/696450",
+     "confidence": "low"
+    }
+   ]
+  },
+  "はっとり（マカロニえんぴつ）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "TOKYO GUITAR JAMBOREE 九州場所",
+     "kind": "フェス",
+     "venue": "福岡国際センター（福岡県）",
+     "source_url": "https://fmfukuoka.co.jp/lp/fukuokaguitarjamboree/",
      "confidence": "high"
     }
    ]
