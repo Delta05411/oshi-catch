@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:06:45+09:00",
+ "updated": "2026-12-02T07:10:35+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -42,107 +42,6 @@
   "Aimer"
  ],
  "events": [
-  {
-   "artist": "9mm Parabellum Bullet",
-   "date": "2026-12-01",
-   "title": "THE SUN ALSO RISES vol.422 (F.A.D 30th Anniversary)",
-   "kind": "対バン",
-   "venue": "F.A.D YOKOHAMA（神奈川）",
-   "with": "フルカワユタカ",
-   "sale_info": "9mmとしてではなく菅原卓郎（Vo）のソロ出演（w/ フルカワユタカ）。開場18:30/開演19:00、ADV 4,000円",
-   "sales": [
-    {
-     "label": "e+先着",
-     "start": "2026-10-04",
-     "note": "10:00〜"
-    }
-   ],
-   "source_url": "https://9mm.jp/live.php",
-   "confidence": "high",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4596780001-P0030001"
-  },
-  {
-   "artist": "coldrain",
-   "date": "2026-12-01",
-   "title": "OPTIMIZE = OPTDEMISE JAPAN TOUR 2026",
-   "kind": "ワンマン",
-   "venue": "なんばHatch（大阪）",
-   "sale_info": "スタンディング6,800円（税込・別途ドリンク代）／開場18:00／開演19:00 公式でSOLD OUT表示",
-   "source_url": "https://coldrain.jp/blogs/live",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "先着一般発売",
-     "start": "2026-08-29",
-     "end": "2026-11-28",
-     "url": "https://eplus.jp/sf/detail/0289920001-P0030230P021001?P1=0175",
-     "note": "e+上は予定枚数終了"
-    }
-   ],
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/0289920001-P0030230P021001?P1=0175"
-  },
-  {
-   "artist": "あいみょん",
-   "date": "2026-12-01",
-   "title": "AIMYON 10th anniversary LIVE 2026「、、、」IN 日本武道館",
-   "kind": "ワンマン",
-   "venue": "日本武道館（東京）",
-   "source_url": "https://realsound.jp/2026/07/post-2462631.html",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "AIM会員先行 1次(抽選・指定席)",
-     "start": "2026-07-18",
-     "end": "2026-08-03",
-     "url": "https://www.aimyong.net/feature/tententen_budokan",
-     "note": "開始12:00 締切23:59"
-    },
-    {
-     "label": "AIM会員先行 2次(抽選・サイド/バック席)",
-     "start": "2026-08-08",
-     "end": "2026-08-17",
-     "url": "https://www.aimyong.net/feature/tententen_budokan",
-     "note": "開始12:00 締切23:59"
-    },
-    {
-     "label": "ローチケ先行",
-     "start": "2026-08-21",
-     "end": "2026-08-31",
-     "url": "https://www.aimyong.net/feature/tententen_budokan",
-     "note": "開始12:00 締切23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-10-03",
-     "url": "https://www.aimyong.net/feature/tententen_budokan",
-     "note": "終了日の記載なし。11/30・12/1共通 開始10:00"
-    }
-   ]
-  },
-  {
-   "artist": "ハルカミライ",
-   "date": "2026-12-01",
-   "title": "39degreesとハルカミライの2マン vol.3 - O-Crest 23周年祝い -",
-   "kind": "対バン",
-   "venue": "Spotify O-Crest（東京）",
-   "with": "39degrees",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4619170001-P0030001P021001",
-   "sale_info": "開場18:15／開演19:00",
-   "sales": [
-    {
-     "label": "抽選プレオーダー",
-     "start": "2026-11-01",
-     "end": "2026-11-08",
-     "url": "https://eplus.jp/sf/detail/4619170001-P0030001P021001",
-     "note": "開始20:00・締切23:59"
-    }
-   ],
-   "source_url": "https://www.harukamirai.com/schedule/detail/1369",
-   "confidence": "high"
-  },
   {
    "artist": "10-FEET",
    "date": "2026-12-02",
@@ -3661,6 +3560,41 @@
    "ticket_url": "https://jfes.go.link/aLwaS"
   },
   {
+   "artist": "Mrs. GREEN APPLE",
+   "date": "2026-12-29",
+   "title": "Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS” ディレイビューイング＆ストリーミング配信（12/20 ぴあアリーナMM公演・FC会員限定）",
+   "kind": "その他",
+   "venue": "全国の映画館／ストリーミング配信",
+   "ticket_name": "公式（Ringo Jam 会員向け受付）",
+   "ticket_url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
+   "sale_info": "18:00開始。映画館 5,500円／ストリーミング 5,000円（税込）。FC「Ringo Jam」会員が対象（映画館は非会員の同行可）",
+   "sales": [
+    {
+     "label": "映画館 1次先行",
+     "start": "2026-11-27",
+     "end": "2026-11-29",
+     "url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
+     "note": "11/27 20:00〜11/29 23:59"
+    },
+    {
+     "label": "映画館 2次先行",
+     "start": "2026-12-18",
+     "end": "2026-12-21",
+     "url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
+     "note": "12/18 16:00〜12/21 23:59"
+    },
+    {
+     "label": "ストリーミング視聴チケット",
+     "start": "2026-12-02",
+     "end": "2026-12-30",
+     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows_streaming",
+     "note": "12/2 21:00〜12/30 15:00"
+    }
+   ],
+   "source_url": "https://mrsgreenapple.com/news/detail/23408",
+   "confidence": "high"
+  },
+  {
    "artist": "SiM",
    "date": "2026-12-29",
    "title": "COUNTDOWN JAPAN 26/27（12/29）",
@@ -3796,41 +3730,6 @@
      "note": "抽選・手数料あり"
     }
    ]
-  },
-  {
-   "artist": "Mrs. GREEN APPLE",
-   "date": "2026-12-29",
-   "title": "Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS” ディレイビューイング＆ストリーミング配信（12/20 ぴあアリーナMM公演・FC会員限定）",
-   "kind": "その他",
-   "venue": "全国の映画館／ストリーミング配信",
-   "ticket_name": "公式（Ringo Jam 会員向け受付）",
-   "ticket_url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
-   "sale_info": "18:00開始。映画館 5,500円／ストリーミング 5,000円（税込）。FC「Ringo Jam」会員が対象（映画館は非会員の同行可）",
-   "sales": [
-    {
-     "label": "映画館 1次先行",
-     "start": "2026-11-27",
-     "end": "2026-11-29",
-     "url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
-     "note": "11/27 20:00〜11/29 23:59"
-    },
-    {
-     "label": "映画館 2次先行",
-     "start": "2026-12-18",
-     "end": "2026-12-21",
-     "url": "https://mrsgreenapple.com/feature/5383ff8297717039ff64771b6e79c8be",
-     "note": "12/18 16:00〜12/21 23:59"
-    },
-    {
-     "label": "ストリーミング視聴チケット",
-     "start": "2026-12-02",
-     "end": "2026-12-30",
-     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows_streaming",
-     "note": "12/2 21:00〜12/30 15:00"
-    }
-   ],
-   "source_url": "https://mrsgreenapple.com/news/detail/23408",
-   "confidence": "high"
   },
   {
    "artist": "ROTTENGRAFFTY",
@@ -5567,15 +5466,6 @@
    "confidence": "high"
   },
   {
-   "artist": "SiM",
-   "date": "2027-01-25",
-   "title": "SiM HOOMAN AFTER ALL World Tour",
-   "kind": "その他",
-   "venue": "O2 Institute2 Birmingham（英国・バーミンガム）",
-   "source_url": "https://www.livenation.com/artist/K8vZ917Q067/sim-events",
-   "confidence": "high"
-  },
-  {
    "artist": "RADWIMPS",
    "date": "2027-01-25",
    "title": "GLAY TAKURO、RADWIMPS 山口智史「RESONANCE 音楽と科学で鳴らす未来（Music × Science）」（武田祐介・山口智史 出演）",
@@ -5589,11 +5479,31 @@
     {
      "label": "最速オフィシャル先行（抽選）",
      "start": "2026-11-20",
+     "end": "2026-12-08",
      "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786",
-     "note": "11/20 15:00開始。締切日・一般発売日は未掲載"
+     "note": "11/20 15:00開始"
+    },
+    {
+     "label": "Club BBL会員先行",
+     "start": "2026-12-19",
+     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
+    },
+    {
+     "label": "一般発売",
+     "start": "2026-12-26",
+     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
     }
    ],
    "source_url": "https://radwimps.jp/news/16705/",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-01-25",
+   "title": "SiM HOOMAN AFTER ALL World Tour",
+   "kind": "その他",
+   "venue": "O2 Institute2 Birmingham（英国・バーミンガム）",
+   "source_url": "https://www.livenation.com/artist/K8vZ917Q067/sim-events",
    "confidence": "high"
   },
   {
@@ -5622,6 +5532,38 @@
     }
    ],
    "source_url": "https://www.gip-web.co.jp/schedule/detail/8686",
+   "confidence": "high"
+  },
+  {
+   "artist": "RADWIMPS",
+   "date": "2027-01-26",
+   "title": "GLAY TAKURO、RADWIMPS 山口智史「RESONANCE 音楽と科学で鳴らす未来（Music × Science）」（武田祐介・山口智史 出演）",
+   "kind": "イベント",
+   "venue": "ビルボードライブ横浜（神奈川）",
+   "with": "GLAY TAKURO / GLAY HISASHI / GLAY JIRO / 村山☆潤 ほか（ボーカリストは後日発表）",
+   "ticket_name": "Billboard Live",
+   "ticket_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786",
+   "sale_info": "1日2回公演。1st 開場16:30/開演17:30、2nd 開場19:30/開演20:30。料金は未掲載。申込みは2名まで。RADWIMPS としての公演ではなくメンバー（武田祐介・山口智史）の出演",
+   "sales": [
+    {
+     "label": "最速オフィシャル先行（抽選）",
+     "start": "2026-11-20",
+     "end": "2026-12-08",
+     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786",
+     "note": "11/20 15:00開始"
+    },
+    {
+     "label": "Club BBL会員先行",
+     "start": "2026-12-19",
+     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
+    },
+    {
+     "label": "一般発売",
+     "start": "2026-12-26",
+     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786"
+    }
+   ],
+   "source_url": "https://radwimps.jp/news/16705/",
    "confidence": "high"
   },
   {
@@ -5654,27 +5596,6 @@
    "source_url": "https://wienners.net/news/f1d235cf-3f27-4afc-955b-22057d41073c",
    "confidence": "high",
    "with": "花冷え。"
-  },
-  {
-   "artist": "RADWIMPS",
-   "date": "2027-01-26",
-   "title": "GLAY TAKURO、RADWIMPS 山口智史「RESONANCE 音楽と科学で鳴らす未来（Music × Science）」（武田祐介・山口智史 出演）",
-   "kind": "イベント",
-   "venue": "ビルボードライブ横浜（神奈川）",
-   "with": "GLAY TAKURO / GLAY HISASHI / GLAY JIRO / 村山☆潤 ほか（ボーカリストは後日発表）",
-   "ticket_name": "Billboard Live",
-   "ticket_url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786",
-   "sale_info": "1日2回公演。1st 開場16:30/開演17:30、2nd 開場19:30/開演20:30。料金は未掲載。申込みは2名まで。RADWIMPS としての公演ではなくメンバー（武田祐介・山口智史）の出演",
-   "sales": [
-    {
-     "label": "最速オフィシャル先行（抽選）",
-     "start": "2026-11-20",
-     "url": "https://www.billboard-live.com/yokohama/show?event_id=ev-21786",
-     "note": "11/20 15:00開始。締切日・一般発売日は未掲載"
-    }
-   ],
-   "source_url": "https://radwimps.jp/news/16705/",
-   "confidence": "high"
   },
   {
    "artist": "斎藤宏介",
@@ -5911,26 +5832,6 @@
    "sale_info": "沖縄2days公演（1/30・31）"
   },
   {
-   "artist": "ブランデー戦記",
-   "date": "2027-01-31",
-   "title": "ROCK or LIVE！-ロックお笑い部-ひめじスペシャル",
-   "kind": "イベント",
-   "venue": "大和工業アリーナ姫路（兵庫県）",
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/rockorlive-himeji/",
-   "sale_info": "開場12:50／開演14:00。1/31出演：Hump Back、ブランデー戦記、BLUE ENCOUNT、カゲヤマ、ドンデコルテ、ヤ―レンズ ほか（e+掲載）",
-   "source_url": "https://brandysenki.com/live",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "一般発売（ぴあ）",
-     "end": "2027-01-21",
-     "url": "https://w.pia.jp/t/rockorlive-himeji/",
-     "note": "販売終了は 1/21 23:59。開始日は掲載なし。先行（姫路市民特別先行・ロックお笑い部先行・プレリザーブ・2次プレリザーブ）は全て受付終了"
-    }
-   ]
-  },
-  {
    "artist": "ハルカミライ",
    "date": "2027-01-31",
    "title": "The Ravens LIVE TOUR「共鳴夜光」",
@@ -5951,6 +5852,26 @@
    ],
    "source_url": "https://www.harukamirai.com/schedule/detail/1374",
    "confidence": "high"
+  },
+  {
+   "artist": "ブランデー戦記",
+   "date": "2027-01-31",
+   "title": "ROCK or LIVE！-ロックお笑い部-ひめじスペシャル",
+   "kind": "イベント",
+   "venue": "大和工業アリーナ姫路（兵庫県）",
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/rockorlive-himeji/",
+   "sale_info": "開場12:50／開演14:00。1/31出演：Hump Back、ブランデー戦記、BLUE ENCOUNT、カゲヤマ、ドンデコルテ、ヤ―レンズ ほか（e+掲載）",
+   "source_url": "https://brandysenki.com/live",
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "一般発売（ぴあ）",
+     "end": "2027-01-21",
+     "url": "https://w.pia.jp/t/rockorlive-himeji/",
+     "note": "販売終了は 1/21 23:59。開始日は掲載なし。先行（姫路市民特別先行・ロックお笑い部先行・プレリザーブ・2次プレリザーブ）は全て受付終了"
+    }
+   ]
   },
   {
    "artist": "SiM",
@@ -6137,6 +6058,47 @@
    ]
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-05",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "10-FEET",
    "date": "2027-02-06",
    "title": "MAN WITH A MISSION LIVE TOUR「The Circus」",
@@ -6293,6 +6255,47 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    }
+   ]
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-06",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "17:00回アフタートークあり。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
     }
    ]
   },
@@ -6464,6 +6467,47 @@
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-07",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "low",
+   "sale_info": "日程表の読み取りに不確かさあり。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "SHANK",
    "date": "2027-02-08",
    "title": "SLOW SHANK TOUR 2027",
@@ -6566,6 +6610,47 @@
    "sale_info": "開場18:00/開演19:00、5,500円(+1drink)"
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-09",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "low",
+   "sale_info": "日程表の読み取りに不確かさあり。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "Novelbright",
    "date": "2027-02-10",
    "title": "竹中雄大 DIVA TOUR 2027-2028（竹中雄大 ソロ）",
@@ -6646,6 +6731,47 @@
    "venue": "De Casino（ベルギー・シント＝ニクラース）",
    "source_url": "https://www.livenation.com/artist/K8vZ917Q067/sim-events",
    "confidence": "high"
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-10",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "14:00回アフタートークにブラザートム登壇。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
   },
   {
    "artist": "10-FEET",
@@ -6771,6 +6897,47 @@
    "confidence": "high"
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-11",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "ヤバイTシャツ屋さん",
    "date": "2027-02-11",
    "title": "HEY-SMITH \"ALL OVER JAPAN TOUR\"",
@@ -6788,6 +6955,47 @@
    "source_url": "https://www.vdl.lu/fr/agenda/sim",
    "confidence": "high",
    "sale_info": "19:00〜。35.6ユーロ"
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-12",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
   },
   {
    "artist": "HEY-SMITH",
@@ -6889,6 +7097,47 @@
    ]
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-13",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "17:00回アフタートークあり。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "ヤバイTシャツ屋さん",
    "date": "2027-02-13",
    "title": "HEY-SMITH \"ALL OVER JAPAN TOUR\"",
@@ -6975,6 +7224,47 @@
     }
    ],
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-14",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 東京公演（東京千秋楽）",
+   "venue": "日本青年館ホール（東京都）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -7131,6 +7421,47 @@
    "sale_info": "開場18:15／開演19:00。5,500円（+1ドリンク）"
   },
   {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-17",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 大阪公演",
+   "venue": "COOL JAPAN PARK OSAKA WWホール（大阪府）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
    "artist": "HEY-SMITH",
    "date": "2027-02-18",
    "title": "HEY-SMITH 20th ANNIVERSARY『ALL OVER JAPAN TOUR』",
@@ -7160,6 +7491,88 @@
      "start": "2026-04-03",
      "end": "2026-04-12",
      "url": "https://eplus.jp/heysmith_AOJ47tour/"
+    }
+   ]
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-18",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 大阪公演",
+   "venue": "COOL JAPAN PARK OSAKA WWホール（大阪府）",
+   "confidence": "high",
+   "sale_info": "14:00回アフタートークあり。全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
+    }
+   ]
+  },
+  {
+   "artist": "ブラザートム",
+   "kind": "その他",
+   "with": "真風涼帆 ほか",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット",
+   "ticket_url": "https://eplus.jp/ladyduke2027/",
+   "source_url": "https://ladyduke2027.com/schedule.html",
+   "date": "2027-02-19",
+   "title": "舞台『LadyDuke』～シャルル・ペロー「青ひげ」より～ 大阪公演（大千秋楽）",
+   "venue": "COOL JAPAN PARK OSAKA WWホール（大阪府）",
+   "confidence": "high",
+   "sale_info": "全席指定 最前列16,000円・SS14,000円・S12,000円・A10,000円（税込）。ブラザートム出演（公式サイト brotom.jp 掲載）。全回出演かは未記載",
+   "sales": [
+    {
+     "label": "公式HP先行（抽選）",
+     "start": "2026-11-21",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/ladyduke2027-official/",
+     "note": "結果 12/4 18:00"
+    },
+    {
+     "label": "プレイガイド最速先行（抽選）",
+     "start": "2026-11-30",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "イープラス。結果 12/10 18:00"
+    },
+    {
+     "label": "プレイガイド先行（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/ladyduke2027/",
+     "note": "e+・ぴあ・ローチケ。結果 12/16 18:00"
+    },
+    {
+     "label": "一般販売（先着）",
+     "start": "2026-12-19",
+     "url": "https://eplus.jp/ladyduke2027/"
     }
    ]
   },
@@ -7493,6 +7906,35 @@
    "confidence": "high"
   },
   {
+   "artist": "ROTTENGRAFFTY",
+   "date": "2027-02-23",
+   "title": "The Ravens LIVE TOUR 共鳴夜光",
+   "kind": "対バン",
+   "venue": "DRUM LOGOS（福岡）",
+   "with": "The Ravens、Hump Back",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/theravens/",
+   "sale_info": "開場17:00／開演18:00。料金は確認できず",
+   "sales": [
+    {
+     "label": "オフィシャル先行（抽選）",
+     "start": "2026-10-31",
+     "end": "2026-11-10",
+     "url": "https://eplus.jp/theravens/",
+     "note": "12:00〜23:59。受付終了"
+    },
+    {
+     "label": "オフィシャル2次先行（抽選）",
+     "start": "2026-11-27",
+     "end": "2026-12-01",
+     "url": "https://eplus.jp/theravens/",
+     "note": "11/27 12:00〜12/1 23:59"
+    }
+   ],
+   "source_url": "https://rotten-g.com/live/detail/1289",
+   "confidence": "high"
+  },
+  {
    "artist": "SHANK",
    "date": "2027-02-23",
    "title": "SLOW SHANK TOUR 2027",
@@ -7529,35 +7971,6 @@
    "source_url": "https://www.shankofficial.com/news/5b8f5c05-b171-4f8a-a64a-ff112b1affdc",
    "confidence": "high",
    "ticket_url": "https://eplus.jp/slowshank2027/"
-  },
-  {
-   "artist": "ROTTENGRAFFTY",
-   "date": "2027-02-23",
-   "title": "The Ravens LIVE TOUR 共鳴夜光",
-   "kind": "対バン",
-   "venue": "DRUM LOGOS（福岡）",
-   "with": "The Ravens、Hump Back",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/theravens/",
-   "sale_info": "開場17:00／開演18:00。料金は確認できず",
-   "sales": [
-    {
-     "label": "オフィシャル先行（抽選）",
-     "start": "2026-10-31",
-     "end": "2026-11-10",
-     "url": "https://eplus.jp/theravens/",
-     "note": "12:00〜23:59。受付終了"
-    },
-    {
-     "label": "オフィシャル2次先行（抽選）",
-     "start": "2026-11-27",
-     "end": "2026-12-01",
-     "url": "https://eplus.jp/theravens/",
-     "note": "11/27 12:00〜12/1 23:59"
-    }
-   ],
-   "source_url": "https://rotten-g.com/live/detail/1289",
-   "confidence": "high"
   },
   {
    "date": "2027-02-23",
@@ -8555,6 +8968,27 @@
    ]
   },
   {
+   "artist": "Wienners",
+   "date": "2027-03-13",
+   "title": "RUMBLE×JAG 2027（3/13）",
+   "kind": "フェス",
+   "venue": "Aichi Sky Expo 展示ホールA（愛知）",
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
+   "sale_info": "第5弾（2026-11-26発表）で出演決定。日割りで3/13（土）。開場10:00／開演11:00。1日券11,000円／2日券20,000円（グッズ付きは+2,000円）。一般発売日は公式に記載なし",
+   "sales": [
+    {
+     "label": "オフィシャル6次先行",
+     "start": "2026-11-26",
+     "end": "2026-12-06",
+     "url": "https://w.pia.jp/t/rumble-jag2027/",
+     "note": "11/26 18:00〜12/6 23:59。1日券11,000円／1日券グッズ付き13,000円／2日券20,000円／2日券グッズ付き22,000円。URLは公式チケットページ記載の転記（w.pia.jp の本文は未読）"
+    }
+   ],
+   "source_url": "https://rumble-jag.jp/",
+   "confidence": "high"
+  },
+  {
    "artist": "あいみょん",
    "date": "2027-03-13",
    "title": "AIMYON TOUR 2027",
@@ -8601,83 +9035,6 @@
    "confidence": "high"
   },
   {
-   "artist": "Wienners",
-   "date": "2027-03-13",
-   "title": "RUMBLE×JAG 2027（3/13）",
-   "kind": "フェス",
-   "venue": "Aichi Sky Expo 展示ホールA（愛知）",
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
-   "sale_info": "第5弾（2026-11-26発表）で出演決定。日割りで3/13（土）。開場10:00／開演11:00。1日券11,000円／2日券20,000円（グッズ付きは+2,000円）。一般発売日は公式に記載なし",
-   "sales": [
-    {
-     "label": "オフィシャル6次先行",
-     "start": "2026-11-26",
-     "end": "2026-12-06",
-     "url": "https://w.pia.jp/t/rumble-jag2027/",
-     "note": "11/26 18:00〜12/6 23:59。1日券11,000円／1日券グッズ付き13,000円／2日券20,000円／2日券グッズ付き22,000円。URLは公式チケットページ記載の転記（w.pia.jp の本文は未読）"
-    }
-   ],
-   "source_url": "https://rumble-jag.jp/",
-   "confidence": "high"
-  },
-  {
-   "artist": "ROTTENGRAFFTY",
-   "date": "2027-03-14",
-   "title": "RUMBLE×JAG 2027愛知（3/13・14のどちらか。出演日未定）",
-   "kind": "フェス",
-   "venue": "AICHI SKY EXPO 展示ホールA〜D（愛知）",
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
-   "sale_info": "出演日は3/14（日）で確定（11/26 日割り発表）。開場10:00／開演11:00。出演日は3/14（第5弾発表 11/26 時点の日割り）",
-   "sales": [
-    {
-     "label": "5次先行",
-     "start": "2026-11-05",
-     "end": "2026-11-23",
-     "url": "https://w.pia.jp/t/rumble-jag2027/",
-     "note": "11/5 18:00〜11/23 23:59"
-    },
-    {
-     "label": "オフィシャル6次先行",
-     "start": "2026-11-26",
-     "end": "2026-12-06",
-     "url": "https://w.pia.jp/t/rumble-jag2027/",
-     "note": "11/26 18:00〜12/6 23:59。1日券の受付開始（全券種）"
-    }
-   ],
-   "source_url": "https://rotten-g.com/live/detail/1286",
-   "confidence": "high"
-  },
-  {
-   "artist": "ヤバイTシャツ屋さん",
-   "date": "2027-03-14",
-   "title": "RUMBLE×JAG 2027（3/13・14のどちらか。出演日未定）",
-   "kind": "フェス",
-   "venue": "AICHI SKY EXPO（愛知）",
-   "source_url": "https://yabaitshirtsyasan.com/live/299649/",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "オフィシャル5次先行",
-     "start": "2026-11-05",
-     "end": "2026-11-23",
-     "url": "https://w.pia.jp/t/rumble-jag2027/",
-     "note": "11/5 18:00〜11/23 23:59。2日券・2日券グッズ付きのみ"
-    },
-    {
-     "label": "オフィシャル6次先行",
-     "start": "2026-11-26",
-     "end": "2026-12-06",
-     "url": "https://w.pia.jp/t/rumble-jag2027/",
-     "note": "11/26 18:00〜12/6 23:59。1日券の受付開始（全券種）"
-    }
-   ],
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
-   "sale_info": "出演日は3/14（日）で確定（11/26 日割り発表）。開場10:00／開演11:00。出演日は3/14（第5弾発表 11/26 時点の日割り）"
-  },
-  {
    "artist": "HEY-SMITH",
    "date": "2027-03-14",
    "title": "HEY-SMITH 20th ANNIVERSARY『ALL OVER JAPAN TOUR』",
@@ -8709,6 +9066,34 @@
      "url": "https://eplus.jp/heysmith_AOJ47tour/"
     }
    ]
+  },
+  {
+   "artist": "ROTTENGRAFFTY",
+   "date": "2027-03-14",
+   "title": "RUMBLE×JAG 2027愛知（3/13・14のどちらか。出演日未定）",
+   "kind": "フェス",
+   "venue": "AICHI SKY EXPO 展示ホールA〜D（愛知）",
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
+   "sale_info": "出演日は3/14（日）で確定（11/26 日割り発表）。開場10:00／開演11:00。出演日は3/14（第5弾発表 11/26 時点の日割り）",
+   "sales": [
+    {
+     "label": "5次先行",
+     "start": "2026-11-05",
+     "end": "2026-11-23",
+     "url": "https://w.pia.jp/t/rumble-jag2027/",
+     "note": "11/5 18:00〜11/23 23:59"
+    },
+    {
+     "label": "オフィシャル6次先行",
+     "start": "2026-11-26",
+     "end": "2026-12-06",
+     "url": "https://w.pia.jp/t/rumble-jag2027/",
+     "note": "11/26 18:00〜12/6 23:59。1日券の受付開始（全券種）"
+    }
+   ],
+   "source_url": "https://rotten-g.com/live/detail/1286",
+   "confidence": "high"
   },
   {
    "artist": "SHANK",
@@ -8756,6 +9141,34 @@
     }
    ],
    "sale_info": "開場15:30／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+  },
+  {
+   "artist": "ヤバイTシャツ屋さん",
+   "date": "2027-03-14",
+   "title": "RUMBLE×JAG 2027（3/13・14のどちらか。出演日未定）",
+   "kind": "フェス",
+   "venue": "AICHI SKY EXPO（愛知）",
+   "source_url": "https://yabaitshirtsyasan.com/live/299649/",
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "オフィシャル5次先行",
+     "start": "2026-11-05",
+     "end": "2026-11-23",
+     "url": "https://w.pia.jp/t/rumble-jag2027/",
+     "note": "11/5 18:00〜11/23 23:59。2日券・2日券グッズ付きのみ"
+    },
+    {
+     "label": "オフィシャル6次先行",
+     "start": "2026-11-26",
+     "end": "2026-12-06",
+     "url": "https://w.pia.jp/t/rumble-jag2027/",
+     "note": "11/26 18:00〜12/6 23:59。1日券の受付開始（全券種）"
+    }
+   ],
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/rumble-jag2027/",
+   "sale_info": "出演日は3/14（日）で確定（11/26 日割り発表）。開場10:00／開演11:00。出演日は3/14（第5弾発表 11/26 時点の日割り）"
   },
   {
    "artist": "10-FEET",
@@ -8945,6 +9358,28 @@
    "confidence": "low"
   },
   {
+   "artist": "9mm Parabellum Bullet",
+   "date": "2027-03-20",
+   "title": "mudy on the 昨晩「The Golden TOUR」",
+   "kind": "対バン",
+   "venue": "伏見JAMMIN'（愛知）",
+   "with": "mudy on the 昨晩",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sakuban/",
+   "sale_info": "5,000円／開場18:00 開演18:30",
+   "sales": [
+    {
+     "label": "オフィシャル先行",
+     "start": "2026-11-28",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sakuban/",
+     "note": "11/28 21:00〜12/13 23:59"
+    }
+   ],
+   "source_url": "https://9mm.jp/live.php",
+   "confidence": "high"
+  },
+  {
    "artist": "Fear, and Loathing in Las Vegas",
    "date": "2027-03-20",
    "title": "MEGA VEGAS 2027（3/20）",
@@ -9036,6 +9471,29 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-03-20",
+   "title": "2027 大港開唱 MEGAPORT FESTIVAL（出演日未定）",
+   "kind": "フェス",
+   "venue": "駁二芸術特区（台湾・高雄）",
+   "ticket_url": "https://megaportfest.com/ja/",
+   "sale_info": "3/20・21の2日間開催。出演日は未発表。一般販売は12/9 12:00〜（現地時間・報道による）",
+   "sales": [
+    {
+     "label": "大港人優先販売",
+     "start": "2026-12-08",
+     "note": "12:00〜（現地時間）。事前登録制"
+    },
+    {
+     "label": "一般販売",
+     "start": "2026-12-09",
+     "note": "12:00〜（現地時間）"
+    }
+   ],
+   "source_url": "https://www.mirrormedia.mg/external/setn_1941659",
+   "confidence": "low"
+  },
+  {
    "artist": "あいみょん",
    "date": "2027-03-20",
    "title": "AIMYON TOUR 2027",
@@ -9089,63 +9547,6 @@
    ]
   },
   {
-   "artist": "SiM",
-   "date": "2027-03-20",
-   "title": "2027 大港開唱 MEGAPORT FESTIVAL（出演日未定）",
-   "kind": "フェス",
-   "venue": "駁二芸術特区（台湾・高雄）",
-   "ticket_url": "https://megaportfest.com/ja/",
-   "sale_info": "3/20・21の2日間開催。出演日は未発表。一般販売は12/9 12:00〜（現地時間・報道による）",
-   "sales": [
-    {
-     "label": "大港人優先販売",
-     "start": "2026-12-08",
-     "note": "12:00〜（現地時間）。事前登録制"
-    },
-    {
-     "label": "一般販売",
-     "start": "2026-12-09",
-     "note": "12:00〜（現地時間）"
-    }
-   ],
-   "source_url": "https://www.mirrormedia.mg/external/setn_1941659",
-   "confidence": "low"
-  },
-  {
-   "artist": "9mm Parabellum Bullet",
-   "date": "2027-03-20",
-   "title": "mudy on the 昨晩「The Golden TOUR」",
-   "kind": "対バン",
-   "venue": "伏見JAMMIN'（愛知）",
-   "with": "mudy on the 昨晩",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sakuban/",
-   "sale_info": "5,000円／開場18:00 開演18:30",
-   "sales": [
-    {
-     "label": "オフィシャル先行",
-     "start": "2026-11-28",
-     "end": "2026-12-13",
-     "url": "https://eplus.jp/sakuban/",
-     "note": "11/28 21:00〜12/13 23:59"
-    }
-   ],
-   "source_url": "https://9mm.jp/live.php",
-   "confidence": "high"
-  },
-  {
-   "artist": "coldrain",
-   "date": "2027-03-21",
-   "title": "MEGA VEGAS 2027（3/20・21のどちらか。出演日未発表）",
-   "kind": "フェス",
-   "venue": "神戸ワールド記念ホール（兵庫）",
-   "ticket_name": "イープラス",
-   "ticket_url": "http://eplus.jp/falilv/",
-   "sale_info": "開場10:30／開演12:00。1DAY 11,500円、2DAY 22,000円、VIP 1DAY 28,000円（税込・自由席）。出演日は3/21で確定（公式の日割り発表 2026-11-29確認）",
-   "source_url": "https://megavegas.jp/",
-   "confidence": "high"
-  },
-  {
    "artist": "Fear, and Loathing in Las Vegas",
    "date": "2027-03-21",
    "title": "MEGA VEGAS 2027（3/21）",
@@ -9185,6 +9586,18 @@
     }
    ],
    "source_url": "https://lasvegas-jp.com/live/9290",
+   "confidence": "high"
+  },
+  {
+   "artist": "coldrain",
+   "date": "2027-03-21",
+   "title": "MEGA VEGAS 2027（3/20・21のどちらか。出演日未発表）",
+   "kind": "フェス",
+   "venue": "神戸ワールド記念ホール（兵庫）",
+   "ticket_name": "イープラス",
+   "ticket_url": "http://eplus.jp/falilv/",
+   "sale_info": "開場10:30／開演12:00。1DAY 11,500円、2DAY 22,000円、VIP 1DAY 28,000円（税込・自由席）。出演日は3/21で確定（公式の日割り発表 2026-11-29確認）",
+   "source_url": "https://megavegas.jp/",
    "confidence": "high"
   },
   {
@@ -9250,6 +9663,25 @@
    "artist": "Mrs. GREEN APPLE"
   },
   {
+   "date": "2027-03-24",
+   "title": "Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”（11/19延期の振替公演）",
+   "kind": "ワンマン",
+   "venue": "長野市若里多目的スポーツアリーナ ビッグハット（長野）",
+   "sale_info": "開場17:00／開演18:00。2026-11-19公演の振替。手持ちの電子チケットがそのまま有効",
+   "sales": [
+    {
+     "label": "払い戻し受付（チケプラ公式チケットトレードへの出品）",
+     "start": "2026-12-08",
+     "end": "2026-12-21",
+     "url": "https://mrsgreenapple.com/news/detail/23448",
+     "note": "12/8 12:00〜12/21 11:59。新規の購入申し込みは不可"
+    }
+   ],
+   "source_url": "https://mrsgreenapple.com/news/detail/23448",
+   "confidence": "high",
+   "artist": "Mrs. GREEN APPLE"
+  },
+  {
    "artist": "ハルカミライ",
    "date": "2027-03-24",
    "title": "大燦成!!",
@@ -9270,25 +9702,6 @@
    ],
    "source_url": "https://www.harukamirai.com/schedule/detail/1375",
    "confidence": "high"
-  },
-  {
-   "date": "2027-03-24",
-   "title": "Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”（11/19延期の振替公演）",
-   "kind": "ワンマン",
-   "venue": "長野市若里多目的スポーツアリーナ ビッグハット（長野）",
-   "sale_info": "開場17:00／開演18:00。2026-11-19公演の振替。手持ちの電子チケットがそのまま有効",
-   "sales": [
-    {
-     "label": "払い戻し受付（チケプラ公式チケットトレードへの出品）",
-     "start": "2026-12-08",
-     "end": "2026-12-21",
-     "url": "https://mrsgreenapple.com/news/detail/23448",
-     "note": "12/8 12:00〜12/21 11:59。新規の購入申し込みは不可"
-    }
-   ],
-   "source_url": "https://mrsgreenapple.com/news/detail/23448",
-   "confidence": "high",
-   "artist": "Mrs. GREEN APPLE"
   },
   {
    "artist": "HEY-SMITH",
@@ -9462,6 +9875,23 @@
    "confidence": "high"
   },
   {
+   "artist": "coldrain",
+   "date": "2027-03-31",
+   "title": "TOHOKU / 47 TOUR 2027",
+   "kind": "ワンマン",
+   "venue": "盛岡CLUB CHANGE WAVE（岩手）",
+   "with": "ゲスト：KOTORI",
+   "sales": [
+    {
+     "label": "オフィシャル先行",
+     "start": "2026-11-29",
+     "note": "20:00開始。締切は未確認"
+    }
+   ],
+   "source_url": "https://www.thefirsttimes.jp/news/0000928029/",
+   "confidence": "high"
+  },
+  {
    "artist": "あいみょん",
    "date": "2027-03-31",
    "title": "AIMYON TOUR 2027",
@@ -9486,23 +9916,6 @@
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
     }
    ]
-  },
-  {
-   "artist": "coldrain",
-   "date": "2027-03-31",
-   "title": "TOHOKU / 47 TOUR 2027",
-   "kind": "ワンマン",
-   "venue": "盛岡CLUB CHANGE WAVE（岩手）",
-   "with": "ゲスト：KOTORI",
-   "sales": [
-    {
-     "label": "オフィシャル先行",
-     "start": "2026-11-29",
-     "note": "20:00開始。締切は未確認"
-    }
-   ],
-   "source_url": "https://www.thefirsttimes.jp/news/0000928029/",
-   "confidence": "high"
   },
   {
    "artist": "10-FEET",
@@ -9551,19 +9964,6 @@
    "sale_info": "開場17:30／開演18:30。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
-   "artist": "久石譲",
-   "date": "2027-04-02",
-   "title": "Hisaishi conducts Hisaishi（アイスランド交響楽団）",
-   "kind": "ワンマン",
-   "venue": "Harpa Eldborg（アイスランド・レイキャビク）",
-   "with": "アイスランド交響楽団",
-   "ticket_name": "Harpa / tix.is",
-   "ticket_url": "https://checkout.tix.is/en/harpa/buyingflow/tickets/21779/116839/",
-   "sale_info": "19:30開演。会場公式ページで確認（年の記載が無く、曜日と検索結果から2027年と判断）。久石譲公式の2027年一覧には未掲載",
-   "source_url": "https://www.harpa.is/en/events/21779",
-   "confidence": "low"
-  },
-  {
    "artist": "coldrain",
    "date": "2027-04-02",
    "title": "TOHOKU / 47 TOUR 2027",
@@ -9579,6 +9979,19 @@
    ],
    "source_url": "https://www.thefirsttimes.jp/news/0000928029/",
    "confidence": "high"
+  },
+  {
+   "artist": "久石譲",
+   "date": "2027-04-02",
+   "title": "Hisaishi conducts Hisaishi（アイスランド交響楽団）",
+   "kind": "ワンマン",
+   "venue": "Harpa Eldborg（アイスランド・レイキャビク）",
+   "with": "アイスランド交響楽団",
+   "ticket_name": "Harpa / tix.is",
+   "ticket_url": "https://checkout.tix.is/en/harpa/buyingflow/tickets/21779/116839/",
+   "sale_info": "19:30開演。会場公式ページで確認（年の記載が無く、曜日と検索結果から2027年と判断）。久石譲公式の2027年一覧には未掲載",
+   "source_url": "https://www.harpa.is/en/events/21779",
+   "confidence": "low"
   },
   {
    "artist": "HEY-SMITH",
@@ -9846,6 +10259,25 @@
    "ticket_name": "ローソンチケット"
   },
   {
+   "artist": "a flood of circle",
+   "date": "2027-04-17",
+   "title": "I ROCKS 2027（4/16〜18のいずれか。出演日未発表）",
+   "kind": "フェス",
+   "venue": "メガネのイタガキ文化ホール伊勢崎（群馬）",
+   "sale_info": "LACCO TOWER 主催。第1弾（2026-11-30発表）で出演決定。出演日は未発表のため、仮に中日の4/17で登録",
+   "sales": [
+    {
+     "label": "最速先行",
+     "start": "2026-11-29",
+     "end": "2026-12-13",
+     "url": "https://irocks-credit.stores.jp/",
+     "note": "11/29 20:00〜12/13 23:59"
+    }
+   ],
+   "source_url": "https://festival-life.com/169906",
+   "confidence": "low"
+  },
+  {
    "artist": "あいみょん",
    "date": "2027-04-17",
    "title": "AIMYON TOUR 2027",
@@ -9870,25 +10302,6 @@
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
     }
    ]
-  },
-  {
-   "artist": "a flood of circle",
-   "date": "2027-04-17",
-   "title": "I ROCKS 2027（4/16〜18のいずれか。出演日未発表）",
-   "kind": "フェス",
-   "venue": "メガネのイタガキ文化ホール伊勢崎（群馬）",
-   "sale_info": "LACCO TOWER 主催。第1弾（2026-11-30発表）で出演決定。出演日は未発表のため、仮に中日の4/17で登録",
-   "sales": [
-    {
-     "label": "最速先行",
-     "start": "2026-11-29",
-     "end": "2026-12-13",
-     "url": "https://irocks-credit.stores.jp/",
-     "note": "11/29 20:00〜12/13 23:59"
-    }
-   ],
-   "source_url": "https://festival-life.com/169906",
-   "confidence": "low"
   },
   {
    "artist": "Novelbright",
@@ -13091,7 +13504,7 @@
     "Kevin McHugh"
    ],
    "source_url": "https://festival-life.com/169140",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "image": "https://montreuxjazzfestival.jp/assets/ogp.jpg",
    "lineup_days": {
     "2026-12-03": [
@@ -13181,7 +13594,7 @@
      "note": "10/22 12:00〜。締切の記載なし"
     }
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "ticket_name": "チケットぴあ・イープラス",
    "ticket_url": "https://w.pia.jp/t/torirockfes2026/",
    "venue": "豊洲PIT",
@@ -13244,7 +13657,7 @@
     "橋本徹 from FREE SOUL WAVE",
     "オカモトレイジ（OKAMOTO'S）"
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter",
    "official_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
    "lineup_days": {
@@ -13356,7 +13769,7 @@
     "Dragon Ash",
     "長崎龍踊り"
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "lineup_days": {
     "2026-12-05": [
      "SHANK",
@@ -13987,7 +14400,9 @@
     "寿理",
     "楓子",
     "広島県警察音楽隊",
-    "FAVE PARK"
+    "FAVE PARK",
+    "flute arisa",
+    "AYUKA"
    ],
    "source_url": "https://eplus.jp/hiroshima-continew/",
    "lineup_days": {
@@ -14015,7 +14430,7 @@
      "SPL∞ASH"
     ]
    },
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "venue": "広島グリーンアリーナ 大アリーナ",
    "official_url": "https://www.hiroshima-continew.com/",
    "ticket_name": "イープラス",
@@ -14150,7 +14565,7 @@
    "pref": "沖縄県",
    "status": "unknown",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-02",
    "official_url": "https://www.city.ginowan.lg.jp/kanko_bunka_sports/bunka_geijutsu/10956.html",
    "venue": "宜野湾市民会館 前広場 特設ステージ",
    "note": "12/5 13:00開演。出演者の募集は終了。出演者は公式に未掲載（2026-11-22確認）",
@@ -14201,7 +14616,7 @@
      "note": "18:00〜。イープラスのみ"
     }
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "ticket_name": "イープラス／チケットぴあ／ローチケ",
    "ticket_url": "https://eplus.jp/thepianoera2026/",
    "note": "追加出演者・日程会場の変更なし。両日 開場15:00／開演16:00。Antonio Loureiro New Trio は Antonio Loureiro×石若駿×Marty Holoubek。公式お知らせ：11/7 注釈付き2日通し券（1階1〜5列目前方両サイド）を若干数販売、11/19 タイムスケジュール発表。"
@@ -19236,7 +19651,7 @@
    "end": "2026-12-13",
    "pref": "岩手県",
    "status": "unknown",
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-02",
    "source_url": "https://www.ragnet.co.jp/rock-festival",
    "venue": "CLUB CHANGE WAVE／the five morioka",
    "official_url": "https://college-of-rock.themedia.jp/",
@@ -19639,55 +20054,6 @@
    "lineup_checked": "2026-11-15"
   },
   {
-   "name": "TRUST NIGHT 2026（大阪）",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "pref": "大阪府",
-   "status": "lineup",
-   "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-   "venue": "BIGCAT",
-   "note": "12/1 17:30開演（16:30開場）BIGCAT。出演7組で追加なし。イープラス受付は全て終了",
-   "lineup": [
-    "May Forth",
-    "かずき山盛り",
-    "KUZIRA",
-    "カネヨリマサル",
-    "ENTH",
-    "Maki",
-    "Greedy (Welcome Act)"
-   ],
-   "ticket_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-   "ticket_name": "イープラス",
-   "sales": [
-    {
-     "label": "先着 一般発売",
-     "start": "2026-11-09",
-     "end": "2026-11-28",
-     "url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "note": "開始 00:00／締切 18:00／予定枚数終了の表示"
-    },
-    {
-     "label": "先着 一般発売（1回目）",
-     "start": "2026-09-05",
-     "end": "2026-11-08",
-     "url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "note": "9/5 10:00〜11/8 23:59"
-    }
-   ],
-   "lineup_checked": "2026-11-30",
-   "lineup_days": {
-    "2026-12-01": [
-     "May Forth",
-     "かずき山盛り",
-     "KUZIRA",
-     "カネヨリマサル",
-     "ENTH",
-     "Maki",
-     "Greedy (Welcome Act)"
-    ]
-   }
-  },
-  {
    "name": "TRUST NIGHT 2026（名古屋）",
    "start": "2026-12-27",
    "end": "2026-12-27",
@@ -19744,7 +20110,7 @@
     "かせきさいだぁ",
     "原島\"ど真ん中\"宙芳"
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "image": "https://image.jimcdn.com/app/cms/image/transf/none/path/s146d75318b4d7b9d/image/i99ce7626279fe54b/version/1596771719/image.jpg",
    "ticket_name": "ローソンチケット",
    "ticket_url": "https://l-tike.com/avalanche/",
@@ -20453,10 +20819,20 @@
     "SHO",
     "NERUBEATS Friends",
     "ずーいち＆jaqoo",
-    "やけのはら"
+    "やけのはら",
+    "七尾旅人",
+    "DJ SION",
+    "DJオショウ（餓鬼レンジャー）",
+    "DJ珍盤亭娯楽師匠",
+    "ナタカトキオ",
+    "橘高校",
+    "DJ YU-TA a.k.a 菩薩beats",
+    "晴覚",
+    "MC 神 & DJ KISSME",
+    "HAZE & DJ Isie"
    ],
    "source_url": "https://sumidablockfes.com/",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "venue": "隅田公園そよ風ひろば",
    "official_url": "https://sumidablockfes.com/",
    "image": "https://sumidablockfes.com/ogp.png",
@@ -22292,7 +22668,7 @@
    "image": "https://www.nagasakistadiumcity.com/wp-content/themes/stadiumcity/images/no-image2.webp"
   },
   {
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "name": "Orange Station Live 2026",
    "start": "2026-12-03",
    "end": "2026-12-03",
@@ -22380,7 +22756,7 @@
    }
   },
   {
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-02",
    "name": "Aoi Crossing Parade 2026 supported by GIGGS by Eggs",
    "start": "2026-12-05",
    "end": "2026-12-05",
@@ -22504,7 +22880,7 @@
    ]
   },
   {
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-02",
    "name": "GRAND GREEN HOLIDAY × FM COCOLO WITH HEART FES.",
    "start": "2026-12-05",
    "end": "2026-12-06",
@@ -23242,7 +23618,7 @@
    "note": "＆マスコットはオープニングアクト。開場16:30/開演17:00。チケットは LivePocket で後日発表"
   },
   {
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-02",
    "name": "SHANGRI-LA IDOL FEST 2026",
    "start": "2026-12-06",
    "end": "2026-12-06",
@@ -23775,7 +24151,7 @@
    "ticket_url": "https://eplus.jp/nyp_108spirits/"
   },
   {
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-02",
    "name": "徳島カウントダウン2027",
    "start": "2026-12-31",
    "end": "2026-12-31",
@@ -24986,6 +25362,33 @@
    "source_url": "https://fes.ragnet.co.jp/rock-festival/8",
    "status": "unknown",
    "lineup_checked": "2026-11-30"
+  },
+  {
+   "name": "MET JAZZ TOKYO 2027",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "pref": "東京都",
+   "venue": "NHKホール、LINE CUBE SHIBUYA ほか（渋谷）",
+   "status": "lineup",
+   "lineup": [
+    "渡辺貞夫",
+    "WONK",
+    "isles",
+    "Snarky Puppy"
+   ],
+   "lineup_checked": "2026-12-02",
+   "note": "出演者は発表の一部（約15組とされる。ナタリー記事見出しより。本文は未読）",
+   "source_url": "https://natalie.mu/music/news/700253"
+  },
+  {
+   "name": "チャグロック 2027",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "pref": "岩手県",
+   "venue": "滝沢市（2027年の会場は未確認）",
+   "status": "unknown",
+   "note": "第1弾出演者は12/21に発表予定（ナタリー記事の要約より）",
+   "source_url": "https://natalie.mu/music/news/700536"
   }
  ],
  "artist_links": {
@@ -25453,13 +25856,13 @@
  "artist_status": {
   "Hi-STANDARD": {
    "state": "no_events",
-   "checked": "2026-11-30T07:15:02+09:00",
-   "news_checked": "2026-11-30T07:15:02+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "Mrs. GREEN APPLE": {
    "state": "ok",
-   "checked": "2026-11-30T07:15:02+09:00",
-   "news_checked": "2026-11-30T07:15:02+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "back number": {
    "state": "ok",
@@ -25473,7 +25876,7 @@
   },
   "ELLEGARDEN": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "note": "10/23名古屋は延期（振替日程は調整中・未発表）",
    "news_checked": "2026-11-08T07:07:00+09:00"
   },
@@ -25489,17 +25892,17 @@
   },
   "HEY-SMITH": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "news_checked": "2026-11-08T07:07:00+09:00"
   },
   "マキシマム ザ ホルモン": {
    "state": "ok",
-   "checked": "2026-11-30T07:15:02+09:00",
-   "news_checked": "2026-11-30T07:15:02+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "サンボマスター": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "news_checked": "2026-11-10T07:12:00+09:00"
   },
   "あいみょん": {
@@ -25535,8 +25938,8 @@
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-11-29T20:11:51+09:00",
-   "news_checked": "2026-11-29T20:11:51+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "a flood of circle": {
    "state": "ok",
@@ -25555,13 +25958,13 @@
   },
   "TenTwenty": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "news_checked": "2026-11-11T20:12:00+09:00"
   },
   "Wienners": {
    "state": "ok",
-   "checked": "2026-11-29T20:11:51+09:00",
-   "news_checked": "2026-11-29T20:11:51+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "ハルカミライ": {
    "state": "ok",
@@ -25570,7 +25973,7 @@
   },
   "UNISON SQUARE GARDEN": {
    "state": "no_events",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "note": "2026-04-27に活動休止を発表。最終公演は2026-07-15。再開の発表なし",
    "news_checked": "2026-11-08T07:07:00+09:00"
   },
@@ -25586,7 +25989,7 @@
   },
   "斎藤宏介": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "news_checked": "2026-11-10T07:12:00+09:00"
   },
   "BUMP OF CHICKEN": {
@@ -25611,7 +26014,7 @@
   },
   "福山雅治": {
    "state": "ok",
-   "checked": "2026-12-01T20:06:45+09:00",
+   "checked": "2026-12-02T07:10:35+09:00",
    "news_checked": "2026-11-13T07:07:45+09:00"
   },
   "竹内まりや": {
@@ -25636,13 +26039,13 @@
   },
   "Bro.KORN": {
    "state": "ok",
-   "checked": "2026-11-29T20:11:51+09:00",
-   "news_checked": "2026-11-29T20:11:51+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "ブラザートム": {
    "state": "ok",
-   "checked": "2026-11-29T20:11:51+09:00",
-   "news_checked": "2026-11-29T20:11:51+09:00"
+   "checked": "2026-12-02T07:10:35+09:00",
+   "news_checked": "2026-12-02T07:10:35+09:00"
   },
   "Aimer": {
    "state": "ok",
