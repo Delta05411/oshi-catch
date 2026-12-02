@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:06:45+09:00",
+ "updated": "2026-12-02T20:16:38+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -467,7 +467,9 @@
    ]
   },
   "10-FEET": {
-   "aliases": [],
+   "aliases": [
+    "テンフィート"
+   ],
    "events": [
     {
      "date": "2026-12-06",
@@ -579,14 +581,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-05",
      "title": "BLAZE UP NAGASAKI",
      "kind": "フェス",
@@ -692,14 +686,6 @@
   "KUZIRA": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-04",
      "title": "TORI ROCK FESTIVAL（12/4）",
@@ -1916,7 +1902,9 @@
    ]
   },
   "9mm Parabellum Bullet": {
-   "aliases": [],
+   "aliases": [
+    "9mm"
+   ],
    "events": [
     {
      "date": "2026-12-26",
@@ -3115,14 +3103,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-05",
      "title": "TORI ROCK FESTIVAL（12/5）",
      "kind": "フェス",
@@ -3371,14 +3351,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-05",
      "title": "下北沢にて",
      "kind": "フェス",
@@ -3485,6 +3457,14 @@
      "kind": "フェス",
      "venue": "Zepp Sapporo（北海道）",
      "source_url": "https://spice.eplus.jp/articles/350746",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "LIVE DI:GA JUDGEMENT 2026（12/31）",
+     "kind": "フェス",
+     "venue": "渋谷CLUB QUATTRO / TAKE OFF 7（東京都）",
+     "source_url": "https://livedigajudgement.net/2026/",
      "confidence": "high"
     }
    ]
@@ -4024,14 +4004,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-27",
      "title": "TRUST NIGHT 2026（名古屋）",
      "kind": "フェス",
@@ -4493,7 +4465,9 @@
    ]
   },
   "キュウソネコカミ": {
-   "aliases": [],
+   "aliases": [
+    "キュウソ"
+   ],
    "events": [
     {
      "date": "2026-12-06",
@@ -7565,7 +7539,9 @@
    ]
   },
   "Base Ball Bear": {
-   "aliases": [],
+   "aliases": [
+    "ベボベ"
+   ],
    "events": [
     {
      "date": "2026-12-31",
@@ -7625,14 +7601,6 @@
   "カネヨリマサル": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-06",
      "title": "スペースシャワー列伝 25th ANNIVERSARY 渋谷大演会 ～一志相伝の宴～",
@@ -21687,19 +21655,6 @@
     }
    ]
   },
-  "Greedy (Welcome Act)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-01",
-     "title": "TRUST NIGHT 2026（大阪）",
-     "kind": "フェス",
-     "venue": "BIGCAT（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/1999020001-P0030014",
-     "confidence": "high"
-    }
-   ]
-  },
   "Some Life": {
    "aliases": [],
    "events": [
@@ -28065,7 +28020,9 @@
    ]
   },
   "悪魔の沼": {
-   "aliases": [],
+   "aliases": [
+    "Akuma No Numa"
+   ],
    "events": [
     {
      "date": "2027-07-16",
@@ -35965,7 +35922,9 @@
    ]
   },
   "SAKANAMON": {
-   "aliases": [],
+   "aliases": [
+    "サカナモン"
+   ],
    "events": [
     {
      "date": "2027-02-20",
@@ -37173,7 +37132,9 @@
    ]
   },
   "Hilcrhyme": {
-   "aliases": [],
+   "aliases": [
+    "ヒルクライム"
+   ],
    "events": [
     {
      "date": "2027-01-10",
@@ -41306,6 +41267,258 @@
      "kind": "フェス",
      "venue": "福岡国際センター（福岡県）",
      "source_url": "https://fmfukuoka.co.jp/lp/fukuokaguitarjamboree/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OCCA B2B Sunju Hargun": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-07-16",
+     "title": "rural 2027（7/16〜7/19のいずれか）",
+     "kind": "フェス",
+     "venue": "nowhere CAMP（沼尻高原・猪苗代町）（福島県）",
+     "source_url": "https://nme-jp.com/news/174518/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Stanislav Tolkachev – Hybrid set": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-07-16",
+     "title": "rural 2027（7/16〜7/19のいずれか）",
+     "kind": "フェス",
+     "venue": "nowhere CAMP（沼尻高原・猪苗代町）（福島県）",
+     "source_url": "https://nme-jp.com/news/174518/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "EKD y LOS CHANGARAS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DYNAMITE FRIDAY 7th BAND": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "NACHOS DE PESCADO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DELTRO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "GO JEAN PAUL とドコゾノダレゾ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MEXICAN CLUB BAND": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ARMENIO DJ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "藤井悟 aka SATOL.F": {
+   "aliases": [
+    "SATOL.F"
+   ],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "YONESUKE-SYSTEM": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
+     "kind": "フェス",
+     "venue": "新宿MARZ（東京都）",
+     "source_url": "https://livepocket.jp/e/jjvok",
+     "confidence": "high"
+    }
+   ]
+  },
+  "AARON": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "のんぴー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "けんじ (from 19ジューク)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MIZUHO (ex ZONE)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TOMOKA (ex ZONE)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "岡友美": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-10",
+     "title": "YAMATO spirit フェス（1/10）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    }
+   ]
+  },
+  "隅田美保": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "YAMATO spirit フェス（1/9）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-10",
+     "title": "YAMATO spirit フェス（1/10）",
+     "kind": "フェス",
+     "venue": "鹿屋市文化会館（鹿児島県）",
+     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
      "confidence": "high"
     }
    ]
