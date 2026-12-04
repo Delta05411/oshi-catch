@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:14:59+09:00",
+ "updated": "2026-12-05T07:06:38+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -42,97 +42,6 @@
   "Aimer"
  ],
  "events": [
-  {
-   "artist": "04 Limited Sazabys",
-   "date": "2026-12-04",
-   "title": "TORI ROCK FESTIVAL'26（12/4・5のどちらか）",
-   "kind": "フェス",
-   "venue": "豊洲PIT（東京）",
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/torirockfes2026/",
-   "sale_info": "出演日は12/4（金）で確定。開場17:00／開演18:00、1日目券 前売6,500円／出演日は12/4で確定（公式）",
-   "source_url": "https://www.04limitedsazabys.com/schedule",
-   "confidence": "high"
-  },
-  {
-   "artist": "10-FEET",
-   "date": "2026-12-04",
-   "title": "FUSE 20th Anniversary",
-   "kind": "その他",
-   "venue": "小倉FUSE（福岡県）",
-   "source_url": "https://10-feet.kyoto/contents/1120792",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "一般発売",
-     "start": "2026-10-21",
-     "url": "https://eplus.jp/sf/detail/4621450001-P0030001",
-     "note": "12:00発売。開場18:15／開演19:00"
-    }
-   ]
-  },
-  {
-   "artist": "THE ALFEE",
-   "date": "2026-12-04",
-   "title": "THE ALFEE Autumn Celebration 2026 Moonlight Rhapsody II",
-   "kind": "ワンマン",
-   "venue": "福井フェニックス・プラザ エルピス大ホール（福井県）",
-   "sale_info": "9,900円(税込)・開場17:30／開演18:30・未就学児入場不可",
-   "source_url": "https://s.alfee.com/news/live/2026a/",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "一般(抽選)",
-     "start": "2026-10-24",
-     "end": "2026-10-26"
-    }
-   ]
-  },
-  {
-   "artist": "[Alexandros]",
-   "date": "2026-12-04",
-   "title": "川上洋平 TOUR #room665",
-   "kind": "その他",
-   "venue": "Zepp Nagoya",
-   "source_url": "https://alexandros.jp/contents/1110896",
-   "confidence": "high",
-   "sale_info": "開場18:00/開演19:00。8,800円",
-   "sales": [
-    {
-     "label": "プレオーダー(抽選)",
-     "start": "2026-10-26",
-     "end": "2026-11-01",
-     "url": "https://eplus.jp/yooheikawakami/",
-     "note": "18:00開始〜23:59。当選発表11/6"
-    },
-    {
-     "label": "プレオーダー（e+）",
-     "start": "2026-10-26",
-     "end": "2026-11-01",
-     "url": "https://eplus.jp/yooheikawakami/",
-     "note": "10/26 18:00〜11/1 23:59。1人1会場2枚まで、電子チケットのみ"
-    },
-    {
-     "label": "一般発売(先着)",
-     "start": "2026-11-08",
-     "url": "https://eplus.jp/yooheikawakami/",
-     "note": "10:00〜。売り切れ次第終了。直前は1人1枚"
-    }
-   ],
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/yooheikawakami/"
-  },
-  {
-   "artist": "a flood of circle",
-   "date": "2026-12-04",
-   "title": "a flood of circle TOUR 革命未遂の蝶が見る夢",
-   "kind": "ワンマン",
-   "venue": "岡山PEPPERLAND（岡山県）",
-   "source_url": "https://realsound.jp/2026/05/post-2386759.html",
-   "confidence": "high",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/0255560001-P0030808P021001?P1=0175"
-  },
   {
    "artist": "9mm Parabellum Bullet",
    "date": "2026-12-05",
@@ -2250,6 +2159,12 @@
      "end": "2026-12-15",
      "url": "https://eplus.jp/sf/detail/4593520001-P0030001P021002?P1=0175",
      "note": "e+表示は受付中。開場18:00 開始14:00 締切18:00"
+    },
+    {
+     "label": "一般予約",
+     "start": "2026-09-25",
+     "url": "https://www.brotom.jp/news",
+     "note": "14:00〜・先着"
     }
    ]
   },
@@ -2289,6 +2204,12 @@
      "end": "2026-12-15",
      "url": "https://eplus.jp/sf/detail/4593520001-P0030001P021001?P1=0175",
      "note": "e+表示は受付中。開場14:30 開始14:00 締切18:00"
+    },
+    {
+     "label": "一般予約",
+     "start": "2026-09-25",
+     "url": "https://www.brotom.jp/news",
+     "note": "14:00〜・先着"
     }
    ]
   },
@@ -10486,6 +10407,27 @@
    ]
   },
   {
+   "artist": "[Alexandros]",
+   "date": "2027-04-10",
+   "title": "SiM presents DEAD POP FESTiVAL 2027（4/10・11のどちらか。出演日未発表）",
+   "kind": "フェス",
+   "venue": "東扇島東公園 特設会場（神奈川）",
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/deadpopfest27/",
+   "sale_info": "4/10・4/11の2日間（[Alexandros]の出演日は後日発表）",
+   "sales": [
+    {
+     "label": "オフィシャル3次先行",
+     "start": "2026-12-04",
+     "end": "2026-12-20",
+     "url": "https://w.pia.jp/t/deadpopfest27/",
+     "note": "12/4 18:00〜12/20 23:59"
+    }
+   ],
+   "source_url": "https://alexandros.jp/contents/1134331",
+   "confidence": "high"
+  },
+  {
    "artist": "SiM",
    "date": "2027-04-11",
    "title": "SiM presents DEAD POP FESTiVAL 2027（4/10・11の2日間）",
@@ -14222,74 +14164,6 @@
  ],
  "festivals": [
   {
-   "name": "Montreux Jazz Festival Japan -THE CLUB-",
-   "start": "2026-12-03",
-   "end": "2026-12-04",
-   "pref": "東京都",
-   "venue": "BLUE NOTE PLACE（恵比寿ガーデンプレイス）",
-   "official_url": "https://montreuxjazzfestival.jp/",
-   "status": "lineup",
-   "lineup": [
-    "Gary Bartz",
-    "かつしかトリオ",
-    "Toshiki Nunokawa & Ayaka Toyohide Duo",
-    "Barney McAll",
-    "Rita Satch",
-    "Matt Pavolka",
-    "Paul Bollenbeck",
-    "Ele Howell",
-    "MURO",
-    "Hiroko Otsuka",
-    "Katsushika Trio",
-    "Toshikazu Kanazawa",
-    "Shunosuke Ishikawa",
-    "Kevin McHugh"
-   ],
-   "source_url": "https://festival-life.com/169140",
-   "lineup_checked": "2026-12-02",
-   "image": "https://montreuxjazzfestival.jp/assets/ogp.jpg",
-   "lineup_days": {
-    "2026-12-03": [
-     "Gary Bartz",
-     "Toshiki Nunokawa & Ayaka Toyohide Duo",
-     "Barney McAll",
-     "Rita Satch",
-     "Matt Pavolka",
-     "Paul Bollenbeck",
-     "Ele Howell",
-     "MURO",
-     "Hiroko Otsuka",
-     "Shunosuke Ishikawa",
-     "Kevin McHugh"
-    ],
-    "2026-12-04": [
-     "かつしかトリオ",
-     "Katsushika Trio",
-     "Toshikazu Kanazawa"
-    ]
-   },
-   "ticket_name": "ARBAN TICKET",
-   "note": "12/3 はもう1組（Act 1）が後日発表のまま。かつしかトリオ＝向谷実・櫻井哲夫・神保彰",
-   "sales": [
-    {
-     "label": "先行抽選受付（ARBAN TICKET）",
-     "start": "2026-10-19",
-     "note": "締切日は未確認"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-10-29"
-    },
-    {
-     "label": "Jam Session 会員先行",
-     "start": "2026-10-28",
-     "end": "2026-10-29",
-     "note": "10/28 12:00〜10/29 11:59"
-    }
-   ],
-   "ticket_url": "https://www.bluenoteplace.jp/live/montreux-jazz-festival-japan-261203/"
-  },
-  {
    "name": "TORI ROCK FESTIVAL",
    "start": "2026-12-04",
    "end": "2026-12-05",
@@ -14673,7 +14547,7 @@
    "pref": "栃木県",
    "status": "unknown",
    "source_url": "https://www.walkerplus.com/event_list/1206/eg0109/",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "venue": "そば割烹 日晃 コンベンションホール（鹿沼市）",
    "note": "観覧無料。出演団体は未発表",
    "lineup": []
@@ -15307,7 +15181,7 @@
    "pref": "沖縄県",
    "status": "unknown",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "official_url": "https://www.city.ginowan.lg.jp/kanko_bunka_sports/bunka_geijutsu/10956.html",
    "venue": "宜野湾市民会館 前広場 特設ステージ",
    "note": "12/5 13:00開演。出演者の募集は終了。出演者は公式に未掲載（2026-11-22確認）",
@@ -15387,7 +15261,7 @@
     "BOONIES",
     "charchill"
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "source_url": "https://honbetsu.com/infrastructure/mame-fes",
    "official_url": "https://honbetsu.com/infrastructure/mame-fes",
    "lineup_days": {
@@ -15436,7 +15310,7 @@
     "オフロードサービスタニグチ"
    ],
    "source_url": "https://www.gooutcamp.jp/winter/artist/",
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "venue": "ふもとっぱら",
    "official_url": "https://www.gooutcamp.jp/winter/",
    "ticket_name": "ローソンチケット",
@@ -15480,7 +15354,7 @@
    "pref": "沖縄",
    "status": "lineup",
    "source_url": "https://go-kadena.com/history/article-2622/",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "lineup": [
     "THE WALTZ",
     "The Junky JAP Dogs",
@@ -15517,7 +15391,7 @@
    "pref": "広島",
    "status": "lineup",
    "source_url": "https://musubinoyumebanchi.jp/",
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "lineup": [
     "KANA-BOON",
     "Tele",
@@ -15682,7 +15556,7 @@
      "note": "11/7 10:00〜12/12 20:00。受付中（イープラス）"
     }
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "lineup_days": {
     "2026-12-12": [
      "氣志團",
@@ -15760,7 +15634,7 @@
     "AEN",
     "TUIDE"
    ],
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter",
    "lineup_days": {
     "2026-12-12": [
@@ -15902,7 +15776,7 @@
      "Masashi Kikuchi"
     ]
    },
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "venue": "神田明神文化交流館",
    "official_url": "https://www.nippachifactory.jp/events/nippachifest2026",
    "ticket_url": "https://www.nippachifactory.jp/events/nippachifest2026",
@@ -15938,7 +15812,7 @@
     "ゆけむりDJs"
    ],
    "source_url": "https://onsen-ongaku.com/onsenongaku-2026",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "venue": "渋温泉 歴史の宿 金具屋",
    "official_url": "https://onsen-ongaku.com/onsenongaku-2026",
    "ticket_name": "Peatix（2日通し券13,900円）",
@@ -15966,7 +15840,7 @@
    "pref": "大阪府",
    "status": "unknown",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter/6",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "venue": "服部緑地野外音楽堂",
    "lineup": []
   },
@@ -15977,7 +15851,7 @@
    "pref": "香川県",
    "status": "lineup",
    "source_url": "https://news.dellows.jp/1316678/",
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "venue": "小豆島ふるさと村",
    "lineup": [
     "Micro from Def Tech",
@@ -16473,7 +16347,7 @@
    "pref": "埼玉県",
    "status": "unknown",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter/5",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "venue": "アメージングカレッジ（東松山市）",
    "lineup": []
   },
@@ -18938,7 +18812,7 @@
    ],
    "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
    "status": "lineup",
-   "lineup_checked": "2026-12-03",
+   "lineup_checked": "2026-12-05",
    "image": "https://skyfes.net/assets/skyfes/ogp.png",
    "ticket_name": "TIGET",
    "ticket_url": "https://tiget.net/events/507700",
@@ -18984,7 +18858,7 @@
      "ゴスペラーズ",
      "チョコレートプラネット",
      "Number_i",
-     "THE・ステレオギャング（OA）",
+     "THE・ステレオギャング",
      "ありんくりん",
      "MASA MAGIC"
     ],
@@ -18996,7 +18870,7 @@
      "Juice=Juice",
      "女王蜂",
      "中島美嘉",
-     "RYU（OA）",
+     "RYU",
      "ありんくりん",
      "MASA MAGIC"
     ]
@@ -19239,7 +19113,7 @@
    "pref": "神奈川",
    "venue": "東扇島東公園 特設会場",
    "official_url": "https://deadpopfest.com/",
-   "status": "unknown",
+   "status": "lineup",
    "note": "SiM主催。出演者は未確認。2026-04-05に開催決定が発表済み",
    "ticket_name": "チケットぴあ",
    "ticket_url": "https://t.pia.jp/en/pia/event/event.do?eventBundleCd=b2667181",
@@ -19254,11 +19128,23 @@
      "start": "2026-09-14",
      "end": "2026-09-29",
      "note": "18:00開始〜23:59"
+    },
+    {
+     "label": "オフィシャル3次先行",
+     "start": "2026-12-04",
+     "end": "2026-12-20",
+     "url": "https://w.pia.jp/t/deadpopfest27/",
+     "note": "12/4 18:00〜12/20 23:59"
     }
    ],
    "source_url": "https://deadpopfest.com/2026/04/05/sim-presents-dead-pop-festival-2027%E9%96%8B%E5%82%AC%E6%B1%BA%E5%AE%9A%EF%BC%81/",
    "image": "https://deadpopfest.com/wp-content/themes/deadpop/images2026/dpf27_launch.jpg",
-   "lineup_checked": "2026-11-24"
+   "lineup_checked": "2026-12-05",
+   "lineup": [
+    "SiM",
+    "SHANK",
+    "[Alexandros]"
+   ]
   },
   {
    "name": "Rainbow Disco Club",
@@ -20106,11 +19992,12 @@
     "Kazuki Isogai feat. 木村カエラ・小袋成彬・ケンチンミン",
     "Kazuki Isogai feat. 小袋成彬・木村カエラ・ケンチンミン",
     "木村カエラ",
-    "ケンチンミン"
+    "ケンチンミン",
+    "-TK LEGENDARY WORKS-（小室哲哉）"
    ],
    "source_url": "https://festival-life.com/169474",
    "note": "追加発表（2026-11-26）：SIX LOUNGE の出演と、Kazuki Isogai feat. のゲスト（木村カエラ・小袋成彬・ケンチンミン）。and more あり。先着早割は 12/11 23:59 まで（一般10,000円、早割後11,000円）",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "lineup_days": {
     "2027-04-17": [
      "ZAZEN BOYS",
@@ -20191,7 +20078,7 @@
     "SNAIL RAMP",
     "Wienners"
    ],
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "note": "第5弾と日割りを2026-11-26に発表（公式）。開場10:00／開演11:00。日割りは「and more」あり",
    "source_url": "https://yabaitshirtsyasan.com/news/",
    "official_url": "https://rumble-jag.jp/",
@@ -20474,7 +20361,7 @@
    "end": "2026-12-13",
    "pref": "岩手県",
    "status": "unknown",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "source_url": "https://www.ragnet.co.jp/rock-festival",
    "venue": "CLUB CHANGE WAVE／the five morioka",
    "official_url": "https://college-of-rock.themedia.jp/",
@@ -21408,7 +21295,7 @@
     "リーガルリリー",
     "忘れらんねえよ"
    ],
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "lineup_days": {
     "2026-12-06": [
      "Arakezuri",
@@ -21545,7 +21432,7 @@
     "Ringwanderung"
    ],
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-   "lineup_checked": "2026-12-02",
+   "lineup_checked": "2026-12-05",
    "venue": "代々木公園野外ステージ",
    "official_url": "https://utagefes.com/",
    "ticket_name": "TicketDive",
@@ -21625,7 +21512,7 @@
    ],
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
    "venue": "新宿MARZ",
-   "lineup_checked": "2026-12-02",
+   "lineup_checked": "2026-12-05",
    "official_url": "http://www.japonicus.com/live",
    "lineup_days": {
     "2026-12-13": [
@@ -21659,7 +21546,7 @@
    "status": "lineup",
    "source_url": "https://eplus.jp/sf/live/festival/winter/dec",
    "venue": "大阪城音楽堂",
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "note": "アマチュア出演者を公募する形式",
    "official_url": "https://kidoairaku.club/super-otona-fes/2026/",
    "sales": [
@@ -21703,7 +21590,8 @@
     "SAIN",
     "ムラキヤスノリ",
     "中込和隆 SOLO PROJECT",
-    "A-cryl"
+    "A-cryl",
+    "X sixth"
    ],
    "lineup_days": {
     "2026-12-13": [
@@ -22917,7 +22805,7 @@
     }
    ],
    "source_url": "https://miyako-premiumlive.jp/",
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "lineup_days": {
     "2026-12-12": [
      "藍井エイル",
@@ -23666,7 +23554,7 @@
      "note": "チケットぴあ"
     }
    ],
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "image": "https://dom-annaka.jp/assets/2027/2nd/ogp-2nd.jpg"
   },
   {
@@ -23748,10 +23636,10 @@
    "end": "2027-04-18",
    "pref": "群馬県",
    "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）",
-   "note": "LACCO TOWER 主催。初日「故郷編」、2・3日目「盟友編」。第1弾出演者とチケット日程は 2026-11-29 に発表予定。音楽ナタリーは WebFetch が 403 のため、検索結果の見出し・要約だけで確認（本文未読）。公式サイトURLは未確認 第1弾出演者は2026-11-29発表予定（7時時点で未確認）",
+   "note": "LACCO TOWER 主催。初日「故郷編」、2・3日目「盟友編」。第1弾出演者を発表（日割りは未発表）。出典 festival-life.com/169906",
    "source_url": "https://natalie.mu/music/news/699154",
    "status": "lineup",
-   "lineup_checked": "2026-12-03",
+   "lineup_checked": "2026-12-05",
    "official_url": "https://irocks.jp/IROCKS2027",
    "image": "https://www.irocks.jp/IROCKS2026/wp-content/uploads/2026/03/sns.jpg",
    "lineup": [
@@ -23775,6 +23663,11 @@
      "end": "2026-12-13",
      "url": "https://irocks-credit.stores.jp/",
      "note": "11/29 20:00〜12/13 23:59"
+    },
+    {
+     "label": "最速先行",
+     "end": "2026-12-13",
+     "note": "開始日は未確認"
     }
    ]
   },
@@ -23836,51 +23729,7 @@
    "image": "https://www.nagasakistadiumcity.com/wp-content/themes/stadiumcity/images/no-image2.webp"
   },
   {
-   "lineup_checked": "2026-11-29",
-   "name": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "pref": "北海道",
-   "venue": "CLUB SANGO SAPPORO by Riviera",
-   "official_url": "https://sbimusiccircus.co.jp/news/G-XY_ML-",
-   "status": "lineup",
-   "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-   "image": "https://storage.googleapis.com/production-os-assets/assets/9810cfa8-8c03-4277-9344-fb1304b882bd",
-   "lineup": [
-    "WILYWNKA",
-    "SALU",
-    "Candee&Deech",
-    "BABYWOODROSE",
-    "Shawn G",
-    "NORIO&LUKE(from Tokyo Young Vision)",
-    "SANGO SAPPORO DJ's"
-   ],
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-   "sales": [
-    {
-     "label": "一般発売（先着）",
-     "start": "2026-11-11",
-     "end": "2026-12-03",
-     "url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "note": "11/11 17:00〜12/3 23:59"
-    }
-   ],
-   "note": "出演者はイープラス販売ページの表記。開場・開演21:00",
-   "lineup_days": {
-    "2026-12-04": [
-     "WILYWNKA",
-     "SALU",
-     "Candee&Deech",
-     "BABYWOODROSE",
-     "Shawn G",
-     "NORIO&LUKE(from Tokyo Young Vision)",
-     "SANGO SAPPORO DJ's"
-    ]
-   }
-  },
-  {
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "name": "Aoi Crossing Parade 2026 supported by GIGGS by Eggs",
    "start": "2026-12-05",
    "end": "2026-12-05",
@@ -24725,7 +24574,7 @@
    "ticket_url": "https://himeji-st.net/reservation/"
   },
   {
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "name": "SURPASS LIVE FEST 2026",
    "start": "2026-12-06",
    "end": "2026-12-06",
@@ -24749,7 +24598,7 @@
    "note": "＆マスコットはオープニングアクト。開場16:30/開演17:00。チケットは LivePocket で後日発表"
   },
   {
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "name": "SHANGRI-LA IDOL FEST 2026",
    "start": "2026-12-06",
    "end": "2026-12-06",
@@ -24762,7 +24611,7 @@
    "lineup": []
   },
   {
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "name": "第5回 AJIF オールジャパンアイドルフェス",
    "start": "2026-12-09",
    "end": "2026-12-09",
@@ -24799,7 +24648,7 @@
    ]
   },
   {
-   "lineup_checked": "2026-11-30",
+   "lineup_checked": "2026-12-05",
    "name": "KAWAII LAB. Christmas SESSION 2026",
    "start": "2026-12-12",
    "end": "2026-12-13",
@@ -24820,7 +24669,7 @@
    ]
   },
   {
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "name": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-",
    "start": "2026-12-12",
    "end": "2026-12-13",
@@ -24842,7 +24691,9 @@
     "Old Shoe's",
     "至福ぽんちょ",
     "the paddles",
-    "夕方と猫"
+    "夕方と猫",
+    "DIME",
+    "TOONICE"
    ],
    "ticket_name": "イープラス",
    "sales": [
@@ -25283,7 +25134,7 @@
    "ticket_url": "https://eplus.jp/nyp_108spirits/"
   },
   {
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "name": "徳島カウントダウン2027",
    "start": "2026-12-31",
    "end": "2026-12-31",
@@ -25575,9 +25426,11 @@
     "THE ORAL CIGARETTES",
     "Hump Back",
     "Tempalay",
-    "洪榮宏"
+    "洪榮宏",
+    "美秀集團 ft. 王識賢",
+    "宇宙人 ft. 蘇慧倫"
    ],
-   "lineup_checked": "2026-12-01",
+   "lineup_checked": "2026-12-05",
    "sales": [
     {
      "label": "大港人優先販売",
@@ -26274,7 +26127,7 @@
    "venue": "メリケンパーク（神戸市）",
    "official_url": "https://meriken-music.com/",
    "source_url": "https://meriken-music.com/2026winter",
-   "lineup_checked": "2026-11-29",
+   "lineup_checked": "2026-12-05",
    "image": "https://meriken-music.com/wp-content/uploads/2024/05/ogp.jpg",
    "lineup": [
     "アナムネーシス",
@@ -26319,10 +26172,10 @@
    "pref": "福岡県",
    "status": "lineup",
    "venue": "福津市総合運動公園 なまずの郷噴水広場",
-   "note": "12:00〜18:00",
+   "note": "12:00〜18:00 雨天中止（小雨決行）。中止は前日16時までに公式で告知",
    "official_url": "https://palette.band-colorful.org/namazu1.html",
    "source_url": "https://palette.band-colorful.org/namazu1.html",
-   "lineup_checked": "2026-11-28",
+   "lineup_checked": "2026-12-05",
    "lineup": [
     "パレット",
     "息枠",
@@ -26344,7 +26197,7 @@
    "status": "unknown",
    "venue": "湯前駅 レールウイング（湯前町）",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "lineup": []
   },
   {
@@ -26355,7 +26208,7 @@
    "status": "unknown",
    "venue": "大浜海浜公園（奄美市）",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "lineup": []
   },
   {
@@ -26815,7 +26668,7 @@
     "佐藤隼人 & 西谷和雅",
     "Noodle crazy monkey 藤原清登&河西那都"
    ],
-   "lineup_checked": "2026-12-02",
+   "lineup_checked": "2026-12-05",
    "image": "https://www.town.utazu.lg.jp/img/common/ogp.png"
   },
   {
@@ -26841,7 +26694,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/12",
    "image": "https://static.wixstatic.com/media/055d26_149c5a0dc6ad4a39a428f2ea71f1f453~mv2.jpg/v1/fill/w_2500,h_3535,al_c/055d26_149c5a0dc6ad4a39a428f2ea71f1f453~mv2.jpg",
-   "lineup_checked": "2026-12-04",
+   "lineup_checked": "2026-12-05",
    "note": "公式サイトに2026年12月の開催の記載なし（2025-12-07開催の回だけ掲載）。日程は要確認／2026年12月の開催は公式で未確認（公式は2025-12-07の回まで）",
    "lineup": []
   },
@@ -26857,7 +26710,7 @@
     "ブランデー戦記"
    ],
    "source_url": "https://brandysenki.com/",
-   "lineup_checked": "2026-12-03",
+   "lineup_checked": "2026-12-05",
    "image": "https://rovation.co/cdn/shop/files/2_4d726244-b518-4e35-bf12-daf899c1cde3.jpg?v=1740533084"
   },
   {
@@ -27784,13 +27637,13 @@
  "artist_status": {
   "Hi-STANDARD": {
    "state": "no_events",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "Mrs. GREEN APPLE": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "back number": {
    "state": "ok",
@@ -27804,7 +27657,7 @@
   },
   "ELLEGARDEN": {
    "state": "ok",
-   "checked": "2026-12-04T07:20:00+09:00",
+   "checked": "2026-12-05T07:06:38+09:00",
    "note": "10/23名古屋は延期（振替日程は調整中・未発表）",
    "news_checked": "2026-12-04T07:20:00+09:00"
   },
@@ -27820,17 +27673,17 @@
   },
   "HEY-SMITH": {
    "state": "ok",
-   "checked": "2026-12-04T07:20:00+09:00",
+   "checked": "2026-12-05T07:06:38+09:00",
    "news_checked": "2026-12-04T07:20:00+09:00"
   },
   "マキシマム ザ ホルモン": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "サンボマスター": {
    "state": "ok",
-   "checked": "2026-12-04T07:20:00+09:00",
+   "checked": "2026-12-05T07:06:38+09:00",
    "news_checked": "2026-12-04T07:20:00+09:00"
   },
   "あいみょん": {
@@ -27861,13 +27714,13 @@
   },
   "[Alexandros]": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "a flood of circle": {
    "state": "ok",
@@ -27881,8 +27734,8 @@
   },
   "coldrain": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "TenTwenty": {
    "state": "ok",
@@ -27891,8 +27744,8 @@
   },
   "Wienners": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "ハルカミライ": {
    "state": "ok",
@@ -27957,23 +27810,23 @@
   },
   "THE ALFEE": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "バブルガム・ブラザーズ": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "Bro.KORN": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "ブラザートム": {
    "state": "ok",
-   "checked": "2026-12-03T20:15:23+09:00",
-   "news_checked": "2026-12-03T20:15:23+09:00"
+   "checked": "2026-12-05T07:06:38+09:00",
+   "news_checked": "2026-12-05T07:06:38+09:00"
   },
   "Aimer": {
    "state": "ok",
