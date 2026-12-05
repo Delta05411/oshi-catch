@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:14:59+09:00",
+ "updated": "2026-12-05T20:11:19+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -727,14 +727,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-04",
-     "title": "TORI ROCK FESTIVAL（12/4）",
-     "kind": "フェス",
-     "venue": "豊洲PIT（東京）",
-     "source_url": "https://kotori-band.com/news/607273ae-b510-4524-8d84-85fc900cc09e",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-06",
      "title": "BLAZE UP NAGASAKI",
      "kind": "フェス",
@@ -1130,14 +1122,6 @@
     "フォーリミ"
    ],
    "events": [
-    {
-     "date": "2026-12-04",
-     "title": "TORI ROCK FESTIVAL（12/4）",
-     "kind": "フェス",
-     "venue": "豊洲PIT（東京）",
-     "source_url": "https://kotori-band.com/news/607273ae-b510-4524-8d84-85fc900cc09e",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-06",
      "title": "BLAZE UP NAGASAKI",
@@ -1760,14 +1744,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-04",
-     "title": "TORI ROCK FESTIVAL（12/4）",
-     "kind": "フェス",
-     "venue": "豊洲PIT（東京）",
-     "source_url": "https://kotori-band.com/news/607273ae-b510-4524-8d84-85fc900cc09e",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-05",
      "title": "TORI ROCK FESTIVAL（12/5）",
      "kind": "フェス",
@@ -2101,6 +2077,14 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-30",
+     "title": "FUKUOKA MUSIC FES.2027 supported by Trunk（1/30）",
+     "kind": "フェス",
+     "venue": "みずほPayPayドーム福岡（福岡県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/10",
      "confidence": "high"
     }
    ]
@@ -2854,6 +2838,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-11",
+     "title": "サバフェス Vol.5",
+     "kind": "フェス",
+     "venue": "TACHIKAWA STAGE GARDEN（東京都）",
+     "source_url": "https://sabafes.com/",
      "confidence": "high"
     }
    ]
@@ -4329,6 +4321,14 @@
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-30",
+     "title": "FUKUOKA MUSIC FES.2027 supported by Trunk（1/30）",
+     "kind": "フェス",
+     "venue": "みずほPayPayドーム福岡（福岡県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/10",
+     "confidence": "high"
     }
    ]
   },
@@ -4492,6 +4492,22 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-08",
+     "title": "Tank-top Festival 2027（5/8）",
+     "kind": "フェス",
+     "venue": "志摩スペイン村（三重）",
+     "source_url": "https://natalie.mu/music/news/684927",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "Tank-top Festival 2027（5/9）",
+     "kind": "フェス",
+     "venue": "志摩スペイン村（三重）",
+     "source_url": "https://natalie.mu/music/news/684927",
      "confidence": "high"
     }
    ]
@@ -4697,6 +4713,14 @@
      "kind": "フェス",
      "venue": "ゼビオアリーナ仙台（宮城）",
      "source_url": "https://grapecom.jp/information/news/kanofes2027/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（4/17）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://orionislandwaves.jp/",
      "confidence": "high"
     }
    ]
@@ -5517,14 +5541,6 @@
   "FOMARE": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-04",
-     "title": "TORI ROCK FESTIVAL（12/4）",
-     "kind": "フェス",
-     "venue": "豊洲PIT（東京）",
-     "source_url": "https://kotori-band.com/news/607273ae-b510-4524-8d84-85fc900cc09e",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-12",
      "title": "響都超特急（12/12）",
@@ -8245,6 +8261,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -8366,14 +8390,6 @@
   "COUNTRY YARD": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-04",
-     "title": "TORI ROCK FESTIVAL（12/4）",
-     "kind": "フェス",
-     "venue": "豊洲PIT（東京）",
-     "source_url": "https://kotori-band.com/news/607273ae-b510-4524-8d84-85fc900cc09e",
-     "confidence": "high"
-    },
     {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
@@ -9284,6 +9300,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -11158,6 +11182,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -13496,110 +13528,6 @@
     }
    ]
   },
-  "別所哲也": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "加藤和樹": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "杉本ラララ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "五条院凌": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "石川紅奈(soraya)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "高木大丈夫": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "長澤樹": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "綾戸智恵": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA / 代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
   "大貫妙子": {
    "aliases": [],
    "events": [
@@ -15763,19 +15691,6 @@
     }
    ]
   },
-  "かつしかトリオ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Montreux Jazz Festival Japan -THE CLUB-（12/4）",
-     "kind": "フェス",
-     "venue": "BLUE NOTE PLACE（恵比寿ガーデンプレイス）（東京都）",
-     "source_url": "https://festival-life.com/169140",
-     "confidence": "high"
-    }
-   ]
-  },
   "Amina": {
    "aliases": [],
    "events": [
@@ -17053,6 +16968,14 @@
      "venue": "幕張メッセ国際展示場1・2・3ホール（千葉県）",
      "source_url": "https://xhl-music.com/feature/hypelikeit",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -17081,6 +17004,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場1・2・3ホール（千葉県）",
      "source_url": "https://xhl-music.com/feature/hypelikeit",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -17788,6 +17719,14 @@
      "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "HY SKY Fes 2027 & 前夜祭（3/20）",
+     "kind": "フェス",
+     "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
+     "confidence": "high"
     }
    ]
   },
@@ -17809,31 +17748,13 @@
      "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
      "confidence": "low"
-    }
-   ]
-  },
-  "sometimes": {
-   "aliases": [],
-   "events": [
+    },
     {
-     "date": "2026-12-04",
-     "title": "BLAZE UP NAGASAKI（12/4）",
+     "date": "2027-03-21",
+     "title": "HY SKY Fes 2027 & 前夜祭（3/21）",
      "kind": "フェス",
-     "venue": "出島メッセ長崎",
-     "source_url": "https://satanic.jp/contents/1114292",
-     "confidence": "high"
-    }
-   ]
-  },
-  "CODE AXE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "BLAZE UP NAGASAKI（12/4）",
-     "kind": "フェス",
-     "venue": "出島メッセ長崎",
-     "source_url": "https://satanic.jp/contents/1114292",
+     "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
      "confidence": "high"
     }
    ]
@@ -19707,6 +19628,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -21145,19 +21074,6 @@
     }
    ]
   },
-  "早稲田大学ハイソサエティ・オーケストラ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
-     "source_url": "https://www.j-wave.co.jp/special/inspiretokyo/",
-     "confidence": "high"
-    }
-   ]
-  },
   "LEON": {
    "aliases": [],
    "events": [
@@ -21429,6 +21345,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -22594,6 +22518,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27287,6 +27219,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27299,6 +27239,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27313,6 +27261,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27325,6 +27281,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27339,6 +27303,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27351,6 +27323,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27365,6 +27345,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27377,6 +27365,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27399,6 +27395,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27411,6 +27415,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -27425,6 +27437,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27438,6 +27458,14 @@
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
+     "confidence": "high"
     }
    ]
   },
@@ -27450,6 +27478,14 @@
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-10",
+     "title": "SYNCHRONICITY' Wonder Vision（4/10）",
+     "kind": "フェス",
+     "venue": "東京",
+     "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
     }
    ]
@@ -28244,32 +28280,6 @@
      "kind": "フェス",
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://dengekionline.com/article/202611/94216",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Katsushika Trio": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Montreux Jazz Festival Japan -THE CLUB-",
-     "kind": "フェス",
-     "venue": "BLUE NOTE PLACE（恵比寿ガーデンプレイス）（東京都）",
-     "source_url": "https://montreuxjazzfestival.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Toshikazu Kanazawa": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Montreux Jazz Festival Japan -THE CLUB-",
-     "kind": "フェス",
-     "venue": "BLUE NOTE PLACE（恵比寿ガーデンプレイス）（東京都）",
-     "source_url": "https://montreuxjazzfestival.jp/",
      "confidence": "high"
     }
    ]
@@ -29974,97 +29984,6 @@
      "kind": "フェス",
      "venue": "Spotify O-EAST / Spotify O-WEST / duo MUSIC EXCHANGE（東京都）",
      "source_url": "https://dovetail.asia/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "WILYWNKA": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SALU": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Candee&Deech": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "BABYWOODROSE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Shawn G": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "NORIO&LUKE(from Tokyo Young Vision)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SANGO SAPPORO DJ's": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "Road to SBI MUSIC CIRCUS HOKKAIDO",
-     "kind": "フェス",
-     "venue": "CLUB SANGO SAPPORO by Riviera（北海道）",
-     "source_url": "https://eplus.jp/sf/detail/4633100001-P0030001P021001?P1=0175",
      "confidence": "high"
     }
    ]
@@ -36997,14 +36916,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
-     "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-05",
      "title": "J-WAVE presents INSPIRE TOKYO",
      "kind": "フェス",
@@ -37014,45 +36925,6 @@
     },
     {
      "date": "2026-12-06",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
-     "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-     "confidence": "high"
-    }
-   ]
-  },
-  "セレイナ・アン（MAYBE DJ TAKU ANN）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
-     "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DJ HASEBE 嶋野百恵": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
-     "title": "J-WAVE presents INSPIRE TOKYO",
-     "kind": "フェス",
-     "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
-     "source_url": "https://www.ragnet.co.jp/music-festival-winter",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TJO": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-04",
      "title": "J-WAVE presents INSPIRE TOKYO",
      "kind": "フェス",
      "venue": "LINE CUBE SHIBUYA／代々木公園イベント広場（東京都）",
@@ -44442,6 +44314,347 @@
      "kind": "フェス",
      "venue": "多可町文化会館ベルディーホール（兵庫県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s70",
+     "confidence": "high"
+    }
+   ]
+  },
+  "CASTLE(from US)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "TOKYO DOOM FEST -WINTER Edition-（12/5）",
+     "kind": "フェス",
+     "venue": "両国SUNRIZE（東京）",
+     "source_url": "https://livehousesunrize.jp/events/45809",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-06",
+     "title": "TOKYO DOOM FEST -WINTER Edition-（12/6）",
+     "kind": "フェス",
+     "venue": "両国SUNRIZE（東京）",
+     "source_url": "https://livehousesunrize.jp/events/45809",
+     "confidence": "high"
+    }
+   ]
+  },
+  "THE KONSENT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "TOKYO DOOM FEST -WINTER Edition-（12/5）",
+     "kind": "フェス",
+     "venue": "両国SUNRIZE（東京）",
+     "source_url": "https://livehousesunrize.jp/events/45809",
+     "confidence": "high"
+    }
+   ]
+  },
+  "金属恵比寿": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "TOKYO DOOM FEST -WINTER Edition-（12/5）",
+     "kind": "フェス",
+     "venue": "両国SUNRIZE（東京）",
+     "source_url": "https://livehousesunrize.jp/events/45809",
+     "confidence": "high"
+    }
+   ]
+  },
+  "久保田陽子(アコースティック・セット)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-06",
+     "title": "TOKYO DOOM FEST -WINTER Edition-（12/6）",
+     "kind": "フェス",
+     "venue": "両国SUNRIZE（東京）",
+     "source_url": "https://livehousesunrize.jp/events/45809",
+     "confidence": "high"
+    }
+   ]
+  },
+  "PanoramaPanamaTown": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "下北沢にて",
+     "kind": "フェス",
+     "venue": "下北沢界隈(複数ライブハウス)（東京都）",
+     "source_url": "https://www.shimonite.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lana": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "下北沢にて",
+     "kind": "フェス",
+     "venue": "下北沢界隈(複数ライブハウス)（東京都）",
+     "source_url": "https://www.shimonite.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ザ・ヒーローズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "下北沢にて",
+     "kind": "フェス",
+     "venue": "下北沢界隈(複数ライブハウス)（東京都）",
+     "source_url": "https://www.shimonite.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "白井竣馬（Arakezuri）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "下北沢にて",
+     "kind": "フェス",
+     "venue": "下北沢界隈(複数ライブハウス)（東京都）",
+     "source_url": "https://www.shimonite.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ザ・ニンクス": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-05",
+     "title": "下北沢にて",
+     "kind": "フェス",
+     "venue": "下北沢界隈(複数ライブハウス)（東京都）",
+     "source_url": "https://www.shimonite.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ケンオガタ（セックスマシーン!!）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "長田大行進曲",
+     "kind": "フェス",
+     "venue": "HoborStudio（神戸市）（兵庫県）",
+     "source_url": "https://spice.eplus.jp/articles/350503",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ザ・ボートレース（コザック前田&山本聡）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "長田大行進曲",
+     "kind": "フェス",
+     "venue": "HoborStudio（神戸市）（兵庫県）",
+     "source_url": "https://spice.eplus.jp/articles/350503",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ターキーのぶと（ユタ州）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "長田大行進曲",
+     "kind": "フェス",
+     "venue": "HoborStudio（神戸市）（兵庫県）",
+     "source_url": "https://spice.eplus.jp/articles/350503",
+     "confidence": "high"
+    }
+   ]
+  },
+  "244（ツヨシ）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "長田大行進曲",
+     "kind": "フェス",
+     "venue": "HoborStudio（神戸市）（兵庫県）",
+     "source_url": "https://spice.eplus.jp/articles/350503",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アイアムアイ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "長田大行進曲",
+     "kind": "フェス",
+     "venue": "HoborStudio（神戸市）（兵庫県）",
+     "source_url": "https://spice.eplus.jp/articles/350503",
+     "confidence": "high"
+    }
+   ]
+  },
+  "岩尾望（フットボールアワー）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "IWA ROCK presented by e-Broad",
+     "kind": "フェス",
+     "venue": "Zepp DiverCity(TOKYO)（東京都）",
+     "source_url": "https://pulpo.jp/news/iwarock2026/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "スチャダラパー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（4/17）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://orionislandwaves.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "柴咲コウ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-01",
+     "title": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（大阪）",
+     "kind": "フェス",
+     "venue": "大阪城音楽堂（大阪府）",
+     "source_url": "https://sustainabeauty.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-29",
+     "title": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（河口湖）（5/29）",
+     "kind": "フェス",
+     "venue": "河口湖ステラシアター（山梨県）",
+     "source_url": "https://sustainabeauty.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Li-sa-X": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-28",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/28）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Hazuki (from KOIAI)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-28",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/28）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "山本恭司": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-28",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/28）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "かずき": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-27",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/27）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Sooi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-27",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/27）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "UK": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-27",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/27）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "宇雪": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-27",
+     "title": "YOKOHAMA MUSIC STYLE 2027（3/27）",
+     "kind": "フェス",
+     "venue": "横浜大さん橋ホール（神奈川県）",
+     "source_url": "https://yokohama-music-style.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "田原\"104\"洋": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "DOMANNAKA2027",
+     "kind": "フェス",
+     "venue": "碓氷峠の森公園（峠の湯）（群馬県）",
+     "source_url": "https://barks.jp/news/1106097/",
      "confidence": "high"
     }
    ]
