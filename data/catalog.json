@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:13:00+09:00",
+ "updated": "2026-12-10T20:28:00+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -2094,6 +2094,14 @@
   "TAKU INOUE × 超かぐや姫！": {
    "aliases": [],
    "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    },
     {
      "date": "2026-12-29",
      "title": "COUNTDOWN JAPAN 26/27（12/29）",
@@ -4961,6 +4969,14 @@
      "venue": "白馬のスキーリゾート（長野県）",
      "source_url": "https://www.ragnet.co.jp/music-festival-winter",
      "confidence": "low"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "docomo presents THE MUSIC STADIUM 2027",
+     "kind": "フェス",
+     "venue": "MUFG Stadium（国立競技場）（東京都）",
+     "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "confidence": "high"
     }
    ]
   },
@@ -5386,20 +5402,20 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2026-12-30",
      "title": "CIRCUS × CIRCUS",
      "kind": "フェス",
      "venue": "クリエイティブセンター大阪（大阪府）",
      "source_url": "https://eplus.jp/circuscircus/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "kind": "フェス",
+     "venue": "AICHI SKY EXPO（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "low"
     }
    ]
   },
@@ -9216,7 +9232,9 @@
    ]
   },
   "JUN SKY WALKER(S)": {
-   "aliases": [],
+   "aliases": [
+    "ジュンスカ"
+   ],
    "events": [
     {
      "date": "2026-12-12",
@@ -9442,6 +9460,14 @@
      "confidence": "high"
     },
     {
+     "date": "2026-12-30",
+     "title": "LIVE DI:GA JUDGEMENT 2026",
+     "kind": "フェス",
+     "venue": "渋谷CLUB QUATTRO / TAKE OFF 7（東京都）",
+     "source_url": "https://festival-life.com/170248",
+     "confidence": "high"
+    },
+    {
      "date": "2026-12-31",
      "title": "COUNTDOWN JAPAN 26/27（12/31）",
      "kind": "フェス",
@@ -9455,14 +9481,6 @@
      "kind": "フェス",
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-30",
-     "title": "LIVE DI:GA JUDGEMENT 2026",
-     "kind": "フェス",
-     "venue": "渋谷CLUB QUATTRO / TAKE OFF 7（東京都）",
-     "source_url": "https://festival-life.com/170248",
      "confidence": "high"
     }
    ]
@@ -11924,6 +11942,14 @@
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "docomo presents THE MUSIC STADIUM 2027",
+     "kind": "フェス",
+     "venue": "MUFG Stadium（国立競技場）（東京都）",
+     "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "confidence": "high"
     }
    ]
   },
@@ -13445,6 +13471,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-11",
+     "title": "Roving Nation Festival 漂遊者森林音樂祭",
+     "kind": "フェス",
+     "venue": "麗寶樂園リゾート（台湾）",
+     "source_url": "https://travel.yam.com/article/141824",
+     "confidence": "high"
+    },
+    {
      "date": "2027-01-22",
      "title": "Music Lane Festival Okinawa（1/22〜1/24のいずれか。出演日未発表）",
      "kind": "フェス",
@@ -13458,14 +13492,6 @@
      "kind": "フェス",
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
      "confidence": "high"
     }
    ]
@@ -14134,6 +14160,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-22",
      "title": "TOKYO GUITAR JAMBOREE 九州場所（3/22）",
      "kind": "フェス",
@@ -14744,6 +14778,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-11",
+     "title": "Roving Nation Festival 漂遊者森林音樂祭",
+     "kind": "フェス",
+     "venue": "麗寶樂園リゾート（台湾）",
+     "source_url": "https://travel.yam.com/article/141824",
+     "confidence": "high"
+    },
+    {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
      "kind": "フェス",
@@ -14757,14 +14799,6 @@
      "kind": "フェス",
      "venue": "なんばHatch（大阪府）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
      "confidence": "high"
     }
    ]
@@ -15099,6 +15133,14 @@
      "venue": "沖縄県総合運動公園 多目的広場（沖縄県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000927848/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-07-10",
+     "title": "OZworld主催フェス（名称未発表）（日程は公式で確認）",
+     "kind": "フェス",
+     "venue": "沖縄コンベンションセンター（予定）（沖縄県）",
+     "source_url": "https://spice.eplus.jp/articles/349615",
+     "confidence": "high"
     }
    ]
   },
@@ -15290,19 +15332,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-17",
-     "title": "ジゴロック大分2027 supported by ニカソー",
-     "kind": "フェス",
-     "venue": "大分スポーツ公園（大分）",
-     "source_url": "https://festival-life.com/169474",
-     "confidence": "high"
-    },
-    {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY'27",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "ジゴロック大分2027 supported by ニカソー",
+     "kind": "フェス",
+     "venue": "大分スポーツ公園（大分）",
+     "source_url": "https://festival-life.com/169474",
      "confidence": "high"
     }
    ]
@@ -15472,6 +15514,14 @@
   "宮田和弥": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    },
     {
      "date": "2027-03-06",
      "title": "J-WAVE TOKYO GUITAR JAMBOREE（3/6）",
@@ -17968,6 +18018,14 @@
      "kind": "フェス",
      "venue": "渋谷7会場（東京都）",
      "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "SHIGA IDOL COLLECTION \"PREMIUM\"",
+     "kind": "フェス",
+     "venue": "大津市民会館 大ホール（滋賀県）",
+     "source_url": "https://www.e-radio.co.jp/pg_news/sic2027pre/",
      "confidence": "high"
     },
     {
@@ -21324,7 +21382,9 @@
    ]
   },
   "神はサイコロを振らない": {
-   "aliases": [],
+   "aliases": [
+    "神サイ"
+   ],
    "events": [
     {
      "date": "2027-02-23",
@@ -22616,6 +22676,14 @@
   "ペルシカリア": {
    "aliases": [],
    "events": [
+    {
+     "date": "2026-12-24",
+     "title": "RED HOME PARTY",
+     "kind": "フェス",
+     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
+     "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
     {
      "date": "2026-12-30",
      "title": "LIVE DI:GA JUDGEMENT 2026（12/30）",
@@ -24207,7 +24275,9 @@
    ]
   },
   "ザ・クロマニヨンズ": {
-   "aliases": [],
+   "aliases": [
+    "クロマニヨンズ"
+   ],
    "events": [
     {
      "date": "2027-05-23",
@@ -25352,162 +25422,6 @@
      "kind": "フェス",
      "venue": "ゼビオアリーナ仙台（宮城）",
      "source_url": "https://grapecom.jp/information/news/kanofes2027/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "あぷちぇら": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "KIMIDOKU": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "きみはれ。": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Crazy Fantasy": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Jewelry Palette": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "空色Glitter": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "天使の白衣": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "BANZAI JAPAN": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Poupée²": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "LitMelt": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ルルエクレール": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Rociena": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
      "confidence": "high"
     }
    ]
@@ -31157,19 +31071,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-03-27",
-     "title": "梅田界隈 THE CIRCUIT '27",
-     "kind": "フェス",
-     "venue": "梅田BananaHall・梅田Zeela・梅田BANGBOO（大阪府）",
-     "source_url": "https://festival-life.com/169830",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-11",
      "title": "Roving Nation Festival 漂遊者森林音樂祭",
      "kind": "フェス",
      "venue": "麗寶樂園リゾート（台湾）",
      "source_url": "https://travel.yam.com/article/141824",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-27",
+     "title": "梅田界隈 THE CIRCUIT '27",
+     "kind": "フェス",
+     "venue": "梅田BananaHall・梅田Zeela・梅田BANGBOO（大阪府）",
+     "source_url": "https://festival-life.com/169830",
      "confidence": "high"
     }
    ]
@@ -31470,19 +31384,6 @@
      "venue": "スペイン・ガリシア州ビベイロ（海外）",
      "source_url": "https://festival-life.com/169583",
      "confidence": "low"
-    }
-   ]
-  },
-  "ラキ☆カも": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-09",
-     "title": "第5回 AJIF オールジャパンアイドルフェス",
-     "kind": "フェス",
-     "venue": "浅草VAMPKIN（東京都）",
-     "source_url": "https://ajif.jp/2026/11/09/%E3%80%902026%E5%B9%B412%E6%9C%88%E3%80%91%E7%AC%AC5%E5%9B%9E%E3%80%8Eajif-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%95%E3%82%A7/",
-     "confidence": "high"
     }
    ]
   },
@@ -33249,6 +33150,14 @@
   "JIJIM": {
    "aliases": [],
    "events": [
+    {
+     "date": "2026-12-29",
+     "title": "RED HOME PARTY",
+     "kind": "フェス",
+     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
+     "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
     {
      "date": "2027-02-06",
      "title": "でらロックフェスティバル（出演日は未発表）",
@@ -37564,19 +37473,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-06-05",
-     "title": "FUJI & SUN '27（日程の詳細は公式で確認）",
-     "kind": "フェス",
-     "venue": "富士山こどもの国（静岡県）",
-     "source_url": "https://realsound.jp/2026/12/post-2607467.html",
-     "confidence": "high"
-    },
-    {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY'27",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-05",
+     "title": "FUJI & SUN '27（日程の詳細は公式で確認）",
+     "kind": "フェス",
+     "venue": "富士山こどもの国（静岡県）",
+     "source_url": "https://realsound.jp/2026/12/post-2607467.html",
      "confidence": "high"
     }
    ]
@@ -38692,6 +38601,14 @@
   "揺れるは幽霊": {
    "aliases": [],
    "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    },
     {
      "date": "2027-02-28",
      "title": "Hyper Luv Pop 2027（2/28）",
@@ -42193,6 +42110,1496 @@
      "kind": "フェス",
      "venue": "駁二芸術特区（高雄）（海外（台湾））",
      "source_url": "https://festival-life.com/170254",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ゾマやかじゃない! / REAL AKIBA BOYZ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "GOBOU FES.2026",
+     "kind": "フェス",
+     "venue": "BASE GRANBELL（東京都中央区銀座 グランベルスクエアB2F/B3F）（東京都）",
+     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ミドルエイジ建設株式会社": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "RockFes・Kaita",
+     "kind": "フェス",
+     "venue": "海田総合公園 せせらぎ広場一帯（広島県）",
+     "source_url": "https://kaitafuldays.com/event/detail-21.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "安テレキャスター・スーサイド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "RockFes・Kaita",
+     "kind": "フェス",
+     "venue": "海田総合公園 せせらぎ広場一帯（広島県）",
+     "source_url": "https://kaitafuldays.com/event/detail-21.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "チェリージャム": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "RockFes・Kaita",
+     "kind": "フェス",
+     "venue": "海田総合公園 せせらぎ広場一帯（広島県）",
+     "source_url": "https://kaitafuldays.com/event/detail-21.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "X sixth": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-13",
+     "title": "Super OTONA Fes.",
+     "kind": "フェス",
+     "venue": "大阪城音楽堂（大阪府）",
+     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "FM802料理部 RADIO CRAZY編": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "内澤崇仁（androp）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Rained Blanket": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "One Day City": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BULLET BALLET": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "テアトルム": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "laetrile": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "蟹蟹": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ランデブーランデブー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BADASS ROAR": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "さわらび": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lila": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Mad in Bloom": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "八塔理沙": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ハニカムハイトーン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "RUBBISH": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "くるぐる": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Alive at PaLette": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "シノノメロマンス": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ののか": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "タナカ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Smoker's Silence": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Empty Fish.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ワイズマン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "mervillei": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OMRIC(広島)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "空白都市": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LOWGUNS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "スピーチバルーン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Libido.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "サーカス☆ワルツ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ZARD（コピー）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The 7inch's": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "velico": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "some you bit": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LAURELS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Adabo (福山)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The Domino Cats": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SHIKIJITU": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "reunio": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "mahola": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DUNGUN": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SUFK": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Freak slaps:": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Sirepa": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ターコイズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "上川周平とじゃがいもフィルハーモニー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "プリン革命": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "かなづちスイミー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "cried polar bear": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ヨークシン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ANOTHER CROW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "マママ・ダ・マート": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "琴音文学": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "みどり＆ゆいな": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "未来亭WOWWOW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "sakisakihungry": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "徳田温人": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ソープランド揉美山": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "bug me": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ヒロト(Fake In Act)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "VANCO-HENDERSONS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The cows jackson": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Human Dogs": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "鶴と亀のサンクチュアリ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SABRETOOTH": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ねこかわいい": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ハニードロップ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ヤサイ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "FRAGOR": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "懺悔": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KETCHUP HEADS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ホバーボード": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Hand Lamp": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "カイサンノキキ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アーティチョーク": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "strike three!": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DIPPERS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "トキコウジバンド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "short*short": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "陸蟲": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "九蓮宝燈": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "N/A RECALL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ほうとう": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "カタネ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Boocuss": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "とんちもり": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "蓮獄": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "THE GREEN JASPER": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-29",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ヴェロニカにさよなら。": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "yanagi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ローレライズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "マサフミバッドエンド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Short Stairs": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "NEW YEARS GO GIGS 2027",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
+     "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    }
+   ]
+  },
+  "NMB48": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "SHIGA IDOL COLLECTION \"PREMIUM\"",
+     "kind": "フェス",
+     "venue": "大津市民会館 大ホール（滋賀県）",
+     "source_url": "https://www.e-radio.co.jp/pg_news/sic2027pre/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SKE48": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "SHIGA IDOL COLLECTION \"PREMIUM\"",
+     "kind": "フェス",
+     "venue": "大津市民会館 大ホール（滋賀県）",
+     "source_url": "https://www.e-radio.co.jp/pg_news/sic2027pre/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SECRET BAND": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-29",
+     "title": "安藤なつ presets なつフェス 2027 vol.1/5",
+     "kind": "フェス",
+     "venue": "下北沢 BASEMENT BAR／THREE（東京都）",
+     "source_url": "https://spice.eplus.jp/articles/350806",
+     "confidence": "high"
+    }
+   ]
+  },
+  "B'z": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "docomo presents THE MUSIC STADIUM 2027",
+     "kind": "フェス",
+     "venue": "MUFG Stadium（国立競技場）（東京都）",
+     "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "docomo presents THE MUSIC STADIUM 2027",
+     "kind": "フェス",
+     "venue": "MUFG Stadium（国立競技場）（東京都）",
+     "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ちゃんみな": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "docomo presents THE MUSIC STADIUM 2027",
+     "kind": "フェス",
+     "venue": "MUFG Stadium（国立競技場）（東京都）",
+     "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中井和哉": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "大原さやか": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "大槻ケンヂ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "斉藤和義": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "菊地美香": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "岡野昭仁": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "福山潤": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "稲川淳二": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "増子直純": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "早見優": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-23",
+     "title": "スガフェス！× \"ACOUSTIC SUPERNOVA\" THE GRAND FINALE 2027",
+     "kind": "フェス",
+     "venue": "横浜アリーナ（神奈川県）",
+     "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
      "confidence": "high"
     }
    ]
