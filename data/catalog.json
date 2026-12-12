@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:45:00+09:00",
+ "updated": "2026-12-12T20:08:08+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -3207,6 +3207,14 @@
      "kind": "フェス",
      "venue": "GMOアリーナさいたま（埼玉）",
      "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-30",
+     "title": "FUKUOKA MUSIC FES.2027 supported by Trunk（1/30）",
+     "kind": "フェス",
+     "venue": "みずほPayPayドーム福岡（福岡県）",
+     "source_url": "https://festival-life.com/169244",
      "confidence": "high"
     }
    ]
@@ -8671,6 +8679,14 @@
      "venue": "INTEX大阪（大阪）",
      "source_url": "https://novelbright.jp/news/detail/2536",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-30",
+     "title": "FUKUOKA MUSIC FES.2027 supported by Trunk（1/30）",
+     "kind": "フェス",
+     "venue": "みずほPayPayドーム福岡（福岡県）",
+     "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
     }
    ]
   },
@@ -12407,14 +12423,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭（12/11〜12/13のいずれか）",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://brandysenki.com/",
-     "confidence": "low"
-    },
-    {
      "date": "2026-12-26",
      "title": "COUNTDOWN JAPAN 26/27（12/26）",
      "kind": "フェス",
@@ -12870,6 +12878,14 @@
     {
      "date": "2026-12-30",
      "title": "COUNTDOWN JAPAN 26/27（12/30）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
      "kind": "フェス",
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
@@ -14022,14 +14038,6 @@
   "REJAY": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    },
     {
      "date": "2027-01-22",
      "title": "Music Lane Festival Okinawa（1/22〜1/24のいずれか。出演日未発表）",
@@ -15354,14 +15362,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
      "kind": "フェス",
@@ -16439,14 +16439,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬（12/11〜13・出演日未定）",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
      "kind": "フェス",
@@ -16460,36 +16452,7 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬（12/11〜13・出演日未定）",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-12",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "歌声ナイトクラブ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬（12/11〜13・出演日未定）",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-11",
      "title": "GO OUT CAMP 冬",
      "kind": "フェス",
      "venue": "ふもとっぱら（静岡県）",
@@ -21204,14 +21167,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
      "kind": "フェス",
@@ -21225,14 +21180,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
      "kind": "フェス",
@@ -21245,14 +21192,6 @@
   "neu stand.": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
@@ -23202,6 +23141,14 @@
      "venue": "名古屋・新栄界隈（Diamond Hall ほか）（愛知県）",
      "source_url": "https://www.ragnet.co.jp/music-festival-winter",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
     }
    ]
   },
@@ -24195,19 +24142,6 @@
      "venue": "COMTEC PORTBASE（愛知）",
      "source_url": "https://www.ctv.co.jp/rockwave2026/",
      "confidence": "high"
-    }
-   ]
-  },
-  "銀座たけ内（DJ FUMIYA、SU）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬（12/11〜12/13のいずれか）",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://festival-life.com/169565",
-     "confidence": "low"
     }
    ]
   },
@@ -32031,14 +31965,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-27",
      "title": "梅田界隈 THE CIRCUIT '27",
      "kind": "フェス",
@@ -32763,14 +32689,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
      "kind": "フェス",
@@ -32783,14 +32701,6 @@
   "オフロードサービスタニグチ": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-11",
-     "title": "GO OUT CAMP 冬",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://www.gooutcamp.jp/winter/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-12",
      "title": "GO OUT CAMP 冬",
@@ -36819,6 +36729,14 @@
      "kind": "フェス",
      "venue": "福岡天神地区のライブハウス8会場（福岡県）",
      "source_url": "https://ontaq.jp/artist",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "COUNTDOWN JAPAN 26/27（12/31）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
      "confidence": "high"
     }
    ]
@@ -42754,14 +42672,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    },
-    {
      "date": "2027-02-23",
      "title": "HANGEKI FES（2/23）",
      "kind": "フェス",
@@ -42775,175 +42685,11 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    },
-    {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY'27",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
-     "confidence": "high"
-    }
-   ]
-  },
-  "KARDI": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "THE FIX": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "麋先生": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "怕胖團": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "康士坦的變化球": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "icyball冰球樂團": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "芒果醬": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "白安": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "PIZZALI": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "溫蒂漫步": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "傻子與白痴": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
-     "confidence": "high"
-    }
-   ]
-  },
-  "八十八顆芭樂籽": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-11",
-     "title": "Roving Nation Festival 漂遊者森林音樂祭",
-     "kind": "フェス",
-     "venue": "麗寶樂園リゾート（台湾）",
-     "source_url": "https://travel.yam.com/article/141824",
      "confidence": "high"
     }
    ]
@@ -45378,6 +45124,71 @@
      "kind": "フェス",
      "venue": "WWW・WWW X・WWWβ（東京都）",
      "source_url": "https://www-shibuya.jp/sp/schedule/020211.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "花譜": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ツミキ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "PORIN": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "みきまりあ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "meiyo": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "COUNTDOWN JAPAN 26/27（12/26）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
      "confidence": "high"
     }
    ]
