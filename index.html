@@ -342,6 +342,18 @@ function findArtist(name){
     for(const al of (DB.aliases&&DB.aliases[a])||[])if(nzName(al)===k)return a}
   return null;
 }
+// 検索：別名（カタカナ・略称）で探しても、正式名の公演が出るようにする（例：ユニゾン → UNISON SQUARE GARDEN）
+const kanaN=s=>nzName(s).replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96));
+const XAL={'ASIAN KUNG-FU GENERATION':['アジカン','アジアンカンフージェネレーション'],'BLUE ENCOUNT':['ブルエン','ブルーエンカウント'],'My Hair is Bad':['マイヘア','マイヘアーイズバッド'],'SUPER BEAVER':['スーパービーバー'],'MAN WITH A MISSION':['マンウィズ','マンウィズアミッション'],'Dragon Ash':['ドラゴンアッシュ'],'ORANGE RANGE':['オレンジレンジ'],'MONGOL800':['モンパチ','モンゴル800'],'Base Ball Bear':['ベボベ','ベースボールベアー'],'THE BACK HORN':['バックホーン'],'THE BAWDIES':['ボウディーズ'],'ACIDMAN':['アシッドマン'],'SHISHAMO':['シシャモ'],'sumika':['スミカ'],'UVERworld':['ウーバーワールド'],'Vaundy':['バウンディ']}; // 推しに登録が無いバンドの、検索用のよび名
+function aliasNames(q){ // 検索語に当たる推しの、正式名・別名の一覧
+  const k=kanaN(q),r=[];if(k.length<2)return r;
+  for(const [a,al] of [...Object.entries(DB.aliases||{}),...Object.entries(XAL)])if([a,...al].some(x=>{const n=kanaN(x);return k.length>2?n.includes(k):n.startsWith(k)}))r.push(a,...al);
+  return r;
+}
+function mkHit(q){ // 公演・フェスのデータ向け。名前は一部でなく全体で照合する（SiM などの短い名前の誤爆を防ぐ）
+  const ns=q?aliasNames(q).map(n=>JSON.stringify(n).toLowerCase()):[];
+  return o=>{if(!q)return true;const t=JSON.stringify(o).toLowerCase();return t.includes(q)||ns.some(n=>t.includes(n))};
+}
 const isRejected=name=>(DB.rejected||[]).some(r=>nzName(r)===nzName(name));
 // カタログ：大きなフェス等の出演者を、事前に集めたもの。ここにいる推しは、追加した瞬間に表示できる
 let CAT={artists:{}};
@@ -391,7 +403,8 @@ function slCard(e,i,rec){
   <details class="lu"><summary>セットリスト ${nSongs}曲</summary><ol class="sl">${li}</ol>${e.rehearsal&&e.rehearsal.length?`<div class="m" style="margin-top:6px">リハ：${esc(e.rehearsal.join('、'))}</div>`:''}${e.note?`<div class="m" style="margin-top:6px">※ ${esc(e.note)}</div>`:''}</details>${myBlock(e.artist,e.date,true)}${rec?stRow(slKey(e),slSnap(e)):''}</div></article>`}
 function renderSet(){
   const q=$('#q').value.trim().toLowerCase();
-  const L=SL.filter(e=>(!sel.size||sel.has(e.artist))&&(!q||(e.artist+' '+(e.name_in_source||'')+' '+dn(e.artist)+' '+e.event+' '+(e.tag_src||'')+' '+(e.venue||'')+' '+e.songs.map(x=>x.t||'').join(' ')).toLowerCase().includes(q)));
+  const AN=new Set((q?aliasNames(q):[]).map(nzName));
+  const L=SL.filter(e=>(!sel.size||sel.has(e.artist))&&(!q||AN.has(nzName(e.artist))||AN.has(nzName(e.name_in_source))||(e.artist+' '+(e.name_in_source||'')+' '+dn(e.artist)+' '+e.event+' '+(e.tag_src||'')+' '+(e.venue||'')+' '+e.songs.map(x=>x.t||'').join(' ')).toLowerCase().includes(q)));
   let h='',cur='',i=0;
   const shown=L.slice(0,SLN);
   for(const e of shown){const mk=e.date.slice(0,7);if(mk!==cur){cur=mk;h+=monHead(mk)}h+=slCard(e,i++)}
@@ -402,7 +415,7 @@ function renderSet(){
     :`<div class="empty"><div class="bb">NO RESULT</div><p>${q?`検索「${esc($('#q').value.trim())}」に合うセットリストはありません。`:'選んだ推しのセットリストは、まだありません。'}</p><p><button type="button" class="btn" data-reset="1">検索と推しの絞り込みを解除</button></p></div>`;
   const slu=SLSRC&&safe(SLSRC.url),credit=SLSRC?`<div class="credit">SETLIST BY　${slu?`<a href="${esc(slu)}" target="_blank" rel="noopener">${esc(SLSRC.name)}</a>`:esc(SLSRC.name)}<br>ご本人の了承をいただいて掲載しています</div>`:'';
   out.innerHTML=mnav+credit+(L.length?`<div class="count">${L.length}件　新しい順。「セットリスト」をおすと曲順が開きます${L.length>shown.length?`（いまは新しい${shown.length}件を表示。上の月ボタンか、一番下の「さらに表示」で過去の分も見られます）`:''}</div>${h}`:none)
-    +((q||sel.size===1)?`<div class="links" style="margin-top:18px"><span class="m">ほかのサイトでも探す：</span>${extLinks($('#q').value.trim()||dn([...sel][0]))}</div>`:'')+foot(SLSRC?`セットリストは、${esc(SLSRC.name)}をもとに掲載しています。曲順や表記に間違いがあるかもしれません`:'');
+    +((q||sel.size===1)?`<div class="links" style="margin-top:18px"><span class="m">ほかのサイトでも探す：</span>${extLinks(findArtist($('#q').value)||$('#q').value.trim()||dn([...sel][0]))}</div>`:'')+foot(SLSRC?`セットリストは、${esc(SLSRC.name)}をもとに掲載しています。曲順や表記に間違いがあるかもしれません`:'');
 }
 // 自分で書くセトリ（予想・実際）と答え合わせ。端末内に保存
 let MYSL={};try{MYSL=JSON.parse(localStorage.slmy||'{}')}catch{}
@@ -463,7 +476,7 @@ function slFests(){const m={};
     for(let n=0;n<10;n++){const k=e.event+'|'+d;(m[k]=m[k]||{name:e.event,start:d,end:d,venue:e.venue||'',status:'lineup',lineup:[],_sl:1});if(!m[k].lineup.includes(e.artist))m[k].lineup.push(e.artist);if(d>=end)break;d=nextDay(d)}}
   return Object.values(m)}
 function buildPast(tab,q,today){ // 過去は推し以外も全部出す（上の推しボタンで絞り込める）
-  const P=PE||{events:[],festivals:[]},hit=o=>!q||JSON.stringify(o).toLowerCase().includes(q);
+  const P=PE||{events:[],festivals:[]},hit=mkHit(q);
   const evs=P.events.filter(e=>e.date<today),seen=new Set(),res=[],absorbed=new Set();
   const inMy=a=>MYART&&MYART.has(a),okSel=a=>!sel.size||sel.has(a);
   const fl=[...P.festivals,...(DB.festivals||[])].filter(f=>{if(!f.start||f.start>=today)return false;const k=f.name+'|'+f.start;if(seen.has(k))return false;seen.add(k);return true});
@@ -720,7 +733,7 @@ function renderHelp(){
   ${st('ALL','推しのライブと、推しが出るフェスをまとめて見る')}
   ${st('LIVE','推しのライブだけ見る。載っていない単独ライブ（ワンマン・ツアーなど）は、「+ ADD」の LIVE から、アーティスト名と日付・公演名を入れて追加できます（1〜3分）')}
   ${st('FES','フェスを全部見る（複数日のフェスは、1日ずつ出ます）。「+ ADD」の FES から、載っていないフェスも追加できます')}
-  ${st('SETLIST','行ったライブ・フェスのセットリストが、新しい順に並びます。「セットリスト」をおすと曲順が開きます。上の推しボタンで絞り込めて、検索欄にバンド名・曲名・イベント名を入れても探せます。MY CAL の過去の記録から、同じ日のセットリストに飛べることもあります。セットリストは、ソノダマンさんの投稿をもとに、2025年10月ぶんから載せています。複数日のフェスで、どの日か分からないものは「10/25〜26」のように日付がならびます')}
+  ${st('SETLIST','行ったライブ・フェスのセットリストが、新しい順に並びます。「セットリスト」をおすと曲順が開きます。上の推しボタンで絞り込めて、検索欄にバンド名・曲名・イベント名を入れても探せます（「ユニゾン」などのカタカナや略称でもOK）。MY CAL の過去の記録から、同じ日のセットリストに飛べることもあります。セットリストは、ソノダマンさんの投稿をもとに、2025年10月ぶんから載せています。複数日のフェスで、どの日か分からないものは「10/25〜26」のように日付がならびます')}
   ${st('MY LIST','申込状況を記録したものだけが集まります。終わった分は「PAST」に残ります')}
   ${st('MY CAL','記録したものが、カレンダーで見られます。「Googleカレンダーに追加」や、まとめて書き出すこともできます。載っていない公演や、昔に行ったライブは「＋ 行ったライブを自分で記録する」から日付と公演名を入れて足せます（消すときは、カードの申込状況を「未記録」に）')}
   <h3 class="bb">GOOD TO KNOW</h3>
@@ -811,7 +824,7 @@ const PH={set:'バンド名・曲名・イベント名で探す',fes:'フェス�
 // 表示する項目を組み立てる（ライブとフェスを1本の時間順に）
 function build(tab,q,today){
   const evs=allEv().filter(e=>(e.date||'9999')>=today), res=[];
-  const hit=o=>!q||JSON.stringify(o).toLowerCase().includes(q);
+  const hit=mkHit(q);
   const fl=(DB.festivals||[]).filter(f=>f.tba||(f.end||f.start||'')>=today);
   const absorbed=new Set();
   const pushF=(f,m)=>{if(!f.start){res.push({f,m:[],day:'',d:'9999-TBA'});return}const ds=fesDays(f).filter(d=>d>=today);for(const d of (ds.length?ds:[f.start]))res.push({f,m,day:d,d})};
@@ -859,9 +872,11 @@ function render(){
   for(const x of list){const mo=(x.d||'').slice(0,7);const mk=/^\d{4}-\d\d$/.test(mo)?mo:'';
     if(mk!==cur){cur=mk;h+=mk?monHead(mk):'<div class="mon"><span class="j">日付未定</span></div>'}
     h+=x.sl?slCard(x.sl,i++,true):x.f?fesCard(x.f,x.m,i++,x.day):card(x.e,i++)}
+  const pn=!isPast&&canPast&&PE&&!list.length&&(q||sel.size)?buildPast(TAB,q,today).length:0; // 今後の予定が無くても、過去の公演があれば案内する
+  const pb=pn?`<p>終わった公演なら ${pn}件 あります。</p><p><button type="button" class="btn" data-past="1">過去の公演を見る</button></p>`:'';
   const none=isPast?`<div class="empty"><div class="bb">NO PAST</div><p>${q?`検索「${esc($('#q').value.trim())}」に合う過去の公演はありません。`:TAB==='fes'?'過去のフェスはまだありません。':'過去の公演はまだありません。'}</p><p class="m">セトリのある公演は2025年10月から、それ以外は2026年10月14日からです。</p></div>`:(!mineA().length&&!pend.length)?`<div class="empty"><div class="bb">ADD YOUR OSHI</div><p>右上の「+ ADD」から推しを追加してください。名前を入れると、ライブ・フェスの予定がここに並びます。</p><p><button type="button" class="btn" onclick="openAdd(true)">+ ADD ARTIST</button></p></div>`:TAB==='mine'?`<div class="empty"><div class="bb">NOTHING YET</div><p>各公演・フェスの「申込状況」から、検討中・申込済・当選などを記録すると、ここに集まります。</p></div>`
-    :(sel.size&&!q)?`<div class="empty"><div class="bb">NO SCHEDULE</div><p>${esc([...sel].join('、'))} の予定は、まだ見つかっていません。公式サイトで発表されると、自動で追加されます（毎日確認しています）。</p></div>`
-    :q||sel.size?`<div class="empty"><div class="bb">NO RESULT</div><p>${q?`検索「${esc($('#q').value.trim())}」に合うものはありません。`:'選んだ推しの予定はありません。'}</p><p><button type="button" class="btn" data-reset="1">検索と推しの絞り込みを解除</button></p></div>`
+    :(sel.size&&!q)?`<div class="empty"><div class="bb">NO SCHEDULE</div><p>${esc([...sel].join('、'))} の予定は、まだ見つかっていません。公式サイトで発表されると、自動で追加されます（毎日確認しています）。</p>${pb}</div>`
+    :q||sel.size?`<div class="empty"><div class="bb">NO RESULT</div><p>${q?`検索「${esc($('#q').value.trim())}」に合う今後の予定はありません。`:'選んだ推しの予定はありません。'}</p>${pb}<p><button type="button" class="btn" data-reset="1">検索と推しの絞り込みを解除</button></p></div>`
     :`<div class="empty"><div class="bb">NO SCHEDULE</div><p>いま追加している推しの、今後の予定は見つかっていません。公式サイトで発表されると自動で追加されます（毎日確認しています）。FES では、開催予定のフェスを全部見られます。</p></div>`;
   const cnt=isPast?`終わった公演・フェス ${list.length}件　推し以外も全部出ています。新しい順（セトリのある公演は2025年10月から、それ以外は2026年10月14日から。上の PAST をもう一度おすと今後の予定に戻ります）`:TAB==='fes'?`開催予定のフェス（日ごとに表示） ${list.length}件　推しが出る日は「推しが出演」と表示されます`
     :TAB==='all'?`${list.length}件　フェスは、推しが出演するものと申込状況を記録したものを表示（全部は FES で）`:`${list.length}件`;
