@@ -98,6 +98,7 @@ main{padding-bottom:70px}
 .links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:10px}
 .btn{display:inline-block;font-size:12.5px;color:var(--w);text-decoration:none;border:1px solid var(--w);padding:5px 14px;border-radius:2px;letter-spacing:.03em}
 .btn:hover,.btn:active{background:var(--w);color:var(--bg)}
+.credit{margin:16px 0 4px;padding:10px 14px;border-left:3px solid currentColor;font-size:13px;line-height:1.8}.credit a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .lnk{font-size:12px;color:var(--sub);text-decoration:underline;text-underline-offset:3px}
 .empty{padding:50px 0 30px}
 .empty .bb{font-size:52px;line-height:1;color:var(--w)}
@@ -399,7 +400,8 @@ function renderSet(){
   const mnav=ms.length>1?`<div id="mnav">${ms.map((k,j)=>`<button data-mj="${k}">${+k.slice(5)}月${j===0||k.slice(0,4)!==ms[j-1].slice(0,4)?`<small>${k.slice(2,4)}</small>`:''}</button>`).join('')}</div>`:'';
   const none=!SL.length?'<div class="empty"><div class="bb">LOADING</div><p>セットリストを読み込んでいます…</p></div>'
     :`<div class="empty"><div class="bb">NO RESULT</div><p>${q?`検索「${esc($('#q').value.trim())}」に合うセットリストはありません。`:'選んだ推しのセットリストは、まだありません。'}</p><p><button type="button" class="btn" data-reset="1">検索と推しの絞り込みを解除</button></p></div>`;
-  out.innerHTML=mnav+(L.length?`<div class="count">${L.length}件　新しい順。「セットリスト」をおすと曲順が開きます${L.length>shown.length?`（いまは新しい${shown.length}件を表示。上の月ボタンか、一番下の「さらに表示」で過去の分も見られます）`:''}</div>${h}`:none)
+  const slu=SLSRC&&safe(SLSRC.url),credit=SLSRC?`<div class="credit">SETLIST BY　${slu?`<a href="${esc(slu)}" target="_blank" rel="noopener">${esc(SLSRC.name)}</a>`:esc(SLSRC.name)}<br>ご本人の了承をいただいて掲載しています</div>`:'';
+  out.innerHTML=mnav+credit+(L.length?`<div class="count">${L.length}件　新しい順。「セットリスト」をおすと曲順が開きます${L.length>shown.length?`（いまは新しい${shown.length}件を表示。上の月ボタンか、一番下の「さらに表示」で過去の分も見られます）`:''}</div>${h}`:none)
     +((q||sel.size===1)?`<div class="links" style="margin-top:18px"><span class="m">ほかのサイトでも探す：</span>${extLinks($('#q').value.trim()||dn([...sel][0]))}</div>`:'')+foot(SLSRC?`セットリストは、${esc(SLSRC.name)}をもとに掲載しています。曲順や表記に間違いがあるかもしれません`:'');
 }
 // 自分で書くセトリ（予想・実際）と答え合わせ。端末内に保存
