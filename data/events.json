@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:10:33+09:00",
+ "updated": "2026-12-15T07:08:54+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -44,67 +44,6 @@
   "go!go!vanillas"
  ],
  "events": [
-  {
-   "artist": "Age Factory",
-   "date": "2026-12-14",
-   "title": "F-LAGSTUF-F presents “NOW HERE”",
-   "kind": "対バン",
-   "venue": "Shibuya LOVEZ（東京都）",
-   "with": "Paledusk / DONGURIZU",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/flagstuff-nowhere/",
-   "sale_info": "1Fスタンディング・2F&3Fバルコニー指定席 6,000円（税込・ドリンク代別） 開場17:00 開演18:00",
-   "source_url": "https://agefactory.biz/",
-   "confidence": "high"
-  },
-  {
-   "artist": "HEY-SMITH",
-   "date": "2026-12-14",
-   "title": "SKAramble Japan",
-   "kind": "対バン",
-   "venue": "愛知（名古屋COMTEC PORTBASE）",
-   "source_url": "https://hey-smith.com/live?y=2026&m=12",
-   "confidence": "high",
-   "with": "東京スカパラダイスオーケストラ, Mad Caddies, カライドスコープ",
-   "sale_info": "1F 6,000円／2F 6,500円。開場16:30/開演17:30。e+の一般発売は「予定枚数終了」（2026-12-13確認）",
-   "ticket_name": "イープラス",
-   "sales": [
-    {
-     "label": "オフィシャル1次先行（抽選）",
-     "start": "2026-09-10",
-     "end": "2026-09-20",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "19:00〜23:59"
-    },
-    {
-     "label": "オフィシャル2次先行（抽選）",
-     "start": "2026-10-03",
-     "end": "2026-10-11",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "12:00〜23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-11-01",
-     "end": "2026-12-13",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "先着。11/1 10:00開始、最終日18:00まで"
-    }
-   ],
-   "ticket_url": "https://eplus.jp/skaramblejapan/"
-  },
-  {
-   "artist": "go!go!vanillas",
-   "date": "2026-12-14",
-   "title": "go!go!vanillas Asia Tour 2026（台湾 振替公演）",
-   "kind": "ワンマン",
-   "venue": "THE WALL LIVE HOUSE（台湾・台北）",
-   "ticket_name": "ツアー特設サイト",
-   "ticket_url": "https://ggv-asiatour2026.jp/",
-   "sale_info": "開場19:30 開演20:00（7/10 公演が台風で延期になった振替。元のチケットはそのまま有効）",
-   "source_url": "https://gogovanillas.com/news/detail/5644",
-   "confidence": "high"
-  },
   {
    "artist": "HEY-SMITH",
    "date": "2026-12-15",
@@ -915,7 +854,7 @@
    "with": "あいみょんがヘッドライナー",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/1398280001-P0030010P021001?P1=0175",
-   "sale_info": "開場9:00 開演11:00",
+   "sale_info": "開場9:00 開演11:00。1日券・2日通し券は完売",
    "sales": [
     {
      "label": "オフィシャル最速先行",
@@ -951,6 +890,13 @@
      "end": "2026-11-07",
      "url": "https://eplus.jp/sf/detail/1398280001-P0030010P021001?P1=0175",
      "note": "11/7 10:00〜23:59。受付終了"
+    },
+    {
+     "label": "公式トレード（チケプラトレード）",
+     "start": "2026-11-20",
+     "end": "2026-12-18",
+     "url": "https://www.merryrockparade.jp/",
+     "note": "11/20 12:00〜12/18 11:59。1日券・2日通し券"
     }
    ],
    "source_url": "https://www.aimyong.net/news/detail/3666",
@@ -973,7 +919,17 @@
    "kind": "フェス",
    "venue": "ポートメッセなごや（愛知県）",
    "source_url": "https://10-feet.kyoto/contents/1113563",
-   "confidence": "high"
+   "confidence": "high",
+   "sale_info": "開場9:00 開演11:00。1日券・2日通し券は完売",
+   "sales": [
+    {
+     "label": "公式トレード（チケプラトレード）",
+     "start": "2026-11-20",
+     "end": "2026-12-18",
+     "url": "https://www.merryrockparade.jp/",
+     "note": "11/20 12:00〜12/18 11:59。1日券・2日通し券"
+    }
+   ]
   },
   {
    "artist": "BUMP OF CHICKEN",
@@ -1030,6 +986,13 @@
      "end": "2026-10-25",
      "url": "https://eplus.jp/sf/detail/1398280001",
      "note": "10/16 18:00〜10/25 23:59"
+    },
+    {
+     "label": "MIRAGEチケット 一般発売（先着）",
+     "start": "2026-12-09",
+     "end": "2026-12-19",
+     "url": "https://eplus.jp/sf/detail/1398280001",
+     "note": "12/9 0:00〜12/19 23:59。e+で受付中（2026-12-15確認）"
     }
    ],
    "source_url": "https://eplus.jp/sf/detail/1398280001",
@@ -1300,7 +1263,16 @@
    "venue": "ポートメッセなごや（愛知）",
    "ticket_url": "https://www.merryrockparade.jp/",
    "source_url": "https://yabaitshirtsyasan.com/live/295750/",
-   "confidence": "high"
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "MIRAGEチケット 一般発売（先着）",
+     "start": "2026-12-09",
+     "end": "2026-12-19",
+     "url": "https://eplus.jp/sf/detail/1398280001",
+     "note": "12/9 0:00〜12/19 23:59。e+で受付中（2026-12-15確認）"
+    }
+   ]
   },
   {
    "artist": "Age Factory",
@@ -2152,19 +2124,6 @@
    "confidence": "high",
    "sales": [
     {
-     "label": "ファンクラブ先行（Fモバ）",
-     "start": "2026-09-29",
-     "end": "2026-10-05",
-     "url": "https://va.pia.jp/SpLotResult.do?slcd=VR031",
-     "note": "抽選"
-    },
-    {
-     "label": "公式リセール",
-     "start": "2026-12-14",
-     "end": "2026-12-16",
-     "note": "抽選・手数料あり"
-    },
-    {
      "label": "Fモバ先行（抽選）",
      "start": "2026-09-29",
      "end": "2026-10-05",
@@ -2435,7 +2394,7 @@
    "venue": "INTEX大阪（大阪）",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/radiocrazy2026/",
-   "sale_info": "1日券13,500円 / 開場10:00 開演11:00。公式の出演枠は番組名のみで、本人名での出演は未確認",
+   "sale_info": "1日券13,500円 / 開場10:00 開演11:00。『802 PSY TONE RADIO』は R STAGE（4号館）15:10〜。公式の出演枠は番組名のみで、本人名での出演は未確認",
    "sales": [
     {
      "label": "オフィシャル6次受付（抽選）",
@@ -2457,6 +2416,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/radiocrazy2026/",
      "note": "12/2 19:00〜12/6 23:59"
+    },
+    {
+     "label": "トレード（購入）抽選受付",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://eplus.jp/radiocrazy2026/",
+     "note": "12/11 12:00〜12/14 23:59。受付終了。1日券（12/27）などが対象"
     }
    ],
    "source_url": "https://radiocrazy.fm/artist/",
@@ -2472,19 +2438,6 @@
    "source_url": "https://fmsp.amob.jp/mob/news/diarKijiShw.php?site=F&ima=0255&id=309128",
    "confidence": "high",
    "sales": [
-    {
-     "label": "ファンクラブ先行（Fモバ）",
-     "start": "2026-09-29",
-     "end": "2026-10-05",
-     "url": "https://va.pia.jp/SpLotResult.do?slcd=VR031",
-     "note": "抽選"
-    },
-    {
-     "label": "公式リセール",
-     "start": "2026-12-14",
-     "end": "2026-12-16",
-     "note": "抽選・手数料あり"
-    },
     {
      "label": "Fモバ先行（抽選）",
      "start": "2026-09-29",
@@ -2547,6 +2500,34 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/radiocrazy2026/",
      "note": "12/2 19:00〜12/6 23:59"
+    },
+    {
+     "label": "RADIPASS PLATINUM 特別受付（抽選）",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/14 12:00〜12/20 23:59。会員限定（新規入会は対象外の条件あり）"
+    },
+    {
+     "label": "FM802番組特別受付（抽選）",
+     "start": "2026-12-17",
+     "end": "2026-12-20",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "番組の放送時間内に受付。Sコードが必要"
+    },
+    {
+     "label": "RADIPASS GOLD 特別受付【ラストチャンス】（抽選）",
+     "start": "2026-12-20",
+     "end": "2026-12-23",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/20 12:00〜12/23 23:59。会員限定"
+    },
+    {
+     "label": "ローソンチケット トレード受付（抽選）",
+     "start": "2026-12-23",
+     "end": "2026-12-24",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/23 12:00〜12/24 11:59。公式リセール"
     }
    ],
    "source_url": "https://eplus.jp/radiocrazy2026/",
@@ -2806,7 +2787,9 @@
      "note": "12/11 10:00〜12/27 23:59。受付中（e+表示）"
     }
    ],
-   "sale_info": "開場18:00/開演19:00。8/16の券が有効。チケット詳細は後日案内"
+   "sale_info": "開場18:00/開演19:00。8/16の券が有効。e+でスマチケ受取の一般発売（先着）を12/27 23:59まで受付中（2026-12-15確認）",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/tochsh-k-ip/"
   },
   {
    "artist": "ROTTENGRAFFTY",
@@ -2915,21 +2898,29 @@
      "label": "RADIPASS PLATINUM 特別受付（抽選）",
      "start": "2026-12-14",
      "end": "2026-12-20",
-     "url": "https://funky802.com/platinum/",
-     "note": "SOLD OUT分の特別受付。対象券種は記載なし"
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/14 12:00〜12/20 23:59。会員限定（新規入会は対象外の条件あり）"
     },
     {
      "label": "FM802番組特別受付（抽選）",
      "start": "2026-12-17",
      "end": "2026-12-20",
-     "url": "https://funky802.com/site/pickup_detail/7274",
-     "note": "SOLD OUT分。番組で発表されるSコードが必要"
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "番組の放送時間内に受付。Sコードが必要"
     },
     {
      "label": "RADIPASS GOLD 特別受付【ラストチャンス】（抽選）",
      "start": "2026-12-20",
-     "url": "https://funky802.com/gold/",
-     "note": "12/20開始予定。締切の記載なし"
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/20 12:00〜12/23 23:59。会員限定",
+     "end": "2026-12-23"
+    },
+    {
+     "label": "ローソンチケット トレード受付（抽選）",
+     "start": "2026-12-23",
+     "end": "2026-12-24",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/23 12:00〜12/24 11:59。公式リセール"
     }
    ],
    "source_url": "https://eplus.jp/radiocrazy2026/",
@@ -3028,7 +3019,7 @@
    "venue": "INTEX大阪（大阪）",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/radiocrazy2026/",
-   "sale_info": "1日券13,500円 / 開場10:00 開演11:00",
+   "sale_info": "1日券13,500円 / 開場10:00 開演11:00。Z STAGE（6号館）17:50〜",
    "sales": [
     {
      "label": "オフィシャル3次抽選",
@@ -3069,7 +3060,7 @@
      "start": "2026-12-11",
      "end": "2026-12-14",
      "url": "https://eplus.jp/radiocrazy2026/",
-     "note": "12/11 12:00〜12/14 23:59。3日通し券・2日通し券（12/26・12/28）が対象"
+     "note": "12/11 12:00〜12/14 23:59。3日通し券・2日通し券（12/26・12/28）が対象。受付終了"
     }
    ],
    "source_url": "https://eplus.jp/radiocrazy2026/",
@@ -3081,7 +3072,7 @@
    "title": "FM802 ROCK FESTIVAL RADIO CRAZY 2026（12/28 TenTwenty として出演）",
    "kind": "フェス",
    "venue": "INTEX大阪（大阪）",
-   "sale_info": "バンド TenTwenty 名義での出演。開場10:00／開演11:00",
+   "sale_info": "バンド TenTwenty 名義での出演。R STAGE（4号館）17:10〜。開場10:00／開演11:00",
    "source_url": "https://radiocrazy.fm/artist/",
    "confidence": "high",
    "sales": [
@@ -3098,6 +3089,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/radiocrazy2026/",
      "note": "12/2 19:00〜12/6 23:59"
+    },
+    {
+     "label": "トレード（購入）抽選受付",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://eplus.jp/radiocrazy2026/",
+     "note": "12/11 12:00〜12/14 23:59。受付終了。3日通し券・2日通し券（12/26・12/28）が対象"
     }
    ]
   },
@@ -3299,7 +3297,7 @@
    "title": "COUNTDOWN JAPAN 26/27（12/29）",
    "kind": "フェス",
    "venue": "幕張メッセ 国際展示場（千葉）",
-   "sale_info": "第1弾出演者（日別発表）。第1次抽選先行 10/14〜10/20 16:00（公式アプリ「Jフェス」）",
+   "sale_info": "全券種売り切れ。一般発売・当日券の予定なし。公式リセールの申込は12/14 16:00で終了",
    "source_url": "https://festival-life.com/168983",
    "confidence": "high",
    "sales": [
@@ -3314,7 +3312,7 @@
      "start": "2026-12-07",
      "end": "2026-12-14",
      "url": "https://countdownjapan.jp/",
-     "note": "12/7 16:00〜12/14 16:00。全券種売り切れ。全日程共通の表記"
+     "note": "12/7 16:00〜12/14 16:00。受付終了。抽選結果は12/17 16:00発表予定。全日程共通の表記"
     }
    ],
    "ticket_url": "https://countdownjapan.jp/"
@@ -3329,19 +3327,6 @@
    "source_url": "https://fmsp.amob.jp/mob/news/diarKijiShw.php?site=F&ima=0255&id=309128",
    "confidence": "high",
    "sales": [
-    {
-     "label": "ファンクラブ先行（Fモバ）",
-     "start": "2026-09-29",
-     "end": "2026-10-05",
-     "url": "https://va.pia.jp/SpLotResult.do?slcd=VR031",
-     "note": "抽選"
-    },
-    {
-     "label": "公式リセール",
-     "start": "2026-12-14",
-     "end": "2026-12-16",
-     "note": "抽選・手数料あり"
-    },
     {
      "label": "Fモバ先行（抽選）",
      "start": "2026-09-29",
@@ -3471,7 +3456,7 @@
    "title": "COUNTDOWN JAPAN 26/27（12/31）",
    "kind": "フェス",
    "venue": "幕張メッセ 国際展示場（千葉）",
-   "sale_info": "第1弾出演者（日別発表）。第1次抽選先行 10/14〜10/20 16:00（公式アプリ「Jフェス」）",
+   "sale_info": "開場12:30 開演15:40。全券種完売（一般発売・当日券なし）。公式リセールの申込は終了",
    "source_url": "https://festival-life.com/168983",
    "confidence": "high",
    "sales": [
@@ -3547,7 +3532,7 @@
    ],
    "source_url": "https://www.shankofficial.com/news/9b49421f-51f3-4652-8cd3-89418707cd11",
    "confidence": "high",
-   "sale_info": "COSMO STAGE 18:40〜（タイムテーブル発表済み）"
+   "sale_info": "COSMO STAGE 18:40〜（タイムテーブル発表済み）。全券種完売（一般発売・当日券なし）。公式リセールの申込は終了"
   },
   {
    "artist": "TenTwenty",
@@ -3555,7 +3540,7 @@
    "title": "COUNTDOWN JAPAN 26/27（12/31）",
    "kind": "フェス",
    "venue": "幕張メッセ 国際展示場（千葉）",
-   "sale_info": "開場12:30 開演15:40",
+   "sale_info": "開場12:30 開演15:40。全券種完売（一般発売・当日券なし）。公式リセールの申込は終了",
    "source_url": "https://countdownjapan.jp/",
    "confidence": "high",
    "sales": [
@@ -3607,19 +3592,6 @@
    "source_url": "https://fmsp.amob.jp/mob/news/diarKijiShw.php?site=F&ima=0255&id=309128",
    "confidence": "high",
    "sales": [
-    {
-     "label": "ファンクラブ先行（Fモバ）",
-     "start": "2026-09-29",
-     "end": "2026-10-05",
-     "url": "https://va.pia.jp/SpLotResult.do?slcd=VR031",
-     "note": "抽選"
-    },
-    {
-     "label": "公式リセール",
-     "start": "2026-12-14",
-     "end": "2026-12-16",
-     "note": "抽選・手数料あり"
-    },
     {
      "label": "Fモバ先行（抽選）",
      "start": "2026-09-29",
@@ -3708,7 +3680,7 @@
    "kind": "対バン",
    "venue": "川崎CLUB CITTA'（神奈川）",
    "with": "Wienners",
-   "ticket_name": "ローソンチケット（オフィシャル先行）",
+   "ticket_name": "ローソンチケット",
    "ticket_url": "https://l-tike.com/yabaitshirtsyasan/",
    "sale_info": "開場17:45／開演18:30。前売5,500円（税込）",
    "sales": [
@@ -3760,6 +3732,12 @@
      "end": "2026-11-24",
      "url": "https://l-tike.com/yabaitshirtsyasan/",
      "note": "受付終了。顧客倶楽部は https://kokyaku.club/contents/1128608"
+    },
+    {
+     "label": "一般発売（ローソンチケット）",
+     "start": "2026-12-13",
+     "url": "https://l-tike.com/yabaitshirtsyasan/",
+     "note": "10:00〜。終了日と抽選/先着の別は公式ページに記載なし。4枚まで"
     }
    ],
    "source_url": "https://yabaitshirtsyasan.com/news/299725/",
@@ -5666,7 +5644,7 @@
    "with": "The Ravens、PUFFY",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/theravens/",
-   "sale_info": "開場17:00／開演18:00。出演 The Ravens・PUFFY・マキシマム ザ ホルモン。日付は e+・The Ravens公式・ホルモン公式NEWS（11/24）とも1/24（日）。ホルモン公式LIVEページの1/27表記は誤記の可能性（要確認）。前売6,900円",
+   "sale_info": "開場17:00／開演18:00。出演 The Ravens・PUFFY・マキシマム ザ ホルモン。前売6,900円。一般発売日は未確認",
    "sales": [
     {
      "label": "オフィシャル先行（抽選）",
@@ -5686,7 +5664,7 @@
      "start": "2026-12-07",
      "end": "2026-12-13",
      "url": "https://eplus.jp/theravens/",
-     "note": "12/7 12:00〜12/13 23:59。受付中"
+     "note": "12/7 12:00〜12/13 23:59。受付終了"
     }
    ],
    "source_url": "https://theravens.jp/live/b8c16627-04c5-4da4-8d14-08672ea95ae7",
@@ -6613,9 +6591,17 @@
    "kind": "対バン",
    "venue": "アスティとくしま 多目的ホール（徳島）",
    "with": "MAN WITH A MISSION",
-   "sale_info": "ゲスト出演（11/14発表）。公式では未確認",
+   "sale_info": "ゲスト出演（10-FEET公式に掲載）。開場開演・料金・一般発売は10-FEET公式に記載なし",
    "source_url": "https://10-feet.kyoto/contents/1128062",
-   "confidence": "high"
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "MWAM OFFICIAL HP先行",
+     "end": "2026-11-23",
+     "url": "https://10-feet.kyoto/contents/1128061",
+     "note": "〜11/23 23:59。受付終了"
+    }
+   ]
   },
   {
    "artist": "9mm Parabellum Bullet",
@@ -6780,8 +6766,23 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3034",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ブラザートム",
@@ -6987,9 +6988,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3034",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
    ],
-   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ブラザートム",
@@ -7038,7 +7054,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "名古屋 BOTTOM LINE（愛知）",
-   "sale_info": "全席指定5,500円（ドリンク別）。2回公演",
+   "sale_info": "全席指定5,500円（ドリンク別）。2回公演。1部 開場17:30／開演18:00、2部 開場20:00／開演20:30。1部・2部とも予定枚数終了（e+）",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -7256,7 +7272,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "Billboard Live OSAKA（大阪）",
-   "sale_info": "BOX 14,300円(2名)/S 6,600円/R 5,500円/カジュアル 5,500円（1ドリンク付）",
+   "sale_info": "BOX 14,300円(2名)/S 6,600円/R 5,500円/カジュアル 5,500円（1ドリンク付）。1部 開場16:30／開演17:30、2部 開場19:30／開演20:30。e+分は予定枚数終了（Billboard Live 公式の残席は未確認）",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -7668,7 +7684,7 @@
    "kind": "対バン",
    "venue": "松阪マクサ（三重）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "ゲスト出演（11/14発表）。公式では未確認",
+   "sale_info": "ゲスト出演（SHANK公式に掲載）。開場17:30／開演18:00。オールスタンディング5,200円・学割3,800円（税込・ドリンク別）",
    "source_url": "https://www.shankofficial.com/news/f9bb08f1-d3f9-45a9-8c75-b6c037bdbeba",
    "confidence": "high",
    "sales": [
@@ -7714,8 +7730,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "end": "2027-02-11",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/19 10:00〜2/11 18:00（イープラス）"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ブラザートム",
@@ -7807,7 +7839,7 @@
    "kind": "対バン",
    "venue": "LiveHouse浜松窓枠（静岡）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "ゲスト出演（11/14発表）。公式では未確認",
+   "sale_info": "ゲスト出演（SHANK公式に掲載）。開場16:45／開演17:30。オールスタンディング5,200円・学割3,800円（税込・ドリンク別）",
    "source_url": "https://www.shankofficial.com/news/f9bb08f1-d3f9-45a9-8c75-b6c037bdbeba",
    "confidence": "high",
    "sales": [
@@ -7842,9 +7874,25 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "end": "2027-02-12",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/19 10:00〜2/12 18:00（イープラス）"
     }
    ],
-   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ブラザートム",
@@ -8008,7 +8056,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "札幌 時計台ホール（北海道）",
-   "sale_info": "整理番号付自由席5,500円（ドリンク別）",
+   "sale_info": "整理番号付自由席5,500円（ドリンク別）。開場19:15／開演19:45。完売（一般発売なし）",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -8336,8 +8384,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "end": "2027-02-18",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/19 10:00〜2/18 18:00（イープラス）"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "Mrs. GREEN APPLE",
@@ -8477,9 +8541,25 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "end": "2027-02-19",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/19 10:00〜2/19 18:00（イープラス）"
     }
    ],
-   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -8495,6 +8575,20 @@
      "end": "2026-10-25",
      "url": "https://eplus.jp/longman-nobrakes/",
      "note": "10/25 23:59締切（終了）。開始日は記載なし"
+    },
+    {
+     "label": "先着先行受付",
+     "start": "2026-10-26",
+     "end": "2026-10-29",
+     "url": "https://eplus.jp/longman-nobrakes/",
+     "note": "12:00〜23:59。終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-11-01",
+     "end": "2027-02-20",
+     "url": "https://eplus.jp/longman-nobrakes/",
+     "note": "11/1 12:00〜2/20 23:59。受付中"
     }
    ],
    "ticket_name": "イープラス",
@@ -8676,7 +8770,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "Billboard Live YOKOHAMA（神奈川）",
-   "sale_info": "DXデュオ 14,300円(2名)/DXカウンター 6,600円/S 6,600円/R 5,500円/カジュアル 5,500〜6,600円",
+   "sale_info": "DXデュオ 14,300円(2名)/DXカウンター 6,600円/S 6,600円/R 5,500円/カジュアル 5,500〜6,600円。1部 開場15:00／開演16:00、2部 開場18:00／開演19:00",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -8760,7 +8854,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "Billboard Live TOKYO（東京）",
-   "sale_info": "DXデュオ 15,400円(2名)/デュオ 14,300円(2名)/DXカウンター 7,700円/S 6,600円/R 5,500円/カジュアル 5,500円",
+   "sale_info": "DXデュオ 15,400円(2名)/デュオ 14,300円(2名)/DXカウンター 7,700円/S 6,600円/R 5,500円/カジュアル 5,500円。1部 開場16:30／開演17:30、2部 開場19:30／開演20:30",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -9169,7 +9263,7 @@
    "title": "SLOW SHANK TOUR 2027",
    "kind": "その他",
    "venue": "THE CLUB NAGASAKI（長崎）",
-   "sale_info": "S 6,600円/DXペア 15,000円/A 5,500円/Aペア 13,000円",
+   "sale_info": "S 6,600円/DXペア 15,000円/A 5,500円/Aペア 13,000円。1部 開場15:00／開演16:00、2部 開場18:30／開演19:30。完売（一般発売なし）",
    "sales": [
     {
      "label": "オフィシャルHP先行(抽選)",
@@ -9453,7 +9547,7 @@
    "venue": "東京国際フォーラム ホールA（東京都）",
    "with": "グランドフィルハーモニック東京（指揮：井田勝大）",
    "ticket_name": "チケットボード（オフィシャル先行）",
-   "ticket_url": "https://ticket.tickebo.jp/sn/10-FEET_ORCHESTRA_of",
+   "ticket_url": "https://ticket.tickebo.jp/sn/10-FEET_ORCHESTRA_of02",
    "sale_info": "開場17:30／開演18:30。全席指定 9,900円（税込）。1公演1申込4枚まで。一般発売は未発表",
    "sales": [
     {
@@ -9712,7 +9806,7 @@
      "start": "2026-12-01",
      "end": "2026-12-14",
      "url": "https://eplus.jp/mwam2027/0306/",
-     "note": "12/1 12:00〜12/14 23:59。受付中"
+     "note": "12/1 12:00〜12/14 23:59。受付終了"
     }
    ],
    "source_url": "https://www.55mth.com/pc/news/index.php?news_category_id=3",
@@ -9848,7 +9942,9 @@
    ],
    "source_url": "https://www.shankofficial.com/news/0a6f5ebc-7cab-4b9f-b5a8-3b996215d7c1",
    "confidence": "high",
-   "artist": "SHANK"
+   "artist": "SHANK",
+   "sale_info": "開場13:00／開演14:00。料金は公式に記載なし",
+   "with": "KNOCK OUT MONKEY ほか"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -10257,8 +10353,23 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3035",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -10275,6 +10386,40 @@
      "end": "2026-11-29",
      "url": "https://anisama.tv/2027/fukuoka/tickets/",
      "note": "11/29 23:59まで。開始日はページに記載なし"
+    },
+    {
+     "label": "animelo mix／animelo+ 会員限定 先行抽選",
+     "start": "2026-12-04",
+     "end": "2026-12-13",
+     "url": "https://anisama.tv/2027/fukuoka/tickets/",
+     "note": "抽選。12:00〜23:59。終了"
+    },
+    {
+     "label": "タカチケット／ユニバーサルエリア席 1次先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13",
+     "url": "https://anisama.tv/2027/fukuoka/tickets/",
+     "note": "抽選。12:00〜23:59。終了"
+    },
+    {
+     "label": "アニサマ×ぴあ先行",
+     "start": "2026-12-18",
+     "end": "2027-01-11",
+     "url": "https://anisama.tv/2027/fukuoka/tickets/",
+     "note": "12/18 12:00〜1/11 23:59。方式の記載なし"
+    },
+    {
+     "label": "タカチケット／ユニバーサルエリア席 2次先行",
+     "start": "2026-12-18",
+     "end": "2027-01-11",
+     "url": "https://anisama.tv/2027/fukuoka/tickets/",
+     "note": "抽選。12/18 12:00〜1/11 23:59"
+    },
+    {
+     "label": "公式ツアー（tabiwaトラベル）",
+     "start": "2026-12-18",
+     "url": "https://anisama.tv/2027/fukuoka/tickets/",
+     "note": "先着。12:00〜。終了日の記載なし"
     }
    ],
    "source_url": "https://yabaitshirtsyasan.com/news/299640/",
@@ -10396,9 +10541,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3035",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
    ],
-   "sale_info": "開場15:30／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場15:30／開演17:00。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -10850,8 +11010,23 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/10 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://www.gip-web.co.jp/schedule/detail/8653",
+     "note": "12/19 10:00〜。ローソンチケット・チケットぴあ・イープラス。締切の記載なし"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -10859,7 +11034,7 @@
    "title": "MEGA VEGAS 2027（3/20）",
    "kind": "フェス",
    "venue": "神戸ワールド記念ホール（兵庫）",
-   "sale_info": "出演日未定（公式・フェス公式とも未発表）。1DAY 11,500円／2DAY 22,000円／VIP 1DAY 28,000円／VIP 2DAY 54,000円（税込）。出演日は3/20で確定（公式の日割り発表 2026-11-29確認）／公式LIVEでは3/20と記載（主催の日割りは未確認）",
+   "sale_info": "出演日は3/20（土）（e+の日別出演者に明記）。1DAY 11,500円／2DAY 22,000円／VIP 1DAY 28,000円／VIP 2DAY 54,000円（税込）。受付は3次先行まで終了、次の受付は未発表（2026-12-15確認）",
    "source_url": "https://eplus.jp/sf/detail/4203630001",
    "confidence": "high",
    "ticket_url": "https://eplus.jp/megavegas",
@@ -10992,9 +11167,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/10 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://www.gip-web.co.jp/schedule/detail/8653",
+     "note": "12/19 10:00〜。ローソンチケット・チケットぴあ・イープラス。締切の記載なし"
     }
    ],
-   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "SHANK",
@@ -11496,7 +11686,7 @@
    "kind": "対バン",
    "venue": "Zepp Sapporo（北海道）",
    "with": "MAN WITH A MISSION",
-   "sale_info": "ゲスト出演（11/14発表）。公式では未確認",
+   "sale_info": "ゲスト出演（SHANK公式に掲載）。開場18:00／開演19:00。1Fスタンディング6,500円・2F指定席7,500円（学割あり・ドリンク別）",
    "source_url": "https://www.shankofficial.com/news/77985a23-32f9-4fc6-a19e-c6f72788d2b8",
    "confidence": "high",
    "sales": [
@@ -11580,8 +11770,23 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3036",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
-   ]
+   ],
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "10-FEET",
@@ -11590,7 +11795,7 @@
    "kind": "対バン",
    "venue": "サッポロファクトリーホール（北海道）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30",
+   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30。公演名の伏せ字は「〜2本武道館〜」と発表",
    "source_url": "https://realsound.jp/2026/10/post-2550509.html",
    "confidence": "high",
    "sales": [
@@ -11635,9 +11840,24 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/07 12:00〜12/13 18:00。受付終了"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-19",
+     "url": "https://sogotokyo.com/live_information/detail/3036",
+     "note": "12/19 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
    ],
-   "sale_info": "開場17:30／開演18:30。全席指定10,000円（税込）。未就学児入場不可"
+   "sale_info": "開場17:30／開演18:30。全席指定10,000円（税込）。未就学児入場不可",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
    "artist": "coldrain",
@@ -11742,6 +11962,13 @@
      "end": "2027-04-02",
      "url": "https://eplus.jp/heysmith_AOJ47tour/",
      "note": "先着 19:00〜"
+    },
+    {
+     "label": "Tシャツ付きチケット／Tシャツ単品（先着）",
+     "start": "2026-12-12",
+     "end": "2027-02-28",
+     "url": "https://eplus.jp/heysmith_AOJ47tour/",
+     "note": "12/12 19:00〜2/28 23:59。受付中"
     }
    ]
   },
@@ -11941,7 +12168,7 @@
    "venue": "川崎 東扇島東公園特設会場（神奈川）",
    "ticket_name": "ぴあ",
    "ticket_url": "https://w.pia.jp/t/deadpopfest27/",
-   "sale_info": "オフィシャル3次先行 12/4(金)18:00〜12/20(日)23:59",
+   "sale_info": "開場9:00／開演11:30。オフィシャル3次先行 12/4(金)18:00〜12/20(日)23:59",
    "sales": [
     {
      "label": "オフィシャル3次先行",
@@ -12069,7 +12296,7 @@
    "kind": "対バン",
    "venue": "GORILLA HALL OSAKA（大阪）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30",
+   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30。公演名の伏せ字は「〜2本武道館〜」と発表",
    "source_url": "https://realsound.jp/2026/10/post-2550509.html",
    "confidence": "high",
    "sales": [
@@ -12134,7 +12361,7 @@
    "kind": "対バン",
    "venue": "高松festhalle（香川）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30",
+   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30。公演名の伏せ字は「〜2本武道館〜」と発表",
    "source_url": "https://realsound.jp/2026/10/post-2550509.html",
    "confidence": "high",
    "sales": [
@@ -12572,7 +12799,7 @@
    "kind": "対バン",
    "venue": "広島CLUB QUATTRO（広島）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30",
+   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30。公演名の伏せ字は「〜2本武道館〜」と発表",
    "source_url": "https://realsound.jp/2026/10/post-2550509.html",
    "confidence": "high",
    "sales": [
@@ -12624,7 +12851,7 @@
    "kind": "対バン",
    "venue": "福岡UNITEDLAB（福岡）",
    "with": "G-FREAK FACTORY",
-   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30",
+   "sale_info": "前売5,500円（ドリンク別）。開場17:45/開演18:30。公演名の伏せ字は「〜2本武道館〜」と発表",
    "source_url": "https://realsound.jp/2026/10/post-2550509.html",
    "confidence": "high",
    "sales": [
@@ -12717,6 +12944,13 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "サンデーフォーク SFP WEB会員先行（抽選）",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://www.sundayfolk.com/liveinfo/524i3s2",
+     "note": "12/11 10:00〜12/14 23:59。受付終了。一般発売は未確認"
     }
    ]
   },
@@ -12830,6 +13064,13 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "サンデーフォーク SFP WEB会員先行（抽選）",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://www.sundayfolk.com/liveinfo/524i3s2",
+     "note": "12/11 10:00〜12/14 23:59。受付終了。一般発売は未確認"
     }
    ],
    "sale_info": "開場17:30／開演18:30。全席指定10,000円（税込）。未就学児入場不可"
@@ -13006,7 +13247,30 @@
    "ticket_url": "https://www.arabaki.com/ticket/",
    "ticket_name": "ARABAKI 公式チケット案内",
    "source_url": "https://www.arabaki.com/lineup/",
-   "confidence": "low"
+   "confidence": "low",
+   "sales": [
+    {
+     "label": "GTR会員限定 超最速先行（入場券）",
+     "start": "2026-11-27",
+     "end": "2026-12-03",
+     "url": "https://www.arabaki.com/ticket/",
+     "note": "抽選。12:00〜23:59。終了"
+    },
+    {
+     "label": "GTR会員限定 超最速アンコール先行／岩盤先行",
+     "start": "2026-12-04",
+     "end": "2026-12-06",
+     "url": "https://www.arabaki.com/ticket/",
+     "note": "GTRは抽選、岩盤は先着。10:00〜23:59。終了"
+    },
+    {
+     "label": "オフィシャルサイト先行（先着）",
+     "start": "2026-12-08",
+     "end": "2026-12-24",
+     "url": "https://www.arabaki.com/ticket/",
+     "note": "12/8 12:00〜12/24 23:59。受付中。各日券15,000円／2日通し27,000円"
+    }
+   ]
   },
   {
    "artist": "ORAL CIGARETTES",
@@ -13098,7 +13362,7 @@
    "kind": "ワンマン",
    "venue": "日本武道館（東京都）",
    "ticket_url": "https://10-feet.kyoto/pages/budokan",
-   "sale_info": "料金は公式ページ参照",
+   "sale_info": "開場17:00／開演18:00。全席指定 8,888円（税込）。家族チケット（中高生7,777円・小学生6,666円）あり。一般発売は記載なし",
    "sales": [
     {
      "label": "超最速オフィシャル0次先行（10-FEET MOBILE会員限定・抽選）",
@@ -13161,6 +13425,20 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/10 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "サンデーフォーク SFP WEB会員先行（抽選）",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://www.sundayfolk.com/liveinfo/53a6g4i",
+     "note": "12/11 10:00〜12/14 23:59。受付終了。一般発売は未確認"
     }
    ]
   },
@@ -13196,6 +13474,20 @@
      "end": "2026-11-02",
      "url": "https://www.aimyong.net/feature/cosmic_percent",
      "note": "12:00〜23:59。ローチケ電子チケット。CDのシリアルコードが必要"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-10",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/1718770001",
+     "note": "12/10 12:00〜12/13 23:59。受付終了"
+    },
+    {
+     "label": "サンデーフォーク SFP WEB会員先行（抽選）",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://www.sundayfolk.com/liveinfo/53a6g4i",
+     "note": "12/11 10:00〜12/14 23:59。受付終了。一般発売は未確認"
     }
    ],
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
@@ -13486,6 +13778,12 @@
      "end": "2027-01-29",
      "url": "https://www.billboard-japan.com/d_news/detail/165305/2",
      "note": "1/21 12:00〜（記事に年の記載なし）"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2027-03-13",
+     "url": "https://sogotokyo.com/live_information/detail/3037",
+     "note": "3/13 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
    ]
   },
@@ -13656,6 +13954,12 @@
      "end": "2027-01-29",
      "url": "https://www.billboard-japan.com/d_news/detail/165305/2",
      "note": "1/21 12:00〜（記事に年の記載なし）"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2027-03-13",
+     "url": "https://sogotokyo.com/live_information/detail/3037",
+     "note": "3/13 10:00〜。WEBのみ（ローソンチケット・イープラス・チケットぴあ）。締切の記載なし"
     }
    ],
    "sale_info": "開場15:30／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
@@ -14412,7 +14716,7 @@
    "with": "Survive Said The Prophet",
    "ticket_name": "e+",
    "ticket_url": "https://eplus.jp/sf/word/0000033398",
-   "sale_info": "2026-11-25公演（中止）の振替。元のチケットはそのまま有効。払い戻しは e+ で 12/11 10:00〜12/27 23:59",
+   "sale_info": "開場18:15／開演19:00。2026-11-25公演（中止）の振替。元のチケットはそのまま有効。払い戻しは e+ で 12/11 10:00〜12/27 23:59",
    "sales": [
     {
      "label": "払い戻し受付",
@@ -15730,7 +16034,7 @@
      "start": "2026-12-12",
      "end": "2027-01-04",
      "url": "https://l-tike.com/kyoto-daisakusen/",
-     "note": "12/12 20:00〜1/4 23:59（抽選か先着かは公式に記載なし）"
+     "note": "12/12 20:00〜1/4 23:59。抽選。ローソンWEB会員（無料）の登録が必要"
     }
    ],
    "source_url": "https://kyoto-daisakusen.kyoto/27/",
@@ -15818,7 +16122,7 @@
      "start": "2026-12-12",
      "end": "2027-01-04",
      "url": "https://l-tike.com/kyoto-daisakusen/",
-     "note": "12/12 20:00〜1/4 23:59（抽選か先着かは公式に記載なし）"
+     "note": "12/12 20:00〜1/4 23:59。抽選。ローソンWEB会員（無料）の登録が必要"
     }
    ],
    "source_url": "https://kyoto-daisakusen.kyoto/27/",
@@ -15919,7 +16223,7 @@
      "start": "2026-12-12",
      "end": "2027-01-04",
      "url": "https://l-tike.com/kyoto-daisakusen/",
-     "note": "12/12 20:00〜1/4 23:59（抽選か先着かは公式に記載なし）"
+     "note": "12/12 20:00〜1/4 23:59。抽選。ローソンWEB会員（無料）の登録が必要"
     }
    ],
    "source_url": "https://kyoto-daisakusen.kyoto/27/",
@@ -16053,7 +16357,7 @@
      "start": "2026-12-12",
      "end": "2027-01-04",
      "url": "https://l-tike.com/kyoto-daisakusen/",
-     "note": "12/12 20:00〜1/4 23:59（抽選か先着かは公式に記載なし）"
+     "note": "12/12 20:00〜1/4 23:59。抽選。ローソンWEB会員（無料）の登録が必要"
     }
    ],
    "source_url": "https://kyoto-daisakusen.kyoto/27/",
@@ -16451,7 +16755,7 @@
    "venue": "豊洲PIT（東京）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16510,7 +16814,7 @@
    "venue": "豊洲PIT（東京）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16700,7 +17004,7 @@
    "venue": "Zepp Sapporo（北海道）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16742,7 +17046,7 @@
    "venue": "Zepp Sapporo（北海道）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16837,7 +17141,7 @@
    "venue": "Zepp Osaka Bayside（大阪）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16879,7 +17183,7 @@
    "venue": "Zepp Osaka Bayside（大阪）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -16961,7 +17265,7 @@
    "venue": "やまぎん県民ホール（山形）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17024,7 +17328,7 @@
    "venue": "やまぎん県民ホール（山形）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17122,7 +17426,7 @@
    "venue": "本多の森 北電ホール（石川）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17220,7 +17524,7 @@
    "venue": "本多の森 北電ホール（石川）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17262,7 +17566,7 @@
    "venue": "泉大津フェニックス（大阪）",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/ohmf2027/",
-   "sale_info": "1日券11,000円／2日券21,000円。OPEN 9:00 START 10:30。HEY-SMITHは両日出演（e+に明記）",
+   "sale_info": "1日券11,000円／2日券21,000円。OPEN 9:00 START 10:30。HEY-SMITHは両日出演（e+に明記）。10/23・24の両日に出演（e+の表記）",
    "sales": [
     {
      "label": "超最速先着先行",
@@ -17304,7 +17608,7 @@
    "venue": "KDDI維新ホール（山口）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17346,7 +17650,7 @@
    "venue": "KDDI維新ホール（山口）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17414,7 +17718,7 @@
    "venue": "LaLa arena TOKYO-BAY（千葉）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17456,7 +17760,7 @@
    "venue": "LaLa arena TOKYO-BAY（千葉）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17498,7 +17802,7 @@
    "venue": "クロコくんホール（愛知）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17540,7 +17844,7 @@
    "venue": "クロコくんホール（愛知）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場18:00／開演19:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17593,7 +17897,7 @@
    "venue": "マリンメッセ福岡A館（福岡）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17646,7 +17950,7 @@
    "venue": "マリンメッセ福岡A館（福岡）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17688,7 +17992,7 @@
    "venue": "あなぶきアリーナ香川（香川）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17730,7 +18034,7 @@
    "venue": "あなぶきアリーナ香川（香川）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17772,7 +18076,7 @@
    "venue": "G-Messe Gunma（群馬）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場17:00／開演18:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17814,7 +18118,7 @@
    "venue": "G-Messe Gunma（群馬）",
    "source_url": "https://backnumber.info/news/detail/400314",
    "confidence": "high",
-   "sale_info": "FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。開場開演と一般発売は未発表",
+   "sale_info": "開場16:00／開演17:00（変更の場合あり）。FC（one room gold key）会員限定・抽選。全席9,900円（税込）、1公演1人2枚まで。一般発売は未発表",
    "ticket_name": "one room gold key 抽選",
    "ticket_url": "https://backnumber.info/feature/oneroomparty_vol8",
    "sales": [
@@ -17850,42 +18154,6 @@
   }
  ],
  "festivals": [
-  {
-   "lineup_checked": "2026-12-14",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4606470001-P0030001",
-   "name": "BURIFES 2026",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "pref": "東京都",
-   "venue": "下北沢シャングリラ",
-   "status": "lineup",
-   "note": "12/14 17:30開場・18:00開演。3,500円+1D。専用サイトなし（公式X・Instagramのみ）。先着は12/13 18:00で受付終了",
-   "source_url": "https://eplus.jp/sf/detail/4606470001-P0030001",
-   "lineup": [
-    "Arakezuri",
-    "四星球",
-    "カネヨリマサル",
-    "シベリアンハスキー（OA）"
-   ],
-   "sales": [
-    {
-     "label": "先着一般発売",
-     "start": "2026-09-21",
-     "end": "2026-12-13",
-     "url": "https://eplus.jp/sf/detail/4606470001-P0030001",
-     "note": "9/21 12:00〜12/13 18:00"
-    }
-   ],
-   "lineup_days": {
-    "2026-12-14": [
-     "Arakezuri",
-     "四星球",
-     "カネヨリマサル",
-     "シベリアンハスキー（OA）"
-    ]
-   }
-  },
   {
    "lineup_checked": "2026-12-14",
    "name": "The Covers' ウインターフェス",
@@ -17926,7 +18194,7 @@
    "venue": "和歌山市内（12/18 Park Biz WAKAYAMA／12/19 わかちか広場（JR和歌山駅西口地下広場）／12/20 BOLTA WAKAYAMA）",
    "official_url": "https://hiphopportunity.com/",
    "source_url": "https://hiphopportunity.com/journal/hiphopportunity2026",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "image": "https://storage.googleapis.com/production-os-assets/assets/d4bdde2e-4ced-40fd-b127-6dc637691240",
    "lineup": [
     "DJ MAR SKI",
@@ -18040,7 +18308,7 @@
    "pref": "兵庫県",
    "status": "lineup",
    "source_url": "https://spice.eplus.jp/articles/350503",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "venue": "神戸Harbor Studio",
    "lineup": [
     "ガガガSP",
@@ -18078,10 +18346,18 @@
    },
    "sales": [
     {
+     "label": "一次先行（抽選）",
+     "start": "2026-09-13",
+     "end": "2026-10-04",
+     "url": "https://eplus.jp/g3sp/",
+     "note": "抽選。17:00〜23:59。受付終了"
+    },
+    {
      "label": "先着一般発売",
+     "start": "2026-10-19",
      "end": "2026-12-18",
      "url": "https://eplus.jp/g3sp/",
-     "note": "受付中。締切12/18 20:00。一次先行は終了"
+     "note": "先着。10/19 18:00〜12/18 20:00。受付中"
     }
    ],
    "note": "12/19 11:00開場・12:00開演。全出演者発表済み。アイアムアイはO.A."
@@ -18147,7 +18423,7 @@
     "『ユイカ』",
     "Laughing Hick"
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "status": "lineup",
    "venue": "ポートメッセなごや",
    "official_url": "https://www.merryrockparade.jp/artist.html",
@@ -18300,7 +18576,7 @@
     "誘惑",
     "ユメミグサ"
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "source_url": "https://hachi-kokaido.com/2026/10/post-53.html",
    "official_url": "https://hachi-kokaido.com/2026/10/post-53.html",
    "image": "https://hachi-kokaido.com/.assets/thumbnail/R08narikiri-poster-01-1200wi.png",
@@ -18376,7 +18652,7 @@
      "鈴原るる"
     ]
    },
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "venue": "インテックス大阪5号館",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/4619010001",
@@ -18459,7 +18735,7 @@
    "ticket_url": "https://eplus.jp/iwarock/",
    "source_url": "https://spice.eplus.jp/articles/349354",
    "status": "lineup",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "sales": [
     {
      "start": "2026-09-30",
@@ -18552,7 +18828,7 @@
      "note": "12/16 18:00締切。予定枚数終了"
     }
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "lineup_days": {
     "2026-12-19": [
      "RHYMESTER",
@@ -18595,7 +18871,7 @@
    ],
    "source_url": "https://kaitafuldays.com/event/detail-21.html",
    "note": "入場無料・雨天中止。13:00〜18:00。13:00〜海田高校軽音部、14:00ごろ〜広島国際学院高校軽音部、15:00ごろ〜一般5組（MESSIAH＋αは後半にゲスト2名）。出演時間は目安",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "image": "https://kaitafuldays.com/img/event_thumb_21.png?v=e7ec59cae2",
    "sales": []
   },
@@ -18629,9 +18905,10 @@
     "090",
     "INDIACTION"
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "source_url": "https://www.remysokinawa.com/event-info/ryukyu-heavy-feast-liu-qiu-zhong-yan2026",
-   "image": "https://static.wixstatic.com/media/7180f7_8193ce5f78cb4d23b4424195cd6c6dee~mv2.png/v1/fill/w_1080,h_1365,al_c/7180f7_8193ce5f78cb4d23b4424195cd6c6dee~mv2.png"
+   "image": "https://static.wixstatic.com/media/7180f7_8193ce5f78cb4d23b4424195cd6c6dee~mv2.png/v1/fill/w_1080,h_1365,al_c/7180f7_8193ce5f78cb4d23b4424195cd6c6dee~mv2.png",
+   "note": "12/19 16:00〜23:50。20組・2ステージ。前売2,000円（会場公式ページで販売。受付期間の記載なし）"
   },
   {
    "name": "若者たちの音楽祭（愛川町軽音フェス）",
@@ -18640,7 +18917,7 @@
    "pref": "神奈川",
    "status": "lineup",
    "source_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/wkot/18902.html",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "lineup": [
     "SLOWINGS",
     "マシマシ",
@@ -18674,7 +18951,7 @@
    "venue": "愛川町文化会館ホール",
    "official_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/bunka/wkot/index.html",
    "image": "https://www.town.aikawa.kanagawa.jp/theme/base/img_common/ogp_noimage.png",
-   "note": "愛川町冬の軽音フェス（WKOT12）。12/20 10:30開演・15:30終演予定。入場料の記載なし。出演順：Mononykus→マシマシ→unusual（愛川高校）→バルVI→THANX→SLOWINGS→陽だまり→MAD SCIENTIST→爺チャーズ→COLORs!GLASS→uncertrain→すこちゃんずっ！",
+   "note": "愛川町冬の軽音フェス（WKOT12）。12/20 10:30開演・15:30終演予定。入場無料・入退場自由。出演順：Mononykus→マシマシ→unusual（愛川高校）→バルVI→THANX→SLOWINGS→陽だまり→MAD SCIENTIST→爺チャーズ→COLORs!GLASS→uncertrain→すこちゃんずっ！",
    "sales": []
   },
   {
@@ -18710,7 +18987,7 @@
     "花耶 -kaya-"
    ],
    "source_url": "http://anicorefes.com/",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "lineup_days": {
     "2026-12-20": [
      "茅原実里",
@@ -18844,7 +19121,8 @@
     "EVE OF THE LAIN",
     "PURPLE HUMPTY",
     "ペルシカリア",
-    "JIJIM"
+    "JIJIM",
+    "RAKUGAKI"
    ],
    "lineup_days": {
     "2026-12-22": [
@@ -18881,6 +19159,10 @@
      "レトロマイガール！！",
      "リアクション ザ ブッタ"
     ],
+    "2026-12-26": [
+     "Gum-9",
+     "EVE OF THE LAIN"
+    ],
     "2026-12-27": [
      "TheΣ",
      "Silly_Walker",
@@ -18899,7 +19181,8 @@
      "toybee",
      "ドラマチックアラスカ",
      "Viewtrade",
-     "Rhythmic Toy World"
+     "Rhythmic Toy World",
+     "RAKUGAKI"
     ],
     "2026-12-29": [
      "Groggy-Froggy",
@@ -18928,10 +19211,6 @@
      "Fusee",
      "リツカ",
      "LOT SPiRiTS"
-    ],
-    "2026-12-26": [
-     "Gum-9",
-     "EVE OF THE LAIN"
     ]
    },
    "ticket_url": "https://eplus.jp/2ndline_rhp/",
@@ -18966,7 +19245,7 @@
      "note": "12/5 21:00開始。締切は各公演の前日18:00（12/24・12/29公演は予定枚数終了）"
     }
    ],
-   "lineup_checked": "2026-12-14"
+   "lineup_checked": "2026-12-15"
   },
   {
    "name": "Idol Xmas Fes",
@@ -18991,7 +19270,7 @@
     "点染テンセイ少女。"
    ],
    "source_url": "https://idol-xmas-fes.com/",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "venue": "横浜アリーナ",
    "official_url": "https://idol-xmas-fes.com/",
    "ticket_name": "ローチケ・イープラス",
@@ -19241,7 +19520,7 @@
     "みきまりあ",
     "meiyo"
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "sales": [
     {
      "label": "第1次抽選先行",
@@ -19492,7 +19771,7 @@
    "pref": "東京",
    "status": "lineup",
    "source_url": "https://festival-life.com/169100",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "lineup": [
     "ACIDMAN",
     "Survive Said The Prophet",
@@ -19681,9 +19960,12 @@
     "野川爽良（KI_EN）",
     "Hiyo（Sezko）",
     "Re:name",
-    "[NOiD]"
+    "[NOiD]",
+    "佐藤古都子（yutori）",
+    "紬衣（Conton Candy）",
+    "水上えみり（なきごと）"
    ],
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "sales": [
     {
      "label": "オフィシャル3次抽選",
@@ -19824,13 +20106,42 @@
      "note": "12/02 19:00〜12/06 23:59"
     },
     {
-     "label": "ソールドアウト公演の特別受付",
-     "start": "2026-12-07",
-     "url": "https://radiocrazy.fm/",
-     "note": "12/7告知。期間は公式で要確認"
+     "label": "イープラス トレード（購入）抽選受付",
+     "start": "2026-12-11",
+     "end": "2026-12-14",
+     "url": "https://eplus.jp/radiocrazy2026/",
+     "note": "12/11 12:00〜12/14 23:59。公式リセール"
+    },
+    {
+     "label": "RADIPASS PLATINUM会員 特別受付（抽選）",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/14 12:00〜12/20 23:59。12/14以降の新規入会は対象外"
+    },
+    {
+     "label": "FM802番組特別受付（抽選・Sコード）",
+     "start": "2026-12-17",
+     "end": "2026-12-20",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/17 6:00〜7:00／12/18 6:00〜8:00／12/19 11:00〜13:00／12/20 9:00〜12:00 の各番組内"
+    },
+    {
+     "label": "RADIPASS GOLD会員 特別受付【ラストチャンス】（抽選）",
+     "start": "2026-12-20",
+     "end": "2026-12-23",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/20 12:00〜12/23 23:59"
+    },
+    {
+     "label": "ローソンチケット トレード受付（抽選）",
+     "start": "2026-12-23",
+     "end": "2026-12-24",
+     "url": "https://radiocrazy.fm/ticket/",
+     "note": "12/23 12:00〜12/24 11:59。公式リセール"
     }
    ],
-   "note": "公式で出演者を再確認（追加なし）。12/26〜12/28、各日 10:00 OPEN／11:00 START（変更の可能性あり）。チケット発券は12/23開始",
+   "note": "12/26〜12/28、各日 10:00 OPEN／11:00 START（変更の可能性あり）。チケット発券は12/23開始。12/14に棚橋弘至（新日本プロレス）・木内泰史（サンボマスター）のトークショー開催を告知（開催日は未確認）",
    "lineup_days": {
     "2026-12-26": [
      "アイナ・ジ・エンド",
@@ -19868,7 +20179,10 @@
      "[NOiD]",
      "あい（ハク。）",
      "野川爽良（KI_EN）",
-     "真心ブラザーズ"
+     "真心ブラザーズ",
+     "佐藤古都子（yutori）",
+     "紬衣（Conton Candy）",
+     "水上えみり（なきごと）"
     ],
     "2026-12-27": [
      "Ayumu Imazu",
@@ -21216,7 +21530,7 @@
    "venue": "NNF-Nukata Nature Field（愛知県）",
    "status": "unknown",
    "source_url": "https://festival-life.com/festival/aufbooth_2026-2",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "note": "会場住所：愛知県岡崎市石原町宮ノ入30（festival-life 掲載）。告知は主催のX・Instagramのみで公式サイトは見当たらない。出演者はぴあ・festival-life とも記載なし（2026-12-14）",
    "lineup": [],
    "ticket_name": "チケットぴあ",
@@ -22974,7 +23288,7 @@
    "official_url": "https://8jobunka.jimdofree.com/",
    "status": "unknown",
    "source_url": "https://8jobunka.jimdofree.com/イベント/第37回八丈島文化フェスティバル開催のお知らせ/",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "lineup": [],
    "note": "第37回。舞台部門 2027-01-17（日）第1部10:00・第2部13:00・第3部14:35開演、八丈町多目的ホール「おじゃれ」、賛助入場料500円（高校生以下無料）。作品展部門は1/9〜1/11 八丈町民ギャラリー＆商工会研修室（9日13:00-17:00、10・11日9:00-17:00、無料）。出演団体は公式に記載なし（2026-12-13確認）",
    "sales": []
@@ -24031,13 +24345,13 @@
    }
   },
   {
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "name": "Anything Allright Festival",
    "start": "2027-01-24",
    "end": "2027-01-24",
    "pref": "東京都",
    "status": "unknown",
-   "note": "2027-01-24（日）新宿ロフト。公式トップは「チケット受付」ボタン表示のみで、出演者・開場開演・料金・受付期間は未記載（2026-12-13確認）。同公式の他日程：2/6 六本木Bauhaus、2/28 小岩オルフェウス",
+   "note": "2027-01-24（日）新宿ロフト。公式トップは「チケット受付」ボタン表示のみで、出演者・開場開演・料金・受付期間は未記載（2026-12-15確認）。同公式の他日程：2/6 六本木Bauhaus、2/28 小岩オルフェウス。公式トップの出演バンド募集一覧に掲載され、出演者を募集中",
    "source_url": "https://aarfes.com/",
    "venue": "新宿ロフト",
    "official_url": "https://aarfes.com/",
@@ -24055,7 +24369,7 @@
    "note": "第19回。2027-01-24（日）12:45開場・13:00開演、入場無料（新宮市文化振興課/新宮市文化の公式ページ、2026-12-13確認）。出演者は未掲載。会場名は公式で「文化ホール」表記、新宮市の申込案内（別年）では丹鶴ホール",
    "lineup": [],
    "status": "unknown",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "venue": "文化ホール（新宮市・丹鶴ホール）",
    "official_url": "https://www.shingu-bunka.jp/event/40473/",
    "sales": []
@@ -24281,9 +24595,9 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-15",
    "venue": "リビエラ逗子マリーナ（神奈川県）",
-   "note": "リビエラ公式の第7回LOVE OCEAN日程に「Marine Symposium & SDGs Marina Exploration Tour」として2027-01-30（土）リビエラ逗子マリーナ・時間未定の記載あり（2026-12-13確認）。ただし公式ページに出演者・ステージの記載はなく、「LOVE OCEANフェス」名義かは未確認。初回（第6回）は2026-01-31でNeo☆Stars出演（PR TIMES）。アンバサダーに田中美奈子・渡辺めぐみ・西村知美・ミノワマンDZ（Neo☆Stars）"
+   "note": "リビエラ公式の第7回LOVE OCEAN日程では、2027-01-30（土）リビエラ逗子マリーナの催しは「海のシンポジウム＆SDGsマリーナ探検ツアー」（時間未定）。フェス・ライブ・ステージ・出演者の記載はなく、「LOVE OCEANフェス」として開催されるかは未確認（2026-12-15確認）。初回（第6回）は2026-01-31でNeo☆Stars出演（PR TIMES）"
   },
   {
    "lineup_checked": "2026-12-11",
@@ -30537,7 +30851,7 @@
    "tba": true,
    "venue": "東京ドーム",
    "official_url": "https://www.event-td.com/tokyospaceship/",
-   "note": "次回の日程は未発表（2027/2/13・14は開催見合わせと公式が2026-09-30に発表）。公式NEWSは当該1件のみ。「TOKYO SPACESHIP 2027 開催決定／日程」のWeb検索でも新情報なし（2026-12-14確認）",
+   "note": "次回の日程は未発表（2027/2/13・14は開催見合わせと公式が2026-09-30に発表）。公式NEWSは当該1件のみ。Web検索と e+・ぴあ内の検索でもイベントページ・新日程は見つからず（2026-12-15確認）",
    "image": "https://www.event-td.com/tokyospaceship/ogp_1200x600.png?20260701",
    "sales": []
   },
@@ -30546,7 +30860,7 @@
    "tba": true,
    "status": "lineup",
    "pref": "神奈川県",
-   "note": "THIS FES '27 in Sagamihara 2027年秋 開催決定（公式NEWS 2026-11-01発表）。日程・会場・出演者・チケットは後日発表。thisfes.com のNEWSは'26関連のみ（2026-12-14確認）",
+   "note": "THIS FES '27 in Sagamihara 2027年秋 開催決定（公式NEWS 2026-11-01発表）。日付・会場・共演者・チケットは後日発表。thisfes.com のNEWSと e+ は'26関連のみ、ぴあは該当ページ見つからず（2026-12-15確認）",
    "source_url": "https://alexandros.jp/contents/1124118",
    "lineup_checked": "2026-12-14",
    "official_url": "https://alexandros.jp/",
@@ -30566,9 +30880,157 @@
    "source_url": "https://event.totteikobe.jp/kmc2026",
    "image": "https://storage.googleapis.com/production-os-assets/assets/9e7d65ed-ac4f-4233-9fad-08b1f4dce59b",
    "tba": true,
-   "note": "2026-12-30開催予定分は延期（公式NEWS 2026-10-02告知、詳細はPDFで本文は未読）。新日程の発表は公式NEWS・Web検索とも見当たらず（2026-12-14確認）。同会場の KOBE MELLOW CRUISE 2027（5/4・5/5）は別イベント",
+   "note": "2026-12-30開催予定分は延期（公式NEWS 2026-10-02告知、詳細はPDFで本文は未読）。新日程は公式NEWS・Web検索・e+ に見当たらず、ぴあは該当ページ見つからず。eplus.jp/kmc は別イベント KOBE MELLOW CRUISE 2027 のページ（2026-12-15確認）",
    "lineup": [],
    "sales": []
+  },
+  {
+   "name": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "pref": "神奈川県",
+   "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama",
+   "official_url": "https://central-fest.com/index.html",
+   "status": "lineup",
+   "lineup": [
+    "ゆず",
+    "幾田りら",
+    "SWEET STEADY",
+    "電気グルーヴ",
+    "乃木坂46",
+    "Aooo",
+    "Juice=Juice"
+   ],
+   "note": "第1弾23組のうち、確認できた7組を掲載（2026-12-15発表）。残りの出演者・日別・受付期間は公式サイトで要確認",
+   "source_url": "https://www.daily.co.jp/gossip/2026/12/15/0021137282.shtml",
+   "lineup_checked": "2026-12-15"
+  },
+  {
+   "name": "ADAM FEST 2027",
+   "start": "2027-05-29",
+   "end": "2027-05-30",
+   "pref": "静岡県",
+   "venue": "浜名湖ガーデンパーク",
+   "official_url": "https://www.adamfest.com",
+   "status": "unknown",
+   "note": "ADAM at 主催。入場無料。出演者は後日発表（2026-12-13発表）。公式サイトは接続できず未読",
+   "source_url": "https://gekirock.com/news/2026/12/adam_at_adam_fest_2027.php",
+   "lineup_checked": "2026-12-15"
+  },
+  {
+   "name": "FESTIVAL de FRUE 2027",
+   "start": "2027-11-13",
+   "end": "2027-11-14",
+   "pref": "静岡県",
+   "venue": "つま恋リゾート彩の郷",
+   "official_url": "https://festivaldefrue.com/",
+   "status": "unknown",
+   "ticket_name": "FRUE 公式ショップ",
+   "ticket_url": "https://shop.frue.jp/",
+   "note": "日程・会場は Festival Life の掲載による。公式サイトは2026年の内容のまま。公式ショップに2027年の2-day Pass（23,600円から）の掲載あり、販売期間は記載なし。出演者未発表",
+   "source_url": "https://festival-life.com/festival/frue_2027",
+   "lineup_checked": "2026-12-15",
+   "image": "https://cdn.prod.website-files.com/6a66ee057d8cf1ba7dc978d4/6a6a03321f317e5158e93cc3_frue2026_ogp.jpeg"
+  },
+  {
+   "name": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "pref": "東京都",
+   "venue": "渋谷WOMB",
+   "official_url": "https://tiget.net/events/529727",
+   "status": "lineup",
+   "lineup": [
+    "KOIAI",
+    "Lonesome_Blue",
+    "PaleNeØ",
+    "つきみ",
+    "Naked Identity Created by King",
+    "ジエメイ",
+    "ミームトーキョー",
+    "シンデレラ宣言！",
+    "Maison de Queen",
+    "YA'ABURNEE",
+    "MAZE",
+    "シュレーディンガーの犬",
+    "LEIWAN",
+    "AIBECK",
+    "EMPATHY",
+    "VVSiS",
+    "クモリノチ。",
+    "BabyQuartz",
+    "美味しい曖昧",
+    "ピューパ!!",
+    "小日向美香",
+    "飯田ヒカル",
+    "小原莉子",
+    "櫻川めぐ",
+    "七瀬つむぎ",
+    "湊みや"
+   ],
+   "lineup_days": {
+    "2026-12-20": [
+     "KOIAI",
+     "Lonesome_Blue",
+     "PaleNeØ",
+     "つきみ",
+     "Naked Identity Created by King",
+     "ジエメイ",
+     "ミームトーキョー",
+     "シンデレラ宣言！",
+     "Maison de Queen",
+     "YA'ABURNEE",
+     "MAZE",
+     "シュレーディンガーの犬",
+     "LEIWAN",
+     "AIBECK",
+     "EMPATHY",
+     "VVSiS",
+     "クモリノチ。",
+     "BabyQuartz",
+     "美味しい曖昧",
+     "ピューパ!!",
+     "小日向美香",
+     "飯田ヒカル",
+     "小原莉子",
+     "櫻川めぐ",
+     "七瀬つむぎ",
+     "湊みや"
+    ]
+   },
+   "ticket_name": "TIGET",
+   "ticket_url": "https://tiget.net/events/529727",
+   "sales": [
+    {
+     "label": "前売（コンビニ決済）",
+     "start": "2026-10-16",
+     "end": "2026-12-16",
+     "url": "https://tiget.net/events/529727",
+     "note": "23:59まで"
+    },
+    {
+     "label": "前売（カード決済）",
+     "start": "2026-10-16",
+     "end": "2026-12-20",
+     "url": "https://tiget.net/events/529727",
+     "note": "14:30まで"
+    }
+   ],
+   "note": "ライブ＆DJパーティー（全26組）。開場14:00／開演14:30。前売6,000円＋1D",
+   "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+   "lineup_checked": "2026-12-15"
+  },
+  {
+   "name": "8×8 MUSIC FESTIVAL",
+   "pref": "福岡県",
+   "venue": "久留米市内（予定）",
+   "official_url": "https://eight-by-eight.com",
+   "status": "unknown",
+   "note": "次回は2027年4月頃の予定。日付・出演者・チケットは未発表（2026-12-15確認）",
+   "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000144762.html",
+   "tba": true,
+   "lineup_checked": "2026-12-15",
+   "image": "https://eight-by-eight.com/images/ogp.png"
   }
  ],
  "artist_links": {
@@ -31074,8 +31536,8 @@
   },
   "back number": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "04 Limited Sazabys": {
    "state": "ok",
@@ -31084,49 +31546,49 @@
   },
   "ELLEGARDEN": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "note": "10/23名古屋は延期（振替日程は調整中・未発表）",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "ヤバイTシャツ屋さん": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "ORAL CIGARETTES": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "HEY-SMITH": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "マキシマム ザ ホルモン": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "サンボマスター": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "あいみょん": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "10-FEET": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00"
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00"
   },
   "SHANK": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
-   "news_checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
+   "news_checked": "2026-12-15T07:08:54+09:00",
    "note": "2026-11-25 福岡 BEAT STATION の中止分は、2027-05-19（水）同会場に振替（公式NEWS 2026-12-10）。登録済み"
   },
   "ROTTENGRAFFTY": {
@@ -31166,7 +31628,7 @@
   },
   "TenTwenty": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "Wienners": {
@@ -31181,7 +31643,7 @@
   },
   "UNISON SQUARE GARDEN": {
    "state": "no_events",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "note": "2026-04-27に活動休止を発表。最終公演は2026-07-15。再開の発表なし",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
@@ -31197,7 +31659,7 @@
   },
   "斎藤宏介": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "BUMP OF CHICKEN": {
@@ -31223,7 +31685,7 @@
   },
   "福山雅治": {
    "state": "ok",
-   "checked": "2026-12-13T20:09:48+09:00",
+   "checked": "2026-12-15T07:08:54+09:00",
    "news_checked": "2026-12-13T20:09:48+09:00"
   },
   "竹内まりや": {
