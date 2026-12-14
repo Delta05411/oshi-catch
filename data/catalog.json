@@ -1,19 +1,11 @@
 {
- "updated": "2026-12-13T20:09:48+09:00",
+ "updated": "2026-12-14T20:10:33+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
     "サウシー"
    ],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
@@ -67,14 +59,6 @@
   "My Hair is Bad": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
@@ -283,6 +267,14 @@
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "ぴあふぇす in OKINAWA 2027（4/17）",
+     "kind": "フェス",
+     "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
     }
    ]
   },
@@ -336,14 +328,6 @@
   "クリープハイプ": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -488,6 +472,14 @@
      "venue": "有明アリーナ（東京都）",
      "source_url": "https://realsound.jp/2026/12/post-2608323.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "ぴあふぇす in OKINAWA 2027（4/18）",
+     "kind": "フェス",
+     "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
     }
    ]
   },
@@ -511,14 +503,6 @@
     "テンフィート"
    ],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -782,14 +766,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-28",
      "title": "RADIO CRAZY（12/28）",
      "kind": "フェス",
@@ -1052,14 +1028,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-26",
      "title": "RADIO CRAZY",
      "kind": "フェス",
@@ -1130,14 +1098,6 @@
     "フォーリミ"
    ],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -1422,6 +1382,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ（千葉）",
      "source_url": "https://festival-life.com/168983",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "ぴあふぇす in OKINAWA 2027（4/17）",
+     "kind": "フェス",
+     "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
      "confidence": "high"
     }
    ]
@@ -2423,14 +2391,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-30",
      "title": "COUNTDOWN JAPAN 26/27（12/30）",
      "kind": "フェス",
@@ -2880,14 +2840,6 @@
   "サバシスター": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -3626,14 +3578,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-28",
      "title": "NEW HORIZON FEST",
      "kind": "フェス",
@@ -3963,14 +3907,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-26",
      "title": "RED HOME PARTY（12/26）",
      "kind": "フェス",
@@ -4023,6 +3959,14 @@
   "HINONABE": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    },
     {
      "date": "2027-03-14",
      "title": "TENJIN ONTAQ（3/14）",
@@ -4251,14 +4195,6 @@
   "四星球": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-14",
      "title": "BURIFES 2026",
@@ -4498,14 +4434,6 @@
   "coldrain": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
@@ -4750,14 +4678,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-27",
      "title": "COUNTDOWN JAPAN 26/27（12/27）",
      "kind": "フェス",
@@ -4999,14 +4919,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-19",
      "title": "IWA ROCK presented by e-Broad（12/19）",
      "kind": "フェス",
@@ -5099,14 +5011,6 @@
   "Dragon Ash": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "IWA ROCK presented by e-Broad（12/19）",
@@ -5212,14 +5116,6 @@
   "SiM": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "結びの夢番地（12/13）",
-     "kind": "フェス",
-     "venue": "ふくやま産業交流館 ビッグ・ローズ（広島）",
-     "source_url": "https://musubinoyumebanchi.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "MERRY ROCK PARADE 2026（12/19）",
@@ -5443,14 +5339,6 @@
   "the paddles": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-28",
      "title": "RADIO CRAZY（12/28）",
@@ -7381,19 +7269,6 @@
     }
    ]
   },
-  "OVER ARM THROW": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
   "THE FOREVER YOUNG": {
    "aliases": [],
    "events": [
@@ -7560,14 +7435,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-02-11",
      "title": "ブクロック!フェスティバル",
      "kind": "フェス",
@@ -7721,6 +7588,14 @@
      "kind": "フェス",
      "venue": "名古屋・新栄界隈（Diamond Hall ほか）（愛知県）",
      "source_url": "https://www.ragnet.co.jp/music-festival-winter",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     },
     {
@@ -8092,6 +7967,14 @@
      "kind": "フェス",
      "venue": "Zepp Osaka Bayside（大阪府）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s64",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     },
     {
@@ -8998,6 +8881,14 @@
      "venue": "心斎橋SUNHALL ほか全9会場（大阪府）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
     }
    ]
   },
@@ -9026,6 +8917,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     },
     {
@@ -9088,34 +8987,11 @@
     }
    ]
   },
-  "西川貴教": {
-   "aliases": [
-    "⻄川貴教"
-   ],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
   "JUN SKY WALKER(S)": {
    "aliases": [
     "ジュンスカ"
    ],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2027-05-22",
      "title": "電撃BEPPU",
@@ -9137,14 +9013,6 @@
   "Knosis": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-26",
      "title": "MAGIC HOUR FESTIVAL（12/26）",
@@ -11131,153 +10999,15 @@
     }
    ]
   },
-  "BOYNEXTDOOR": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "CORTIS": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ITZY": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "IVE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
   "LE SSERAFIM": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-26",
      "title": "COUNTDOWN JAPAN 26/27（12/26）",
      "kind": "フェス",
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "RESCENE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Stray Kids": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "&TEAM": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TUIDE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "xikers": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ZEROBASEONE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
-     "kind": "フェス",
-     "venue": "MUFGスタジアム（国立競技場）（東京都）",
-     "source_url": "https://www.soompi.com/article/1880199wpp/2026-music-bank-global-festival-in-japan-announces-additional-lineup",
      "confidence": "high"
     }
    ]
@@ -13771,14 +13501,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-02-21",
      "title": "LISANI! TOKYO（2/21）",
      "kind": "フェス",
@@ -14412,45 +14134,6 @@
     }
    ]
   },
-  "吉本新喜劇": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "金属バット": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "チャンス大城": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
   "Arakezuri": {
    "aliases": [],
    "events": [
@@ -14608,14 +14291,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
      "kind": "フェス",
@@ -14681,14 +14356,6 @@
   "Laughing Hick": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -14768,19 +14435,6 @@
    ]
   },
   "内澤崇仁(androp)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-27",
-     "title": "RADIO CRAZY（12/27）",
-     "kind": "フェス",
-     "venue": "INTEX OSAKA（大阪府）",
-     "source_url": "https://eplus.jp/radiocrazy2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "サイトウタクヤ(w.o.d.)": {
    "aliases": [],
    "events": [
     {
@@ -15615,114 +15269,15 @@
     }
    ]
   },
-  "The Junky JAP Dogs": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SSD スーパースタミナドリンクス": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "地獄車": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ナオキ屋&THE愛愛伝伝": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "トリックスターグーニーズ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "THE QUESTIONS": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
   "NEED LEAD USER": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-19",
      "title": "RYUKYU HEAVY FEAST 琉球重宴2026",
      "kind": "フェス",
      "venue": "Remy's（沖縄市）（沖縄県）",
      "source_url": "https://www.remysokinawa.com/event-info/ryukyu-heavy-feast-liu-qiu-zhong-yan2026",
-     "confidence": "high"
-    }
-   ]
-  },
-  "GO BANANAS": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
      "confidence": "high"
     }
    ]
@@ -15744,58 +15299,6 @@
      "kind": "フェス",
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ヨシキカーニバル": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "カイヌシゆうさく": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ワンダフルワンダー": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ショッキング桃色": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル（12/13）",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
      "confidence": "high"
     }
    ]
@@ -16084,6 +15587,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-10",
+     "title": "THICK FESTIVAL",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（川崎）",
+     "source_url": "https://thickfestival.com/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-11",
      "title": "ブクロック!フェスティバル",
      "kind": "フェス",
@@ -16167,19 +15678,6 @@
      "kind": "フェス",
      "venue": "東京",
      "source_url": "https://synchronicity.tv/festival/news/261117/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Old Shoe's": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
      "confidence": "high"
     }
    ]
@@ -18510,14 +18008,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-22",
      "title": "RED HOME PARTY（12/22）",
      "kind": "フェス",
@@ -18530,14 +18020,6 @@
   "夕方と猫": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-22",
      "title": "RED HOME PARTY（12/22）",
@@ -20042,114 +19524,15 @@
     }
    ]
   },
-  "愛美": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "伊藤彩沙": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "オルケリア from プリンセッション・オーケストラ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
   "DayRe:": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-27",
      "title": "LAWSON premium event ミュージックレインフェスティバル2026（12/27）",
      "kind": "フェス",
      "venue": "Shibuya LOVEZ（東京都）",
      "source_url": "https://musicrayn.com/s/mra/news/detail/10070",
-     "confidence": "high"
-    }
-   ]
-  },
-  "harmoe": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "前島亜美": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Machico": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "矢野妃菜喜 × 立花日菜": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
      "confidence": "high"
     }
    ]
@@ -20887,123 +20270,6 @@
     }
    ]
   },
-  "QUENTIN COOPER & FLORIANE BLANCKE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ASTROS DE MENDOZA": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "CARIBBEAN DANDY": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "藤井悟": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "KAZ SUDO": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "AMEMIYA KSK": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TXAKO": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TAGOOD": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "MATXA": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
   "AVAM": {
    "aliases": [],
    "events": [
@@ -21046,14 +20312,6 @@
   "ほくりくアイドル部": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Creators' Anthem「奥能登フェス」",
-     "kind": "フェス",
-     "venue": "南志見市場（石川県）",
-     "source_url": "https://hkrk.jp/event/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-24",
      "title": "Idol Xmas Fes",
@@ -21645,19 +20903,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-01-09",
      "title": "ROCK IN WINTER",
      "kind": "フェス",
      "venue": "名古屋・新栄界隈（Diamond Hall ほか）（愛知県）",
      "source_url": "https://www.ragnet.co.jp/music-festival-winter",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-27",
+     "title": "E.L.L.×ZIP-FM FIND OUT『OSU ENCOUNTER 2027』",
+     "kind": "フェス",
+     "venue": "Electric Lady Land / ell.FITS ALL / ell.SIZE（名古屋市中区大須）",
+     "source_url": "https://koubo.jp/article/141367",
      "confidence": "high"
     },
     {
@@ -21719,6 +20977,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-27",
+     "title": "E.L.L.×ZIP-FM FIND OUT『OSU ENCOUNTER 2027』",
+     "kind": "フェス",
+     "venue": "Electric Lady Land / ell.FITS ALL / ell.SIZE（名古屋市中区大須）",
+     "source_url": "https://koubo.jp/article/141367",
      "confidence": "high"
     },
     {
@@ -22357,6 +21623,22 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
+     "kind": "フェス",
+     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
+     "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY'27",
      "kind": "フェス",
@@ -22370,14 +21652,6 @@
      "kind": "フェス",
      "venue": "東京",
      "source_url": "https://synchronicity.tv/festival/news/261117/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-21",
-     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
-     "kind": "フェス",
-     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
-     "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
     }
    ]
@@ -23740,14 +23014,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-04-03",
      "title": "中津川 AOZORA LINKUP2027",
      "kind": "フェス",
@@ -23838,14 +23104,6 @@
   "808": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    },
     {
      "date": "2027-04-03",
      "title": "中津川 AOZORA LINKUP2027",
@@ -25788,199 +25046,9 @@
     }
    ]
   },
-  "HINATA&HAT&DJ SO-TA": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ハリウリサ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "C-ROOTS（前川真悟 from かりゆし58 / 内田コーヘイ / 千賀太郎）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "VIGORMAN from 変態紳士クラブ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SARUKANI": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TAOM-K": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Chozen Lee from FIRE BALL": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TAK-Z": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "BLACKANESE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DJ TA-SHI": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DJ KISS ME": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "だしおさん": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "仁支川峰子": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "上原亜衣": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "MIW FES in 小豆島（12/13）",
-     "kind": "フェス",
-     "venue": "小豆島ふるさと村（香川県）",
-     "source_url": "https://news.dellows.jp/1316678/",
-     "confidence": "high"
-    }
-   ]
-  },
   "ばってん少女隊": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-31",
      "title": "ももいろ歌合戦（12/31）",
@@ -25991,114 +25059,15 @@
     }
    ]
   },
-  "俵万智": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "笹公人": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
   "豊崎愛生": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-26",
      "title": "LAWSON premium event ミュージックレインフェスティバル2026（12/26）",
      "kind": "フェス",
      "venue": "Shibuya LOVEZ（東京都）",
      "source_url": "https://musicrayn.com/s/mra/news/detail/10070",
-     "confidence": "high"
-    }
-   ]
-  },
-  "末吉9太郎": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "西井万理那": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DIALOGUE＋ ゴボウフェス Special Unit（内山悠里菜・守屋亨香・飯塚麻結）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "龍 / REAL AKIBA BOYZ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "御陣乗太鼓": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Creators' Anthem「奥能登フェス」",
-     "kind": "フェス",
-     "venue": "南志見市場（石川県）",
-     "source_url": "https://hkrk.jp/event/",
      "confidence": "high"
     }
    ]
@@ -26716,426 +25685,15 @@
     }
    ]
   },
-  "SAbio": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "９６２": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ウォーターメロンヘッズ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "燦燦シュウ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "THE LEMONADE×Z": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "es sense": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "KIT": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "L.es.B": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "らうどやねん": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Indian Popgun": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "名前をつけてくれ!!": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Raichi": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "THE TAMUYASU": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ハタスケ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "おやふこうもの": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Swing Goat": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "にぶおんぷまりるん": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "マモコと彩加": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "The Green Mountain Tops": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "The Amazing Trio": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
   "CLOVER": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    },
     {
      "date": "2027-01-16",
      "title": "たま音楽祭",
      "kind": "フェス",
      "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-     "confidence": "high"
-    }
-   ]
-  },
-  "TERU": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "The Lapis": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "人生はダンス": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "OVER★Thanks": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "德上小夜子 with sayo's choir": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "kokodeiku": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SPIRAL RING": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SAIN": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ムラキヤスノリ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "中込和隆 SOLO PROJECT": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "A-cryl": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
      "confidence": "high"
     }
    ]
@@ -27335,19 +25893,6 @@
     }
    ]
   },
-  "Fliix王": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-30",
-     "title": "CIRCUS × CIRCUS",
-     "kind": "フェス",
-     "venue": "クリエイティブセンター大阪（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
-     "confidence": "low"
-    }
-   ]
-  },
   "Jairo nark": {
    "aliases": [],
    "events": [
@@ -27502,32 +26047,6 @@
      "source_url": "https://kai-you.net/article/97346",
      "confidence": "high"
     },
-    {
-     "date": "2026-12-30",
-     "title": "CIRCUS × CIRCUS",
-     "kind": "フェス",
-     "venue": "クリエイティブセンター大阪（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
-     "confidence": "low"
-    }
-   ]
-  },
-  "Worldwiide Skippa": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-30",
-     "title": "CIRCUS × CIRCUS",
-     "kind": "フェス",
-     "venue": "クリエイティブセンター大阪（大阪府）",
-     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
-     "confidence": "low"
-    }
-   ]
-  },
-  "yvnlazy": {
-   "aliases": [],
-   "events": [
     {
      "date": "2026-12-30",
      "title": "CIRCUS × CIRCUS",
@@ -28915,33 +27434,7 @@
     }
    ]
   },
-  "けんじ from 19ジューク 3B 岡平健治 × TOMOKA ex ZONE MIZUHO ex ZONE": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-01-09",
-     "title": "YAMATO spirit フェス（1/9）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
-     "confidence": "high"
-    }
-   ]
-  },
   "Tama(Hysteric Blue)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-01-09",
-     "title": "YAMATO spirit フェス（1/9）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
-     "confidence": "high"
-    }
-   ]
-  },
-  "AARON × のんぴー": {
    "aliases": [],
    "events": [
     {
@@ -29030,62 +27523,6 @@
      "kind": "フェス",
      "venue": "鹿屋市文化会館（鹿児島県）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
-     "confidence": "high"
-    }
-   ]
-  },
-  "アルタン": {
-   "aliases": [
-    "Altan"
-   ],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "ケルティック・クリスマス",
-     "kind": "フェス",
-     "venue": "すみだトリフォニーホール 大ホール（東京都）",
-     "source_url": "https://plankton.co.jp/xmas26/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ソーラス": {
-   "aliases": [
-    "Solas"
-   ],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "ケルティック・クリスマス",
-     "kind": "フェス",
-     "venue": "すみだトリフォニーホール 大ホール（東京都）",
-     "source_url": "https://plankton.co.jp/xmas26/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ダン・ステイシー": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "ケルティック・クリスマス",
-     "kind": "フェス",
-     "venue": "すみだトリフォニーホール 大ホール（東京都）",
-     "source_url": "https://plankton.co.jp/xmas26/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "イニ・K": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "ケルティック・クリスマス",
-     "kind": "フェス",
-     "venue": "すみだトリフォニーホール 大ホール（東京都）",
-     "source_url": "https://plankton.co.jp/xmas26/",
      "confidence": "high"
     }
    ]
@@ -30359,41 +28796,15 @@
     }
    ]
   },
-  "Conton Candy": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Klang Ruler": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
-     "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
-     "confidence": "high"
-    }
-   ]
-  },
   "kohamo": {
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-13",
-     "title": "DUKE×GREENS presents わちゃごなどぅ -whatcha gonna do-（12/13）",
+     "date": "2027-02-27",
+     "title": "E.L.L.×ZIP-FM FIND OUT『OSU ENCOUNTER 2027』",
      "kind": "フェス",
-     "venue": "高松市内2会場・大阪市内2会場（香川県）",
-     "source_url": "https://adorehack.com/article/dukegreens-presents-whatcha-gonna-do-2026-dec/",
+     "venue": "Electric Lady Land / ell.FITS ALL / ell.SIZE（名古屋市中区大須）",
+     "source_url": "https://koubo.jp/article/141367",
      "confidence": "high"
     }
    ]
@@ -30414,6 +28825,14 @@
   "Ku:ui": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    },
     {
      "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
@@ -32088,6 +30507,14 @@
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
     }
    ]
   },
@@ -32942,125 +31369,6 @@
     }
    ]
   },
-  "EKD y LOS CHANGARAS": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DYNAMITE FRIDAY 7th BAND": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "NACHOS DE PESCADO": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DELTRO": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "GO JEAN PAUL とドコゾノダレゾ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "MEXICAN CLUB BAND": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ARMENIO DJ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "藤井悟 aka SATOL.F": {
-   "aliases": [
-    "SATOL.F"
-   ],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
-  "YONESUKE-SYSTEM": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "JAPAN CUMBIA FESTIVAL（12/13）",
-     "kind": "フェス",
-     "venue": "新宿MARZ（東京都）",
-     "source_url": "https://livepocket.jp/e/jjvok",
-     "confidence": "high"
-    }
-   ]
-  },
   "AARON": {
    "aliases": [],
    "events": [
@@ -33087,19 +31395,6 @@
     }
    ]
   },
-  "けんじ (from 19ジューク)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-01-09",
-     "title": "YAMATO spirit フェス（1/9）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
-     "confidence": "high"
-    }
-   ]
-  },
   "MIZUHO (ex ZONE)": {
    "aliases": [],
    "events": [
@@ -33108,7 +31403,7 @@
      "title": "YAMATO spirit フェス（1/9）",
      "kind": "フェス",
      "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
      "confidence": "high"
     }
    ]
@@ -33121,49 +31416,7 @@
      "title": "YAMATO spirit フェス（1/9）",
      "kind": "フェス",
      "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
-     "confidence": "high"
-    }
-   ]
-  },
-  "岡友美": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-01-09",
-     "title": "YAMATO spirit フェス（1/9）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-01-10",
-     "title": "YAMATO spirit フェス（1/10）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
-     "confidence": "high"
-    }
-   ]
-  },
-  "隅田美保": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-01-09",
-     "title": "YAMATO spirit フェス（1/9）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-01-10",
-     "title": "YAMATO spirit フェス（1/10）",
-     "kind": "フェス",
-     "venue": "鹿屋市文化会館（鹿児島県）",
-     "source_url": "https://sp.y-kamiji.jp/contents/1115132",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
      "confidence": "high"
     }
    ]
@@ -36113,19 +34366,6 @@
     }
    ]
   },
-  "INDICATION": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-19",
-     "title": "RYUKYU HEAVY FEAST 琉球重宴2026",
-     "kind": "フェス",
-     "venue": "Remy's（沖縄市）（沖縄県）",
-     "source_url": "https://www.remysokinawa.com/event-info/ryukyu-heavy-feast-liu-qiu-zhong-yan2026",
-     "confidence": "high"
-    }
-   ]
-  },
   "DOMINATE": {
    "aliases": [],
    "events": [
@@ -37686,6 +35926,14 @@
      "kind": "フェス",
      "venue": "心斎橋 SUNHALL／ANIMA／Pangea／火影／iiie（5会場サーキット）（大阪府）",
      "source_url": "https://liveanima.jp/live/gig/hyper-luv-pop-2027",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     }
    ]
@@ -40733,19 +38981,6 @@
     }
    ]
   },
-  "轟 -TODOROKI-": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "カデナロックフェスティバル",
-     "kind": "フェス",
-     "venue": "道の駅かでな（沖縄）",
-     "source_url": "https://go-kadena.com/history/article-2622/",
-     "confidence": "high"
-    }
-   ]
-  },
   "MASS OF THE FERMENTING DREGS": {
    "aliases": [],
    "events": [
@@ -40923,19 +39158,6 @@
     }
    ]
   },
-  "ゾマやかじゃない! / REAL AKIBA BOYZ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "GOBOU FES.2026",
-     "kind": "フェス",
-     "venue": "BASE GRANBELL（東京都中央区銀座 グランベルスクエアB2F/B3F）（東京都）",
-     "source_url": "https://dialogue-music.jp/news/2026/10/19-9/",
-     "confidence": "high"
-    }
-   ]
-  },
   "ミドルエイジ建設株式会社": {
    "aliases": [],
    "events": [
@@ -40971,19 +39193,6 @@
      "kind": "フェス",
      "venue": "海田総合公園 せせらぎ広場一帯（広島県）",
      "source_url": "https://kaitafuldays.com/event/detail-21.html",
-     "confidence": "high"
-    }
-   ]
-  },
-  "X sixth": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "Super OTONA Fes.",
-     "kind": "フェス",
-     "venue": "大阪城音楽堂（大阪府）",
-     "source_url": "https://kidoairaku.club/super-otona-fes/2026/",
      "confidence": "high"
     }
    ]
@@ -42421,32 +40630,6 @@
     }
    ]
   },
-  "MC:やべきょうすけ": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "響都超特急（12/13）",
-     "kind": "フェス",
-     "venue": "京都パルスプラザ（京都）",
-     "source_url": "https://kue.rotten-g.com/26/artist/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "地原 舞(CV.鈴代紗弓)": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-13",
-     "title": "京 Premium Live 2026（12/13）",
-     "kind": "フェス",
-     "venue": "ロームシアター京都 メインホール（京都府）",
-     "source_url": "https://miyako-premiumlive.jp/",
-     "confidence": "high"
-    }
-   ]
-  },
   "つじあやの": {
    "aliases": [],
    "events": [
@@ -42888,6 +41071,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-31",
+     "title": "NEW YEARS GO GIGS 2027（12/31）",
+     "kind": "フェス",
+     "venue": "CRAZYMAMA 2ndRoom（岡山市）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s77",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-27",
      "title": "EIGHT BALL FESTIVAL 2027（3/27・28のどちらか）",
      "kind": "フェス",
@@ -43270,6 +41461,14 @@
      "kind": "フェス",
      "venue": "コザ・ミュージックタウン音楽広場ほか（沖縄県）（沖縄）",
      "source_url": "https://www.musiclanefestival.com/artist2027",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     }
    ]
@@ -43834,6 +42033,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-21",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
      "kind": "フェス",
@@ -44224,6 +42431,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-23",
+     "title": "Arafudo Music",
+     "kind": "フェス",
+     "venue": "YUMORI ONSEN HOSTEL（福島市土湯温泉町）",
+     "source_url": "https://www.arafudo.com/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-17",
      "title": "結いのおと2027（4/17〜4/18）",
      "kind": "フェス",
@@ -44554,6 +42769,266 @@
      "kind": "フェス",
      "venue": "立川ステージガーデン（東京都）",
      "source_url": "https://brewingroove.com",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lupintic Six with Fujikochans": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "aryy": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "gummyboy": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "kegon": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "RYON4": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "lilbesh ramko": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "Filix王": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "Worldwide Skippa": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "yvnlaz": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-30",
+     "title": "CIRCUS × CIRCUS",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
+     "confidence": "low"
+    }
+   ]
+  },
+  "KALMA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-27",
+     "title": "E.L.L.×ZIP-FM FIND OUT『OSU ENCOUNTER 2027』",
+     "kind": "フェス",
+     "venue": "Electric Lady Land / ell.FITS ALL / ell.SIZE（名古屋市中区大須）",
+     "source_url": "https://koubo.jp/article/141367",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Re:name": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "[NOiD]": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "INDIACTION": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-19",
+     "title": "RYUKYU HEAVY FEAST 琉球重宴2026",
+     "kind": "フェス",
+     "venue": "Remy's（沖縄市）",
+     "source_url": "https://www.remysokinawa.com/event-info/ryukyu-heavy-feast-liu-qiu-zhong-yan2026",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SHOW-YA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-01",
+     "title": "SHOW-YA PRODUCE『NAONのBUNTAI 2027』",
+     "kind": "フェス",
+     "venue": "横浜BUNTAI（神奈川県）",
+     "source_url": "https://eplus.jp/sf/detail/4451270001-P0030002",
+     "confidence": "low"
+    }
+   ]
+  },
+  "きゃりーぱみゅぱみゅ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "ぴあふぇす in OKINAWA 2027（4/17）",
+     "kind": "フェス",
+     "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "JUICYJUICY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "ぴあふぇす in OKINAWA 2027（4/17）",
+     "kind": "フェス",
+     "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "THE HAMIDA SHE'S": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "VOI SQUARE CAT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "メリクレット": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "夜と私のこと": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-06",
+     "title": "見放題東京2027",
+     "kind": "フェス",
+     "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）",
+     "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
     }
    ]
