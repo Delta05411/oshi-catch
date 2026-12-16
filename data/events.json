@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:13:04+09:00",
+ "updated": "2026-12-16T20:10:31+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -44,126 +44,6 @@
   "go!go!vanillas"
  ],
  "events": [
-  {
-   "artist": "HEY-SMITH",
-   "date": "2026-12-15",
-   "title": "SKAramble Japan",
-   "kind": "対バン",
-   "venue": "大阪（GORILLA HALL OSAKA）",
-   "source_url": "https://hey-smith.com/live?y=2026&m=12",
-   "confidence": "high",
-   "with": "東京スカパラダイスオーケストラ, Mad Caddies, GELUGUGU",
-   "sale_info": "6,000円。開場16:30/開演17:30。e+の一般発売は「予定枚数終了」（2026-12-13確認）",
-   "ticket_name": "イープラス",
-   "sales": [
-    {
-     "label": "オフィシャル1次先行（抽選）",
-     "start": "2026-09-10",
-     "end": "2026-09-20",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "19:00〜23:59"
-    },
-    {
-     "label": "オフィシャル2次先行（抽選）",
-     "start": "2026-10-03",
-     "end": "2026-10-11",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "12:00〜23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-11-01",
-     "end": "2026-12-14",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "先着。11/1 10:00開始、最終日18:00まで"
-    }
-   ],
-   "ticket_url": "https://eplus.jp/skaramblejapan/"
-  },
-  {
-   "artist": "Mrs. GREEN APPLE",
-   "date": "2026-12-15",
-   "title": "Mrs. GREEN APPLE Ringo Jam Tour “SHADOWS”",
-   "kind": "ワンマン",
-   "venue": "宮城セキスイハイムスーパーアリーナ（宮城）",
-   "sale_info": "開場17:00／開演18:00。ファンクラブ先行あり。一般発売は公式で要確認",
-   "source_url": "https://mrsgreenapple.com/feature/ringojamtour_shadows",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "FC「Ringo Jam」全会員先行",
-     "start": "2026-11-02",
-     "end": "2026-11-11",
-     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows#ticket",
-     "note": "開始12:00・締切05:00"
-    },
-    {
-     "label": "Ringo Jam 全会員先行（宮城・神奈川）",
-     "start": "2026-11-02",
-     "end": "2026-11-11",
-     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows#ticket",
-     "note": "11/2 12:00〜11/11 5:00"
-    },
-    {
-     "label": "全会員先行",
-     "start": "2026-11-02",
-     "end": "2026-11-11",
-     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows",
-     "note": "12:00開始〜5:00締切"
-    },
-    {
-     "label": "全会員先行(宮城・神奈川)",
-     "start": "2026-11-02",
-     "end": "2026-11-11",
-     "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows",
-     "note": "当選発表・入金 11/21 14:00〜11/25 23:59。宮城12/15-16・神奈川12/19-20共通。FC会員のみ 開始12:00 締切05:00"
-    },
-    {
-     "label": "公式チケットトレード（抽選・定価）",
-     "start": "2026-12-05",
-     "end": "2026-12-12",
-     "url": "https://trade.tixplus.jp/artists/tour/15079",
-     "note": "12/5 18:00〜12/12 11:59"
-    },
-    {
-     "label": "追加席販売（宮城公演 12/15・16）",
-     "start": "2026-12-14",
-     "url": "https://mrsgreenapple.com/news/detail/23523"
-    }
-   ]
-  },
-  {
-   "artist": "ORAL CIGARETTES",
-   "date": "2026-12-15",
-   "title": "NEVERLAND 30TH ANNIVERSARY \"NEVERLAND FOREVER\"",
-   "kind": "イベント",
-   "venue": "Live House NEVERLAND（奈良）",
-   "sale_info": "6,000円（オールスタンディング）",
-   "sales": [
-    {
-     "label": "一般先行",
-     "start": "2026-10-22",
-     "end": "2026-10-28",
-     "note": "12:00〜23:59"
-    },
-    {
-     "label": "抽選プレオーダー（e+）",
-     "start": "2026-10-22",
-     "end": "2026-10-28",
-     "url": "https://eplus.jp/sf/detail/4611840001-P0030001",
-     "note": "受付終了 開始12:00 締切23:59"
-    },
-    {
-     "label": "先着一般発売（e+）",
-     "start": "2026-11-07",
-     "end": "2026-12-14",
-     "url": "https://eplus.jp/sf/detail/4611840001-P0030001",
-     "note": "e+表示は予定枚数終了。開場18:00/開演19:00 開始10:00 締切18:00"
-    }
-   ],
-   "source_url": "https://theoralcigarettes.com/news/list/4",
-   "confidence": "high"
-  },
   {
    "artist": "9mm Parabellum Bullet",
    "date": "2026-12-16",
@@ -1701,6 +1581,12 @@
      "end": "2026-12-25",
      "url": "https://eplus.jp/sf/detail/1529190001-P0030299",
      "note": "12/5 10:00〜12/25 18:00"
+    },
+    {
+     "label": "オフィシャル第5次先行（先着）",
+     "start": "2026-10-16",
+     "end": "2026-11-29",
+     "url": "https://eplus.jp/sstp/"
     }
    ]
   },
@@ -3270,6 +3156,13 @@
      "end": "2026-12-28",
      "url": "https://alexandros.jp/contents/1136163",
      "note": "12/21 12:00〜各来場日の前日23:59。売り切れ次第終了"
+    },
+    {
+     "label": "CREW会員限定抽選（特典付入場券）",
+     "start": "2026-12-12",
+     "end": "2026-12-14",
+     "url": "https://alexandros-crew.bitfan.id/events/25679",
+     "note": "当落12/18 18:00"
     }
    ],
    "source_url": "https://alexandros.jp/contents/1136163",
@@ -5969,6 +5862,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
      "note": "12/3 18:00〜12/6 23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ]
   },
@@ -5988,6 +5888,13 @@
      "end": "2026-12-22",
      "url": "https://fukuokamusic-fes.com/2027/index.html",
      "note": "先着。12/10 12:00〜12/22 23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2562",
@@ -6168,6 +6075,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
      "note": "12/3 18:00〜12/6 23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ],
    "source_url": "https://alexandros.jp/contents/1122470",
@@ -6228,6 +6142,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
      "note": "12/3 18:00〜12/6 23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ]
   },
@@ -6285,6 +6206,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
      "note": "12/3 18:00〜12/6 23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ]
   },
@@ -6756,6 +6684,12 @@
      "start": "2026-11-14",
      "url": "https://w.pia.jp/t/wienners-official/",
      "note": "公式NEWS 11/14「チケット2次先行開始」。締切・一般発売日は掲載なし。料金4,500円（税込・ドリンク別）"
+    },
+    {
+     "label": "一般発売（チケットぴあ・先着）",
+     "start": "2026-12-19",
+     "url": "https://w.pia.jp/t/wienners-official/",
+     "note": "12/19 10:00〜"
     }
    ],
    "source_url": "https://wienners.net/news/a4789d67-5a78-42fd-9cbf-7828222c76c7",
@@ -8063,6 +7997,13 @@
      "end": "2027-01-19",
      "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
      "note": "12/26 18:00〜1/19 23:59（変更の可能性あり）。抽選か先着かは未確認"
+    },
+    {
+     "label": "オフィシャル先行（抽選）",
+     "start": "2026-12-26",
+     "end": "2027-01-19",
+     "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
+     "note": "12/26 18:00〜1/19 23:59"
     }
    ],
    "source_url": "https://9mm.jp/live.php",
@@ -9631,6 +9572,12 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/t/jisoku36km-so5/",
      "note": "受付終了"
+    },
+    {
+     "label": "最終先行（チケットぴあ）",
+     "start": "2026-11-27",
+     "end": "2026-12-06",
+     "url": "https://w.pia.jp/t/jisoku36km-so5/"
     }
    ],
    "source_url": "https://9mm.jp/live.php",
@@ -11429,6 +11376,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。当落 12/10 18:00。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -11490,6 +11444,13 @@
      "end": "2026-11-29",
      "url": "https://eplus.jp/brandysenki2027/",
      "note": "抽選"
+    },
+    {
+     "label": "プレ先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/brandysenki2027/",
+     "note": "12/14 12:00〜12/20 23:59"
     }
    ],
    "source_url": "https://brandysenki.com/news/2499",
@@ -11655,6 +11616,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -11716,6 +11684,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12137,6 +12112,13 @@
      "end": "2027-01-11",
      "url": "https://eplus.jp/central27/",
      "note": "12/15 10:00〜1/11 23:59"
+    },
+    {
+     "label": "オフィシャル先行（抽選）",
+     "start": "2026-12-15",
+     "end": "2027-01-11",
+     "url": "https://eplus.jp/central27/",
+     "note": "12/15 10:00〜1/11 23:59"
     }
    ],
    "source_url": "https://realsound.jp/2026/12/post-2614154.html",
@@ -12381,6 +12363,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12436,6 +12425,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12511,6 +12507,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12572,6 +12575,13 @@
      "end": "2026-11-29",
      "url": "https://eplus.jp/brandysenki2027/",
      "note": "抽選"
+    },
+    {
+     "label": "プレ先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/brandysenki2027/",
+     "note": "12/14 12:00〜12/20 23:59"
     }
    ],
    "source_url": "https://brandysenki.com/news/2499",
@@ -12627,6 +12637,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12683,6 +12700,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -12813,6 +12835,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -12858,6 +12885,13 @@
      "end": "2026-12-06",
      "url": "https://eplus.jp/gogovanillas/BHtour/",
      "note": "終了。一般発売日は未掲載"
+    },
+    {
+     "label": "セブン-イレブン2次先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2027-01-03",
+     "url": "https://eplus.jp/gogovanillas/BHtour/",
+     "note": "12:00〜23:59"
     }
    ],
    "source_url": "https://ggv-backhometour2027.jp",
@@ -12931,6 +12965,13 @@
    "sales": [
     {
      "label": "抽選最速先行（e+）",
+     "start": "2026-12-10",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/biggerthanbigbox/",
+     "note": "12/10 22:00〜12/20 23:59"
+    },
+    {
+     "label": "最速先行",
      "start": "2026-12-10",
      "end": "2026-12-20",
      "url": "https://eplus.jp/biggerthanbigbox/",
@@ -13683,6 +13724,13 @@
      "end": "2026-11-29",
      "url": "https://eplus.jp/brandysenki2027/",
      "note": "抽選"
+    },
+    {
+     "label": "プレ先行（抽選）",
+     "start": "2026-12-14",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/brandysenki2027/",
+     "note": "12/14 12:00〜12/20 23:59"
     }
    ],
    "source_url": "https://brandysenki.com/news/2499",
@@ -13750,6 +13798,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -13827,6 +13880,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -15008,6 +15066,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -15110,6 +15173,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -15348,6 +15416,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -15471,6 +15544,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -15906,6 +15984,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16008,6 +16091,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16377,6 +16465,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16511,6 +16604,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16665,6 +16763,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16721,6 +16824,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -16996,6 +17104,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -17065,6 +17178,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -17510,6 +17628,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -17608,6 +17731,11 @@
      "end": "2027-01-04",
      "url": "https://novelbright.jp/news/detail/2566",
      "note": "抽選。12/14 13:00〜1/4 23:59。申込 https://l-tike.com/novelbright/"
+    },
+    {
+     "label": "FC『NOVELCITY』2次抽選先行",
+     "start": "2026-12-04",
+     "end": "2026-12-13"
     }
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
@@ -18248,6 +18376,50 @@
      "note": "締切済。全公演共通"
     }
    ]
+  },
+  {
+   "artist": "久石譲",
+   "date": "2028-02-28",
+   "title": "日本センチュリー交響楽団 第312回定期演奏会",
+   "kind": "その他",
+   "venue": "ザ・シンフォニーホール（大阪府）",
+   "with": "日本センチュリー交響楽団（指揮：久石譲）",
+   "ticket_name": "日本センチュリー交響楽団",
+   "ticket_url": "https://jcso.or.jp/news/info/14551/",
+   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表",
+   "sales": [
+    {
+     "label": "定期会員 継続・座席変更",
+     "start": "2026-12-17",
+     "end": "2027-01-17",
+     "url": "https://jcso.or.jp/news/info/14551/",
+     "note": "シーズン定期会員の受付（日程調整中との注記あり）"
+    }
+   ],
+   "source_url": "https://joehisaishi.com/concert_category/2028/",
+   "confidence": "high"
+  },
+  {
+   "artist": "久石譲",
+   "date": "2028-02-29",
+   "title": "日本センチュリー交響楽団 第312回定期演奏会",
+   "kind": "その他",
+   "venue": "ザ・シンフォニーホール（大阪府）",
+   "with": "日本センチュリー交響楽団（指揮：久石譲）",
+   "ticket_name": "日本センチュリー交響楽団",
+   "ticket_url": "https://jcso.or.jp/news/info/14551/",
+   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表",
+   "sales": [
+    {
+     "label": "定期会員 継続・座席変更",
+     "start": "2026-12-17",
+     "end": "2027-01-17",
+     "url": "https://jcso.or.jp/news/info/14551/",
+     "note": "シーズン定期会員の受付（日程調整中との注記あり）"
+    }
+   ],
+   "source_url": "https://joehisaishi.com/concert_category/2028/",
+   "confidence": "high"
   }
  ],
  "festivals": [
@@ -23385,7 +23557,7 @@
    "official_url": "https://8jobunka.jimdofree.com/",
    "status": "unknown",
    "source_url": "https://8jobunka.jimdofree.com/イベント/第37回八丈島文化フェスティバル開催のお知らせ/",
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "lineup": [],
    "note": "第37回。舞台部門 2027-01-17（日）第1部10:00・第2部13:00・第3部14:35開演、八丈町多目的ホール「おじゃれ」、賛助入場料500円（高校生以下無料）。作品展部門は1/9〜1/11 八丈町民ギャラリー＆商工会研修室（9日13:00-17:00、10・11日9:00-17:00、無料）。出演団体は公式に記載なし（2026-12-13確認）",
    "sales": []
@@ -24442,7 +24614,7 @@
    }
   },
   {
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "name": "Anything Allright Festival",
    "start": "2027-01-24",
    "end": "2027-01-24",
@@ -24466,7 +24638,7 @@
    "note": "入場無料。12:45開場・13:00開演。出演バンドは未発表",
    "lineup": [],
    "status": "unknown",
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "venue": "新宮市文化複合施設「丹鶴ホール」文化ホール",
    "official_url": "https://www.shingu-bunka.jp/event/40473/",
    "sales": []
@@ -24547,11 +24719,17 @@
      "end": "",
      "url": "https://eplus.jp/natsufes2027",
      "note": "記事（2026-11-30）時点で受付中。終了日は記載なし"
+    },
+    {
+     "label": "抽選プレオーダー",
+     "start": "2026-11-29",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/natsufes2027"
     }
    ],
    "source_url": "https://spice.eplus.jp/articles/350806",
    "note": "オールナイト（23:30〜5:00頃）。ライブ・お笑い・DJの混合イベント。20歳未満入場不可。公式サイトは無くSNSのみ",
-   "lineup_checked": "2026-12-10"
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "FUKUOKA MUSIC FES.2027 supported by Trunk",
@@ -24588,7 +24766,7 @@
     "Tele",
     "Novelbright"
    ],
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "lineup_days": {
     "2027-01-30": [
      "アイナ・ジ・エンド",
@@ -24678,6 +24856,13 @@
      "start": "2026-12-10",
      "end": "2026-12-22",
      "note": "先着 12:00〜23:59"
+    },
+    {
+     "label": "セブン-イレブン先行（先着）",
+     "start": "2026-12-10",
+     "end": "2026-12-22",
+     "url": "https://w.pia.jp/t/fukuokamusic-fes27/",
+     "note": "12/10 12:00〜12/22 23:59"
     }
    ],
    "image": "https://fukuokamusic-fes.com/2027/ogp.png",
@@ -24692,9 +24877,9 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "venue": "リビエラ逗子マリーナ（神奈川県）",
-   "note": "リビエラ公式の第7回LOVE OCEAN日程では、2027-01-30（土）リビエラ逗子マリーナの催しは「海のシンポジウム＆SDGsマリーナ探検ツアー」（時間未定）。フェス・ライブ・ステージ・出演者の記載はなく、「LOVE OCEANフェス」として開催されるかは未確認（2026-12-15確認）。初回（第6回）は2026-01-31でNeo☆Stars出演（PR TIMES）"
+   "note": "公式日程では2027-01-30は『海のシンポジウム』で、フェスとしての開催は未確認（2026-12-16）"
   },
   {
    "lineup_checked": "2026-12-11",
@@ -24761,7 +24946,7 @@
    "venue": "東京国際フォーラム ホールA",
    "note": "ragnetでは「山フェス 1/30〜2/26」と1件で掲載。東京・大阪の2公演。公式URLはragnet掲載のもの（パスに2025を含む）",
    "official_url": "https://e-ticketbook.com/yamafes27/2611-tb/",
-   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+   "source_url": "https://e-ticketbook.com/yamafes27/2611-tb/",
    "lineup": [
     "山下健二郎",
     "岩谷翔吾",
@@ -24770,7 +24955,7 @@
     "THE JET BOY BANGERZ",
     "ハナコ"
    ],
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-16",
    "image": "https://event.1242.com/wp-content/uploads/2024/10/ogp.jpg",
    "lineup_days": {
     "2027-01-30": [
@@ -24781,7 +24966,24 @@
      "THE JET BOY BANGERZ",
      "ハナコ"
     ]
-   }
+   },
+   "ticket_name": "ticketbook",
+   "ticket_url": "https://e-ticketbook.com/yamafes27/2611-tb/",
+   "sales": [
+    {
+     "label": "ticketbook先行（抽選）",
+     "start": "2026-11-16",
+     "end": "2026-11-22",
+     "url": "https://e-ticketbook.com/yamafes27/2611-tb/"
+    },
+    {
+     "label": "ticketbook 2次先行（先着）",
+     "start": "2026-12-12",
+     "end": "2026-12-20",
+     "url": "https://e-ticketbook.com/event/detail/30333/2610018-001/?tcktvwid=uP7A57x6y2u&lang=ja",
+     "note": "12/12 10:00〜12/20 23:00"
+    }
+   ]
   },
   {
    "name": "ROCK or LIVE！-ロックお笑い部-ひめじスペシャル",
@@ -25400,7 +25602,7 @@
    "venue": "瀬戸大橋スパリゾート（倉敷市）",
    "official_url": "https://www.setoohashi.net/event/2472/",
    "image": "https://www.setoohashi.net/wp-content/uploads/2025/02/ogp.png",
-   "note": "公式（瀬戸大橋スパリゾート）ページは開催日2026-08-22のみで、2027-02-06の開催の記載なし（2026-12-13再確認）。2026-08-22の回は19組のビートルズバンド（個別名なし）。2027-02-06は裏付け未確認",
+   "note": "2027-02-06の開催は公式で未確認（2026-12-16）",
    "sales": []
   },
   {
@@ -25991,7 +26193,7 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://www.mbc.co.jp/event/tegefes2027/",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "venue": "アミュプラザ鹿児島・AMU広場／若き薩摩の群像前広場",
    "official_url": "https://www.mbc.co.jp/event/tegefes2027/",
    "image": "https://www.mbc.co.jp/event/tegefes2027/image/20261013_bana_mini.jpg",
@@ -26277,7 +26479,7 @@
    "note": "バレーボールのホームゲームと組み合わせた催し。2027-02-20/21は公式で確認。ライブ出演者は未発表、会場は公式本文に記載なし",
    "official_url": "https://www.kanoa-vb.com/news_detail_0000942.html",
    "source_url": "https://www.kanoa-vb.com/news_detail_0000942.html",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "lineup": [],
    "sales": []
   },
@@ -26292,7 +26494,7 @@
    "source_url": "https://music.okuchiba.com/news/260222-teenager/",
    "image": "https://music.okuchiba.com/wp-content/uploads/2025/11/hd01-1.jpg",
    "lineup_checked": "2026-12-13",
-   "note": "要確認：見つかった告知は2026-02-22開催分で、2027-02-21の開催は確認できず（2026-12-07）",
+   "note": "2027年の開催は公式で未確認（2026-12-16）",
    "lineup": [],
    "sales": []
   },
@@ -26305,7 +26507,7 @@
    "official_url": "https://yachiyomusicfesta.com",
    "status": "unknown",
    "source_url": "https://yachiyomusicfesta.com",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "note": "入場無料。13:00開演予定。出演者は未発表",
    "sales": [
     {
@@ -26395,7 +26597,7 @@
     }
    ],
    "source_url": "https://www.joqr.co.jp/lp/recofes2027/",
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-16",
    "image": "https://www.joqr.co.jp/lp/recofes2027/assets/ogp.jpg",
    "lineup_days": {
     "2027-02-23": [
@@ -26480,7 +26682,7 @@
    "start": "2027-02-27",
    "end": "2027-02-27",
    "pref": "大阪府",
-   "venue": "心斎橋SUNHALL ほか全9会場",
+   "venue": "西心斎橋 SUNHALLほか9会場",
    "status": "lineup",
    "lineup": [
     "クジラ夜の街",
@@ -26496,9 +26698,26 @@
     "メトロワ",
     "ファジーデイズ"
    ],
-   "lineup_checked": "2026-12-08",
-   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10",
-   "note": "公式・ニュースとも出演者は見つからず（未調査/未発見）"
+   "lineup_checked": "2026-12-16",
+   "source_url": "https://sunhall.jp/events/event/zero-nen-circuit2027/",
+   "note": "公式・ニュースとも出演者は見つからず（未調査/未発見）",
+   "official_url": "https://sunhall.jp/events/event/zero-nen-circuit2027/",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/zeronencircuit/",
+   "sales": [
+    {
+     "label": "超最速ZERO次先行",
+     "start": "2026-10-28",
+     "end": "2026-11-02",
+     "url": "https://eplus.jp/zeronencircuit/"
+    },
+    {
+     "label": "早割先行",
+     "start": "2026-11-03",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/zeronencircuit/"
+    }
+   ]
   },
   {
    "name": "E.L.L.×ZIP-FM FIND OUT『OSU ENCOUNTER 2027』",
@@ -26589,7 +26808,7 @@
    "status": "unknown",
    "note": "出演は最大18組（ゲスト7組＋オーディション選出11組）。出演者は2026年12月末ごろ公開予定。一般4,500円",
    "source_url": "https://www.tunecore.co.jp/wanted/rfq",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "sales": [
     {
      "label": "一般チケット",
@@ -26830,7 +27049,7 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://fes.ragnet.co.jp/rock-festival",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "venue": "東洋電化中央公園（高知市）",
    "official_url": "https://tosa-okyaku.com/events/amefes/",
    "image": "https://tosa-okyaku.com/wp-content/uploads/2026/08/okyakulogo2027.png",
@@ -26936,7 +27155,7 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "official_url": "https://8dori.net/",
    "image": "https://8dori.net/ogp/ogp.png",
    "ticket_name": "イープラス（HACHIDORI2027）",
@@ -27018,7 +27237,7 @@
     }
    ],
    "source_url": "https://eplus.jp/sf/detail/4640600001-P0030001",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-16",
    "lineup": []
   },
   {
@@ -27040,7 +27259,7 @@
    ],
    "note": "電子音楽・アート系のフェス。出演者は未発表。ロックバンドの出演は見込み薄",
    "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000181535.html",
-   "lineup_checked": "2026-12-13",
+   "lineup_checked": "2026-12-16",
    "lineup": [],
    "image": "https://nufestival.jp/wp-content/uploads/2026/04/ogp.jpg"
   },
@@ -27847,10 +28066,10 @@
     "RAISE A SUILEN"
    ],
    "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/megavegas/",
-   "source_url": "https://lasvegas-jp.com/topics/9312",
+   "ticket_url": "https://eplus.jp/megavegas",
+   "source_url": "https://megavegas.jp/",
    "status": "lineup",
-   "lineup_checked": "2026-12-09",
+   "lineup_checked": "2026-12-16",
    "sales": [
     {
      "label": "オフィシャル 2次先行",
@@ -27872,6 +28091,24 @@
      "end": "2026-12-13",
      "url": "https://megavegas.jp/",
      "note": "イープラス。0:00〜23:59"
+    },
+    {
+     "label": "抽選OFFICIAL WEB先行",
+     "start": "2026-10-11",
+     "end": "2026-10-25",
+     "url": "https://eplus.jp/megavegas"
+    },
+    {
+     "label": "抽選OFFICIAL 2次先行",
+     "start": "2026-11-05",
+     "end": "2026-11-15",
+     "url": "https://eplus.jp/megavegas"
+    },
+    {
+     "label": "抽選OFFICIAL 3次先行",
+     "start": "2026-11-28",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/megavegas"
     }
    ],
    "lineup_days": {
@@ -28291,10 +28528,14 @@
     "s**t kingz",
     "SKY-HI",
     "STARGLOW",
-    "龍宮城"
+    "龍宮城",
+    "Aile The Shota",
+    "DXTEEN",
+    "KO1KEYZ",
+    "SUPER★DRAGON"
    ],
-   "source_url": "https://realsound.jp/2026/12/post-2608323.html",
-   "lineup_checked": "2026-12-09",
+   "source_url": "https://dunk.dance/",
+   "lineup_checked": "2026-12-16",
    "image": "https://dunk.dance/assets2027/imgs/og.jpg"
   },
   {
@@ -28576,7 +28817,7 @@
     "Blue Mash",
     "MONOEYES"
    ],
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/eightball/",
    "sales": [
@@ -28677,7 +28918,7 @@
    ],
    "source_url": "https://eplus.jp/sf/detail/0189410006-P0030030",
    "note": "全4組のうち1組は未発表",
-   "lineup_checked": "2026-12-09"
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "GMO SONIC 2027",
@@ -30833,7 +31074,7 @@
     "OCCA B2B Sunju Hargun",
     "Stanislav Tolkachev – Hybrid set"
    ],
-   "lineup_checked": "2026-12-08"
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "JOIN ALIVE 2027",
@@ -31141,7 +31382,7 @@
    "tba": true,
    "venue": "東京ドーム",
    "official_url": "https://www.event-td.com/tokyospaceship/",
-   "note": "次回の日程は未発表（2027/2/13・14は開催見合わせと公式が2026-09-30に発表）。公式NEWSは当該1件のみ。Web検索と e+・ぴあ内の検索でもイベントページ・新日程は見つからず（2026-12-15確認）",
+   "note": "2026-09-30付で開催見合わせ（当初2027-02-13・14予定）。新しい日程は未発表（2026-12-16確認）",
    "image": "https://www.event-td.com/tokyospaceship/ogp_1200x600.png?20260701",
    "sales": []
   },
@@ -31150,7 +31391,7 @@
    "tba": true,
    "status": "lineup",
    "pref": "神奈川県",
-   "note": "「THIS FES '27 in Sagamihara 2027年秋 開催決定」。日付・会場は未発表（2026-12-15確認）",
+   "note": "2027年秋に相模原で開催決定（2026-11-01発表）。日付・会場・チケットは後日発表（2026-12-16確認）",
    "source_url": "https://alexandros.jp/contents/1124118",
    "lineup_checked": "2026-12-14",
    "official_url": "https://alexandros.jp/",
@@ -31170,7 +31411,7 @@
    "source_url": "https://event.totteikobe.jp/kmc2026",
    "image": "https://storage.googleapis.com/production-os-assets/assets/9e7d65ed-ac4f-4233-9fad-08b1f4dce59b",
    "tba": true,
-   "note": "2026-12-30開催予定分は延期（公式NEWS 2026-10-02告知、詳細はPDFで本文は未読）。新日程は公式NEWS・Web検索・e+ に見当たらず、ぴあは該当ページ見つからず。eplus.jp/kmc は別イベント KOBE MELLOW CRUISE 2027 のページ（2026-12-15確認）",
+   "note": "2026-12-30予定の回は延期（2026-10-02発表）。延期後の日程は未発表（2026-12-16確認）",
    "lineup": [],
    "sales": []
   },
@@ -31209,7 +31450,7 @@
    ],
    "note": "第1弾23組のうち、確認できた7組を掲載（2026-12-15発表）。残りの出演者・日別・受付期間は公式サイトで要確認",
    "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-16",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/central27/",
    "lineup_days": {
@@ -31248,6 +31489,13 @@
      "end": "2027-01-11",
      "url": "https://eplus.jp/central27/",
      "note": "〜23:59"
+    },
+    {
+     "label": "オフィシャル先行（抽選）",
+     "start": "2026-12-15",
+     "end": "2027-01-11",
+     "url": "https://eplus.jp/central27/",
+     "note": "12/15 10:00〜1/11 23:59"
     }
    ],
    "image": "https://central-fest.com/files/55/cnt2027/v1/img/ogp-central27.e654edfd.jpg"
@@ -31373,7 +31621,7 @@
    "venue": "久留米市内（予定）",
    "official_url": "https://eight-by-eight.com",
    "status": "unknown",
-   "note": "公式は「2027年4月 開催」のみ。日付・会場は未発表（2026-12-15確認）",
+   "note": "2027年4月頃に久留米市内で開催予定。日付・出演者は順次発表（2026-12-16確認）",
    "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000144762.html",
    "tba": true,
    "lineup_checked": "2026-12-15",
@@ -31509,8 +31757,64 @@
    "end": "2027-02-07",
    "pref": "千葉県",
    "venue": "柏PALOOZA",
-   "status": "unknown",
-   "source_url": "https://fes.ragnet.co.jp/rock-festival/5"
+   "status": "lineup",
+   "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+   "lineup": [
+    "THE冠",
+    "SEX MACHINEGUNS",
+    "花団",
+    "アシュラシンドローム",
+    "THE NUGGETS",
+    "ロマンス&バカンス",
+    "MELT4",
+    "ADAM at",
+    "セックスマシーン!!",
+    "仮面女子",
+    "Broken By The Scream",
+    "プピリットパロ",
+    "虎の子ラミー",
+    "ニューロティカ"
+   ],
+   "lineup_days": {
+    "2027-02-06": [
+     "THE冠",
+     "SEX MACHINEGUNS",
+     "花団",
+     "アシュラシンドローム",
+     "THE NUGGETS",
+     "ロマンス&バカンス",
+     "MELT4"
+    ],
+    "2027-02-07": [
+     "THE冠",
+     "ADAM at",
+     "セックスマシーン!!",
+     "仮面女子",
+     "Broken By The Scream",
+     "プピリットパロ",
+     "虎の子ラミー",
+     "ニューロティカ"
+    ]
+   },
+   "sales": [
+    {
+     "label": "先着一般発売 DAY.1",
+     "start": "2026-11-29",
+     "end": "2027-02-05",
+     "url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "note": "11/29 10:00〜2/5 18:00"
+    },
+    {
+     "label": "先着一般発売 DAY.2",
+     "start": "2026-11-29",
+     "end": "2027-02-06",
+     "url": "https://eplus.jp/sf/detail/4637950001-P0030001P021001?P1=0175",
+     "note": "11/29 11:00〜2/6 18:00"
+    }
+   ],
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "四星球企画 ふざけてナイト",
@@ -31519,9 +31823,26 @@
    "pref": "徳島県",
    "venue": "BOAT RACE鳴門",
    "official_url": "https://su-xing-cyu.com/contents/1109783",
-   "status": "unknown",
-   "source_url": "https://fes.ragnet.co.jp/rock-festival/11",
-   "image": "https://su-xing-cyu.com/s3/skiyaki/uploads/ckeditor/pictures/876201/content_%E3%81%B5%E3%81%96%E3%81%91%E3%81%A6%E3%83%8A%E3%82%A4%E3%83%88%E3%83%81%E3%83%A9%E3%82%B7.jpg"
+   "status": "lineup",
+   "source_url": "https://su-xing-cyu.com/contents/1109783",
+   "image": "https://su-xing-cyu.com/s3/skiyaki/uploads/ckeditor/pictures/876201/content_%E3%81%B5%E3%81%96%E3%81%91%E3%81%A6%E3%83%8A%E3%82%A4%E3%83%88%E3%83%81%E3%83%A9%E3%82%B7.jpg",
+   "lineup": [
+    "四星球"
+   ],
+   "sales": [
+    {
+     "label": "FC先行",
+     "start": "2026-09-15",
+     "end": "2026-09-17",
+     "url": "https://su-xing-cyu.com/contents/1102369"
+    },
+    {
+     "label": "オフィシャル1次",
+     "start": "2026-09-18",
+     "end": "2026-09-30"
+    }
+   ],
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "エダフェス",
@@ -31530,8 +31851,29 @@
    "pref": "大阪府",
    "venue": "クリエイティブセンター大阪",
    "official_url": "https://edafes2027.studio.site/",
-   "status": "unknown",
-   "source_url": "https://fes.ragnet.co.jp/rock-festival/10"
+   "status": "lineup",
+   "source_url": "https://eplus.jp/edafes/",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/edafes/",
+   "lineup": [
+    "TRACK15",
+    "the paddles",
+    "UNFAIR RULE",
+    "浪漫派マシュマロ",
+    "the shes gone",
+    "SHE'S",
+    "moon drop"
+   ],
+   "sales": [
+    {
+     "label": "最速抽選先行",
+     "start": "2026-11-24",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/edafes/",
+     "note": "11/24 21:00〜12/13 23:59"
+    }
+   ],
+   "lineup_checked": "2026-12-16"
   },
   {
    "name": "ACHATTERS",
@@ -32083,8 +32425,8 @@
   },
   "04 Limited Sazabys": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "ELLEGARDEN": {
    "state": "ok",
@@ -32145,13 +32487,13 @@
   },
   "[Alexandros]": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "a flood of circle": {
    "state": "ok",
@@ -32165,8 +32507,8 @@
   },
   "coldrain": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "TenTwenty": {
    "state": "ok",
@@ -32175,8 +32517,8 @@
   },
   "Wienners": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "ハルカミライ": {
    "state": "ok",
@@ -32191,13 +32533,13 @@
   },
   "Fear, and Loathing in Las Vegas": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "9mm Parabellum Bullet": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "斎藤宏介": {
    "state": "ok",
@@ -32206,24 +32548,24 @@
   },
   "BUMP OF CHICKEN": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00",
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00",
    "note": "2026-11-29 広島は途中中止、12/12・13 福岡は延期（公式NEWS 11/29・12/7）。振替日程は未発表。発表されたら追加する"
   },
   "ブランデー戦記": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "muque": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "久石譲": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "福山雅治": {
    "state": "ok",
@@ -32232,13 +32574,13 @@
   },
   "竹内まりや": {
    "state": "no_events",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "Novelbright": {
    "state": "ok",
-   "checked": "2026-12-14T20:10:33+09:00",
-   "news_checked": "2026-12-14T20:10:33+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   },
   "THE ALFEE": {
    "state": "ok",
@@ -32272,8 +32614,8 @@
   },
   "go!go!vanillas": {
    "state": "ok",
-   "checked": "2026-12-14T07:06:18+09:00",
-   "news_checked": "2026-12-14T07:06:18+09:00"
+   "checked": "2026-12-16T20:10:31+09:00",
+   "news_checked": "2026-12-16T20:10:31+09:00"
   }
  }
 }
