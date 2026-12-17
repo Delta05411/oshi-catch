@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:08:02+09:00",
+ "updated": "2026-12-17T20:14:27+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -1091,6 +1091,16 @@
    "ticket_name": "イープラス"
   },
   {
+   "artist": "back number",
+   "date": "2026-12-23",
+   "title": "one room TV 生配信スペシャル！",
+   "kind": "イベント",
+   "venue": "オンライン配信（one room会員限定）",
+   "sale_info": "12/23(水) 20:00〜。one room（Gold Key・Silver Key）会員が視聴可。Live Blu-ray＆DVDの開封トーク等。アーカイブなしの場合あり",
+   "source_url": "https://backnumber.info/news/detail/400358",
+   "confidence": "high"
+  },
+  {
    "artist": "ハルカミライ",
    "date": "2026-12-23",
    "title": "ヨーロー劇場2026 - 氣氣 - 秩父ladderladder 17th anniversary",
@@ -1117,16 +1127,6 @@
     }
    ],
    "with": "THE FOREVER YOUNG"
-  },
-  {
-   "artist": "back number",
-   "date": "2026-12-23",
-   "title": "one room TV 生配信スペシャル！",
-   "kind": "イベント",
-   "venue": "オンライン配信（one room会員限定）",
-   "sale_info": "12/23(水) 20:00〜。one room（Gold Key・Silver Key）会員が視聴可。Live Blu-ray＆DVDの開封トーク等。アーカイブなしの場合あり",
-   "source_url": "https://backnumber.info/news/detail/400358",
-   "confidence": "high"
   },
   {
    "artist": "THE ALFEE",
@@ -1918,6 +1918,13 @@
      "end": "2026-11-26",
      "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows?_normalbrowse_=1#ticket",
      "note": "抽選。11/20 12:00〜11/26 5:00。当落発表・入金 12/5 14:00〜12/9 23:59。FC会員のみ"
+    },
+    {
+     "label": "公式チケットトレード",
+     "start": "2026-12-17",
+     "end": "2026-12-24",
+     "url": "https://trade.tixplus.jp/artists/tour/15079",
+     "note": "抽選。12/17 18:00〜 締切日の11:59"
     }
    ]
   },
@@ -2443,6 +2450,13 @@
      "end": "2026-11-26",
      "url": "https://mrsgreenapple.com/feature/ringojamtour_shadows?_normalbrowse_=1#ticket",
      "note": "抽選。11/20 12:00〜11/26 5:00。当落発表・入金 12/5 14:00〜12/9 23:59。FC会員のみ"
+    },
+    {
+     "label": "公式チケットトレード",
+     "start": "2026-12-17",
+     "end": "2026-12-25",
+     "url": "https://trade.tixplus.jp/artists/tour/15079",
+     "note": "抽選。12/17 18:00〜 締切日の11:59"
     }
    ]
   },
@@ -4008,6 +4022,17 @@
    "confidence": "high"
   },
   {
+   "date": "2027-01-15",
+   "title": "SHANK THE TOUR 2026 FINAL STAGE",
+   "kind": "対バン",
+   "venue": "Zepp Haneda（東京）",
+   "with": "SHANK",
+   "sale_info": "SOLD OUT（SHANK公式）。開場18:00／開演19:00（e+表示）",
+   "source_url": "https://www.shankofficial.com/news/f66afa03-721a-4cce-8972-db31bd8fcac2",
+   "confidence": "high",
+   "artist": "10-FEET"
+  },
+  {
    "artist": "ELLEGARDEN",
    "date": "2027-01-15",
    "title": "Bad For Education Tour II (2026) 名古屋（10/23延期の振替公演）",
@@ -4118,17 +4143,6 @@
    ],
    "source_url": "https://ggv-livehousetour2627.jp",
    "confidence": "high"
-  },
-  {
-   "date": "2027-01-15",
-   "title": "SHANK THE TOUR 2026 FINAL STAGE",
-   "kind": "対バン",
-   "venue": "Zepp Haneda（東京）",
-   "with": "SHANK",
-   "sale_info": "SOLD OUT（SHANK公式）。開場18:00／開演19:00（e+表示）",
-   "source_url": "https://www.shankofficial.com/news/f66afa03-721a-4cce-8972-db31bd8fcac2",
-   "confidence": "high",
-   "artist": "10-FEET"
   },
   {
    "artist": "9mm Parabellum Bullet",
@@ -7837,6 +7851,33 @@
    "sale_info": "開場18:00／開演19:00。5,500円（+1ドリンク）"
   },
   {
+   "artist": "9mm Parabellum Bullet",
+   "date": "2027-02-16",
+   "title": "LUNA SEA PRESENTS TRIBUTE LIVE「真矢祭」（菅原卓郎がゲスト出演）",
+   "kind": "イベント",
+   "venue": "横浜アリーナ（神奈川）",
+   "with": "LUNA SEA ほか",
+   "sale_info": "バンドではなく菅原卓郎の個人出演。開場17:00／開演18:00。真矢シート（指定席）15,000円、着席指定席17,000円（税込・メモリアルグッズ付き。料金は9mm公式の記載どおり）",
+   "sales": [
+    {
+     "label": "オフィシャル先行",
+     "start": "2026-12-26",
+     "end": "2027-01-19",
+     "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
+     "note": "12/26 18:00〜1/19 23:59（変更の可能性あり）。抽選か先着かは未確認"
+    },
+    {
+     "label": "オフィシャル先行（抽選）",
+     "start": "2026-12-26",
+     "end": "2027-01-19",
+     "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
+     "note": "12/26 18:00〜1/19 23:59"
+    }
+   ],
+   "source_url": "https://9mm.jp/live.php",
+   "confidence": "high"
+  },
+  {
    "artist": "HEY-SMITH",
    "date": "2027-02-16",
    "title": "HEY-SMITH 20th ANNIVERSARY『ALL OVER JAPAN TOUR』",
@@ -7878,33 +7919,6 @@
    "source_url": "https://musicpressbox.antimusic.com/26/r0521sim_announces_new_album_and_world_tour.shtml",
    "confidence": "low",
    "sale_info": "2026年5月発表の日程。公式一覧では未確認"
-  },
-  {
-   "artist": "9mm Parabellum Bullet",
-   "date": "2027-02-16",
-   "title": "LUNA SEA PRESENTS TRIBUTE LIVE「真矢祭」（菅原卓郎がゲスト出演）",
-   "kind": "イベント",
-   "venue": "横浜アリーナ（神奈川）",
-   "with": "LUNA SEA ほか",
-   "sale_info": "バンドではなく菅原卓郎の個人出演。開場17:00／開演18:00。真矢シート（指定席）15,000円、着席指定席17,000円（税込・メモリアルグッズ付き。料金は9mm公式の記載どおり）",
-   "sales": [
-    {
-     "label": "オフィシャル先行",
-     "start": "2026-12-26",
-     "end": "2027-01-19",
-     "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
-     "note": "12/26 18:00〜1/19 23:59（変更の可能性あり）。抽選か先着かは未確認"
-    },
-    {
-     "label": "オフィシャル先行（抽選）",
-     "start": "2026-12-26",
-     "end": "2027-01-19",
-     "url": "https://www.lunasea.jp/news/LUN_news_20261212_1",
-     "note": "12/26 18:00〜1/19 23:59"
-    }
-   ],
-   "source_url": "https://9mm.jp/live.php",
-   "confidence": "high"
   },
   {
    "artist": "SHANK",
@@ -8238,6 +8252,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -8327,6 +8348,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -8791,6 +8819,27 @@
    "ticket_url": "https://eplus.jp/slowshank2027/"
   },
   {
+   "artist": "a flood of circle",
+   "date": "2027-02-25",
+   "title": "ヴィンテージロック & SYUNKAN Presents \"a flood of circle x ドミコ\"",
+   "kind": "対バン",
+   "venue": "神戸 クラブ月世界（兵庫）",
+   "with": "ドミコ",
+   "ticket_name": "チケットぴあ",
+   "ticket_url": "https://w.pia.jp/t/afoc-domico/",
+   "sale_info": "前売4,500円／当日5,000円（別途ドリンク代600円）。開場18:30／開演19:00",
+   "sales": [
+    {
+     "label": "オフィシャル先行（抽選）",
+     "end": "2026-12-20",
+     "url": "https://w.pia.jp/t/afoc-domico/",
+     "note": "締切 12/20 23:59。開始日は記載なし"
+    }
+   ],
+   "source_url": "https://afloodofcircle.com/live_information/detail/48443",
+   "confidence": "high"
+  },
+  {
    "artist": "go!go!vanillas",
    "date": "2027-02-25",
    "title": "ROCK or LIVE！- ロックお笑い部 - Vol.11",
@@ -8812,27 +8861,6 @@
    "ticket_url": "https://select-type.com/s/?s=RdA8_QdnLAQ",
    "sale_info": "開場17:00／開演18:00",
    "source_url": "https://www.brotom.jp/live",
-   "confidence": "high"
-  },
-  {
-   "artist": "a flood of circle",
-   "date": "2027-02-25",
-   "title": "ヴィンテージロック & SYUNKAN Presents \"a flood of circle x ドミコ\"",
-   "kind": "対バン",
-   "venue": "神戸 クラブ月世界（兵庫）",
-   "with": "ドミコ",
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://w.pia.jp/t/afoc-domico/",
-   "sale_info": "前売4,500円／当日5,000円（別途ドリンク代600円）。開場18:30／開演19:00",
-   "sales": [
-    {
-     "label": "オフィシャル先行（抽選）",
-     "end": "2026-12-20",
-     "url": "https://w.pia.jp/t/afoc-domico/",
-     "note": "締切 12/20 23:59。開始日は記載なし"
-    }
-   ],
-   "source_url": "https://afloodofcircle.com/live_information/detail/48443",
    "confidence": "high"
   },
   {
@@ -8889,6 +8917,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -9064,6 +9099,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -9611,6 +9653,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -9805,6 +9854,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -9817,17 +9873,6 @@
    "with": "HEY-SMITH",
    "source_url": "https://rotten-g.com/live",
    "confidence": "high"
-  },
-  {
-   "artist": "久石譲",
-   "date": "2027-03-07",
-   "title": "Joe Hisaishi Returns（フィラデルフィア管弦楽団）",
-   "kind": "ワンマン",
-   "venue": "Marian Anderson Hall（アメリカ・フィラデルフィア）",
-   "ticket_url": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/joe-hiasashi-returns",
-   "source_url": "https://joehisaishi.com/concert_category/2027/",
-   "confidence": "high",
-   "sale_info": "3/5・6・7の3日間"
   },
   {
    "date": "2027-03-07",
@@ -9850,6 +9895,17 @@
    "artist": "SHANK",
    "sale_info": "開場13:00／開演14:00。料金は公式に記載なし",
    "with": "KNOCK OUT MONKEY ほか"
+  },
+  {
+   "artist": "久石譲",
+   "date": "2027-03-07",
+   "title": "Joe Hisaishi Returns（フィラデルフィア管弦楽団）",
+   "kind": "ワンマン",
+   "venue": "Marian Anderson Hall（アメリカ・フィラデルフィア）",
+   "ticket_url": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/joe-hiasashi-returns",
+   "source_url": "https://joehisaishi.com/concert_category/2027/",
+   "confidence": "high",
+   "sale_info": "3/5・6・7の3日間"
   },
   {
    "artist": "ヤバイTシャツ屋さん",
@@ -9906,6 +9962,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -10027,6 +10090,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -10626,6 +10696,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -10673,6 +10750,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -10893,6 +10977,44 @@
    "confidence": "low"
   },
   {
+   "artist": "Wienners",
+   "date": "2027-03-20",
+   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
+   "venue": "幕張メッセ 国際展示場（千葉）",
+   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/tsutarockfes/",
+   "sales": [
+    {
+     "label": "オフィシャル最速抽選",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/tsutarockfes/",
+     "note": "〜23:59"
+    }
+   ],
+   "confidence": "high",
+   "kind": "フェス"
+  },
+  {
+   "artist": "go!go!vanillas",
+   "date": "2027-03-20",
+   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
+   "venue": "幕張メッセ 国際展示場（千葉）",
+   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/tsutarockfes/",
+   "sales": [
+    {
+     "label": "オフィシャル最速抽選",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/tsutarockfes/",
+     "note": "〜23:59"
+    }
+   ],
+   "confidence": "high",
+   "kind": "フェス"
+  },
+  {
    "artist": "あいみょん",
    "date": "2027-03-20",
    "title": "AIMYON TOUR 2027",
@@ -10934,6 +11056,25 @@
    "ticket_url": "https://eplus.jp/sf/detail/1718770001"
   },
   {
+   "artist": "ブランデー戦記",
+   "date": "2027-03-20",
+   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
+   "venue": "幕張メッセ 国際展示場（千葉）",
+   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/tsutarockfes/",
+   "sales": [
+    {
+     "label": "オフィシャル最速抽選",
+     "end": "2026-12-20",
+     "url": "https://eplus.jp/tsutarockfes/",
+     "note": "〜23:59"
+    }
+   ],
+   "confidence": "high",
+   "kind": "フェス"
+  },
+  {
    "artist": "ヤバイTシャツ屋さん",
    "date": "2027-03-20",
    "title": "MEGA VEGAS 2027（3/20）",
@@ -10973,63 +11114,6 @@
      "note": "10/11 17:00〜10/25 23:59。受付終了"
     }
    ]
-  },
-  {
-   "artist": "Wienners",
-   "date": "2027-03-20",
-   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
-   "venue": "幕張メッセ 国際展示場（千葉）",
-   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/tsutarockfes/",
-   "sales": [
-    {
-     "label": "オフィシャル最速抽選",
-     "end": "2026-12-20",
-     "url": "https://eplus.jp/tsutarockfes/",
-     "note": "〜23:59"
-    }
-   ],
-   "confidence": "high",
-   "kind": "フェス"
-  },
-  {
-   "artist": "go!go!vanillas",
-   "date": "2027-03-20",
-   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
-   "venue": "幕張メッセ 国際展示場（千葉）",
-   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/tsutarockfes/",
-   "sales": [
-    {
-     "label": "オフィシャル最速抽選",
-     "end": "2026-12-20",
-     "url": "https://eplus.jp/tsutarockfes/",
-     "note": "〜23:59"
-    }
-   ],
-   "confidence": "high",
-   "kind": "フェス"
-  },
-  {
-   "artist": "ブランデー戦記",
-   "date": "2027-03-20",
-   "title": "ツタロックフェス2027（出演日は後日発表：3/20・21のどちらか）",
-   "venue": "幕張メッセ 国際展示場（千葉）",
-   "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/tsutarockfes/",
-   "sales": [
-    {
-     "label": "オフィシャル最速抽選",
-     "end": "2026-12-20",
-     "url": "https://eplus.jp/tsutarockfes/",
-     "note": "〜23:59"
-    }
-   ],
-   "confidence": "high",
-   "kind": "フェス"
   },
   {
    "artist": "Fear, and Loathing in Las Vegas",
@@ -11254,6 +11338,27 @@
    "confidence": "high"
   },
   {
+   "date": "2027-03-27",
+   "title": "EIGHT BALL FESTIVAL 2027（3/27）",
+   "kind": "フェス",
+   "venue": "CONVEX岡山（岡山）",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/eightball/",
+   "sale_info": "1日券 9,500円・2日通し券 17,500円（税込）。開場開演は未発表",
+   "sales": [
+    {
+     "label": "オフィシャル先行（先着）",
+     "start": "2026-12-11",
+     "end": "2027-02-01",
+     "url": "https://eplus.jp/eightball/",
+     "note": "12/11 12:00〜2/1 23:59"
+    }
+   ],
+   "source_url": "https://eightballfestival.jp/artist/",
+   "confidence": "high",
+   "artist": "04 Limited Sazabys"
+  },
+  {
    "artist": "HEY-SMITH",
    "date": "2027-03-27",
    "title": "HEY-SMITH 20th ANNIVERSARY『ALL OVER JAPAN TOUR』",
@@ -11397,6 +11502,27 @@
    "confidence": "high"
   },
   {
+   "date": "2027-03-27",
+   "title": "EIGHT BALL FESTIVAL 2027（3/27）",
+   "kind": "フェス",
+   "venue": "CONVEX岡山（岡山）",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/eightball/",
+   "sale_info": "1日券 9,500円・2日通し券 17,500円（税込）。開場開演は未発表",
+   "sales": [
+    {
+     "label": "オフィシャル先行（先着）",
+     "start": "2026-12-11",
+     "end": "2027-02-01",
+     "url": "https://eplus.jp/eightball/",
+     "note": "12/11 12:00〜2/1 23:59"
+    }
+   ],
+   "source_url": "https://eightballfestival.jp/artist/",
+   "confidence": "high",
+   "artist": "ヤバイTシャツ屋さん"
+  },
+  {
    "artist": "斎藤宏介",
    "date": "2027-03-27",
    "title": "東京スカパラダイスオーケストラ ARENA TOUR 2027［SKA］SHOWDOWN Episode2 福岡公演（ゲスト出演）",
@@ -11422,8 +11548,8 @@
    "confidence": "high"
   },
   {
-   "date": "2027-03-27",
-   "title": "EIGHT BALL FESTIVAL 2027（3/27）",
+   "date": "2027-03-28",
+   "title": "EIGHT BALL FESTIVAL 2027（3/28）",
    "kind": "フェス",
    "venue": "CONVEX岡山（岡山）",
    "ticket_name": "イープラス",
@@ -11440,28 +11566,7 @@
    ],
    "source_url": "https://eightballfestival.jp/artist/",
    "confidence": "high",
-   "artist": "04 Limited Sazabys"
-  },
-  {
-   "date": "2027-03-27",
-   "title": "EIGHT BALL FESTIVAL 2027（3/27）",
-   "kind": "フェス",
-   "venue": "CONVEX岡山（岡山）",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/eightball/",
-   "sale_info": "1日券 9,500円・2日通し券 17,500円（税込）。開場開演は未発表",
-   "sales": [
-    {
-     "label": "オフィシャル先行（先着）",
-     "start": "2026-12-11",
-     "end": "2027-02-01",
-     "url": "https://eplus.jp/eightball/",
-     "note": "12/11 12:00〜2/1 23:59"
-    }
-   ],
-   "source_url": "https://eightballfestival.jp/artist/",
-   "confidence": "high",
-   "artist": "ヤバイTシャツ屋さん"
+   "artist": "10-FEET"
   },
   {
    "date": "2027-03-28",
@@ -11504,27 +11609,6 @@
    "source_url": "https://eightballfestival.jp/artist/",
    "confidence": "high",
    "artist": "SHANK"
-  },
-  {
-   "date": "2027-03-28",
-   "title": "EIGHT BALL FESTIVAL 2027（3/28）",
-   "kind": "フェス",
-   "venue": "CONVEX岡山（岡山）",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/eightball/",
-   "sale_info": "1日券 9,500円・2日通し券 17,500円（税込）。開場開演は未発表",
-   "sales": [
-    {
-     "label": "オフィシャル先行（先着）",
-     "start": "2026-12-11",
-     "end": "2027-02-01",
-     "url": "https://eplus.jp/eightball/",
-     "note": "12/11 12:00〜2/1 23:59"
-    }
-   ],
-   "source_url": "https://eightballfestival.jp/artist/",
-   "confidence": "high",
-   "artist": "10-FEET"
   },
   {
    "artist": "go!go!vanillas",
@@ -12381,10 +12465,10 @@
    "artist": "Hi-STANDARD",
    "date": "2027-04-13",
    "title": "THE BIG TOP「Come One, Come All」",
-   "kind": "ワンマン",
+   "kind": "イベント",
    "venue": "Kアリーナ横浜（神奈川）",
-   "sale_info": "開催決定（2026/12/11発表）。チケット受付・料金・開場開演は未確認",
-   "source_url": "https://hi-standard.jp/news/966",
+   "sale_info": "6バンドが出演するイベント形式。開場12:30／開演14:00（Hi-STANDARDの出番は19:00〜20:10）",
+   "source_url": "https://realsound.jp/2026/12/post-2612051.html",
    "confidence": "high"
   },
   {
@@ -12406,6 +12490,16 @@
      "note": "20:00開始。ローソンチケット"
     }
    ]
+  },
+  {
+   "artist": "Hi-STANDARD",
+   "date": "2027-04-14",
+   "title": "THE BIG TOP「The Showdown」",
+   "kind": "対バン",
+   "venue": "Kアリーナ横浜（神奈川）",
+   "sale_info": "2マン（各70分。相手は未発表）。開場17:00／開演18:30（Hi-STANDARDの出番は20:00〜21:10）",
+   "source_url": "https://realsound.jp/2026/12/post-2612051.html",
+   "confidence": "high"
   },
   {
    "date": "2027-04-14",
@@ -12525,16 +12619,6 @@
     }
    ],
    "source_url": "https://brandysenki.com/news/2499",
-   "confidence": "high"
-  },
-  {
-   "artist": "Hi-STANDARD",
-   "date": "2027-04-14",
-   "title": "THE BIG TOP「The Showdown」",
-   "kind": "ワンマン",
-   "venue": "Kアリーナ横浜（神奈川）",
-   "sale_info": "開催決定（2026/12/11発表）。チケット受付・料金・開場開演は未確認",
-   "source_url": "https://hi-standard.jp/news/966",
    "confidence": "high"
   },
   {
@@ -12885,16 +12969,6 @@
   },
   {
    "date": "2027-04-20",
-   "title": "THE ALFEE Spring Celebration 2027「Rhapsody in Dreams」",
-   "kind": "ワンマン",
-   "venue": "ロームシアター京都メインホール（京都）",
-   "sale_info": "9,900円（税込）・未就学児入場不可・開場/開演 17:30/18:30",
-   "source_url": "https://s.alfee.com/news/live/2027s/",
-   "confidence": "high",
-   "artist": "THE ALFEE"
-  },
-  {
-   "date": "2027-04-20",
    "title": "SuiseiNoboAz自主企画「BIGGER THAN BIG BOX」",
    "kind": "対バン",
    "venue": "Spotify O-nest（東京）",
@@ -12921,6 +12995,16 @@
    "source_url": "https://9mm.jp/live.php",
    "confidence": "high",
    "artist": "9mm Parabellum Bullet"
+  },
+  {
+   "date": "2027-04-20",
+   "title": "THE ALFEE Spring Celebration 2027「Rhapsody in Dreams」",
+   "kind": "ワンマン",
+   "venue": "ロームシアター京都メインホール（京都）",
+   "sale_info": "9,900円（税込）・未就学児入場不可・開場/開演 17:30/18:30",
+   "source_url": "https://s.alfee.com/news/live/2027s/",
+   "confidence": "high",
+   "artist": "THE ALFEE"
   },
   {
    "artist": "10-FEET",
@@ -12986,6 +13070,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -13089,6 +13180,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -13759,6 +13857,15 @@
    "confidence": "low"
   },
   {
+   "artist": "go!go!vanillas",
+   "date": "2027-05-01",
+   "title": "JAPAN JAM 2027（5/1）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
+  },
+  {
    "artist": "久石譲",
    "date": "2027-05-01",
    "title": "Hisaishi Conducts Hisaishi（シカゴ交響楽団）",
@@ -13768,6 +13875,87 @@
    "source_url": "https://joehisaishi.com/concert_category/2027/",
    "confidence": "high",
    "sale_info": "4/30・5/1の2日間"
+  },
+  {
+   "date": "2027-05-02",
+   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+   "kind": "フェス",
+   "venue": "GMOアリーナさいたま（埼玉）",
+   "ticket_name": "VIVA LA ROCK 公式",
+   "ticket_url": "https://vivalarock.jp/2027/",
+   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
+   "sales": [
+    {
+     "label": "第1次先行（先着・ビバラ公式アプリ）",
+     "start": "2026-12-11",
+     "end": "2027-01-14",
+     "url": "https://vivalarock.jp/2027/",
+     "note": "12/11 18:00〜1/14 23:59"
+    }
+   ],
+   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+   "confidence": "high",
+   "artist": "10-FEET"
+  },
+  {
+   "artist": "10-FEET",
+   "date": "2027-05-02",
+   "title": "JAPAN JAM 2027（5/2）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
+  },
+  {
+   "date": "2027-05-02",
+   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+   "kind": "フェス",
+   "venue": "GMOアリーナさいたま（埼玉）",
+   "ticket_name": "VIVA LA ROCK 公式",
+   "ticket_url": "https://vivalarock.jp/2027/",
+   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
+   "sales": [
+    {
+     "label": "第1次先行（先着・ビバラ公式アプリ）",
+     "start": "2026-12-11",
+     "end": "2027-01-14",
+     "url": "https://vivalarock.jp/2027/",
+     "note": "12/11 18:00〜1/14 23:59"
+    }
+   ],
+   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+   "confidence": "high",
+   "artist": "Fear, and Loathing in Las Vegas"
+  },
+  {
+   "artist": "Fear, and Loathing in Las Vegas",
+   "date": "2027-05-02",
+   "title": "JAPAN JAM 2027（5/2）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
+  },
+  {
+   "date": "2027-05-02",
+   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+   "kind": "フェス",
+   "venue": "GMOアリーナさいたま（埼玉）",
+   "ticket_name": "VIVA LA ROCK 公式",
+   "ticket_url": "https://vivalarock.jp/2027/",
+   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
+   "sales": [
+    {
+     "label": "第1次先行（先着・ビバラ公式アプリ）",
+     "start": "2026-12-11",
+     "end": "2027-01-14",
+     "url": "https://vivalarock.jp/2027/",
+     "note": "12/11 18:00〜1/14 23:59"
+    }
+   ],
+   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+   "confidence": "high",
+   "artist": "HEY-SMITH"
   },
   {
    "artist": "Novelbright",
@@ -13829,6 +14017,36 @@
    ],
    "ticket_url": "https://l-tike.com/novelbright/",
    "ticket_name": "ローソンチケット"
+  },
+  {
+   "artist": "SHANK",
+   "date": "2027-05-02",
+   "title": "JAPAN JAM 2027（5/2）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
+  },
+  {
+   "date": "2027-05-02",
+   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+   "kind": "フェス",
+   "venue": "GMOアリーナさいたま（埼玉）",
+   "ticket_name": "VIVA LA ROCK 公式",
+   "ticket_url": "https://vivalarock.jp/2027/",
+   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
+   "sales": [
+    {
+     "label": "第1次先行（先着・ビバラ公式アプリ）",
+     "start": "2026-12-11",
+     "end": "2027-01-14",
+     "url": "https://vivalarock.jp/2027/",
+     "note": "12/11 18:00〜1/14 23:59"
+    }
+   ],
+   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+   "confidence": "high",
+   "artist": "coldrain"
   },
   {
    "artist": "あいみょん",
@@ -13901,91 +14119,16 @@
    ],
    "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
    "confidence": "high",
-   "artist": "coldrain"
-  },
-  {
-   "date": "2027-05-02",
-   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-   "kind": "フェス",
-   "venue": "GMOアリーナさいたま（埼玉）",
-   "ticket_name": "VIVA LA ROCK 公式",
-   "ticket_url": "https://vivalarock.jp/2027/",
-   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
-   "sales": [
-    {
-     "label": "第1次先行（先着・ビバラ公式アプリ）",
-     "start": "2026-12-11",
-     "end": "2027-01-14",
-     "url": "https://vivalarock.jp/2027/",
-     "note": "12/11 18:00〜1/14 23:59"
-    }
-   ],
-   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-   "confidence": "high",
-   "artist": "10-FEET"
-  },
-  {
-   "date": "2027-05-02",
-   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-   "kind": "フェス",
-   "venue": "GMOアリーナさいたま（埼玉）",
-   "ticket_name": "VIVA LA ROCK 公式",
-   "ticket_url": "https://vivalarock.jp/2027/",
-   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
-   "sales": [
-    {
-     "label": "第1次先行（先着・ビバラ公式アプリ）",
-     "start": "2026-12-11",
-     "end": "2027-01-14",
-     "url": "https://vivalarock.jp/2027/",
-     "note": "12/11 18:00〜1/14 23:59"
-    }
-   ],
-   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-   "confidence": "high",
-   "artist": "Fear, and Loathing in Las Vegas"
-  },
-  {
-   "date": "2027-05-02",
-   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-   "kind": "フェス",
-   "venue": "GMOアリーナさいたま（埼玉）",
-   "ticket_name": "VIVA LA ROCK 公式",
-   "ticket_url": "https://vivalarock.jp/2027/",
-   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
-   "sales": [
-    {
-     "label": "第1次先行（先着・ビバラ公式アプリ）",
-     "start": "2026-12-11",
-     "end": "2027-01-14",
-     "url": "https://vivalarock.jp/2027/",
-     "note": "12/11 18:00〜1/14 23:59"
-    }
-   ],
-   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-   "confidence": "high",
-   "artist": "HEY-SMITH"
-  },
-  {
-   "date": "2027-05-02",
-   "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-   "kind": "フェス",
-   "venue": "GMOアリーナさいたま（埼玉）",
-   "ticket_name": "VIVA LA ROCK 公式",
-   "ticket_url": "https://vivalarock.jp/2027/",
-   "sale_info": "5/2〜5/5の4日間開催。出演日は未発表",
-   "sales": [
-    {
-     "label": "第1次先行（先着・ビバラ公式アプリ）",
-     "start": "2026-12-11",
-     "end": "2027-01-14",
-     "url": "https://vivalarock.jp/2027/",
-     "note": "12/11 18:00〜1/14 23:59"
-    }
-   ],
-   "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-   "confidence": "high",
    "artist": "ヤバイTシャツ屋さん"
+  },
+  {
+   "artist": "ヤバイTシャツ屋さん",
+   "date": "2027-05-02",
+   "title": "JAPAN JAM 2027（5/2）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
   },
   {
    "artist": "SiM",
@@ -14006,6 +14149,15 @@
    "source_url": "https://s.alfee.com/news/live/2027s/",
    "confidence": "high",
    "artist": "THE ALFEE"
+  },
+  {
+   "artist": "[Alexandros]",
+   "date": "2027-05-03",
+   "title": "JAPAN JAM 2027（5/3）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
   },
   {
    "artist": "あいみょん",
@@ -14058,6 +14210,15 @@
     }
    ],
    "sale_info": "開場15:30／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
+  },
+  {
+   "artist": "04 Limited Sazabys",
+   "date": "2027-05-04",
+   "title": "JAPAN JAM 2027（5/4）",
+   "kind": "フェス",
+   "venue": "千葉市蘇我スポーツ公園（千葉県）",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+   "confidence": "high"
   },
   {
    "artist": "SiM",
@@ -14229,6 +14390,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -14327,6 +14495,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -14432,6 +14607,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -14553,6 +14735,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -14704,6 +14893,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -14789,6 +14985,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -15223,6 +15426,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -15270,6 +15480,13 @@
      "end": "2026-12-09",
      "url": "https://mrsgreenapple.com/feature/harmony_2",
      "note": "11/30 12:00〜12/9 23:59。当落発表・入金 12/22〜12/26"
+    },
+    {
+     "label": "CD購入者限定先行",
+     "start": "2026-12-16",
+     "end": "2027-01-05",
+     "url": "https://mrsgreenapple.com/feature/harmony_2#ticket",
+     "note": "抽選。12/16 21:00〜1/5 23:59"
     }
    ]
   },
@@ -20537,7 +20754,7 @@
    "note": "公式で出演者を再確認（追加なし）。ほかゲストメッセージのみ（ルーツ・Piyo・板垣伸）"
   },
   {
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "name": "LAWSON premium event ミュージックレインフェスティバル2026",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -20967,12 +21184,12 @@
     "ねぐせ。"
    ],
    "status": "lineup",
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-17",
    "source_url": "https://www.beatphoenix.com/",
    "note": "公式の出演は上記8組（既存6組より増）",
    "venue": "フェニックス・プラザ エルピス大ホール",
    "official_url": "https://www.beatphoenix.com/",
-   "ticket_url": "https://www.beatphoenix.com/",
+   "ticket_url": "https://eplus.jp/sf/detail/0234850001-P0030019P021001",
    "sales": [
     {
      "label": "各プレイガイド先行",
@@ -21021,8 +21238,16 @@
      "start": "2026-11-16",
      "end": "2026-11-29",
      "url": "https://www.beatphoenix.com/"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-05",
+     "end": "2026-12-26",
+     "url": "https://eplus.jp/sf/detail/0234850001-P0030019P021001",
+     "note": "18:00締切"
     }
-   ]
+   ],
+   "ticket_name": "イープラス"
   },
   {
    "name": "TRUST NIGHT 2026（名古屋）",
@@ -21073,9 +21298,16 @@
      "start": "2026-11-09",
      "end": "2026-12-26",
      "url": "https://eplus.jp/sf/detail/1999020001-P0030013"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-11-09",
+     "end": "2026-12-26",
+     "url": "https://eplus.jp/sf/detail/1999020001-P0030013",
+     "note": "18:00締切"
     }
    ],
-   "lineup_checked": "2026-12-12"
+   "lineup_checked": "2026-12-17"
   },
   {
    "lineup_checked": "2026-12-12",
@@ -23138,12 +23370,12 @@
    "start": "2027-01-10",
    "end": "2027-01-10",
    "pref": "島根県",
-   "venue": "安来市総合文化ホール アルテピア",
+   "venue": "安来市総合文化ホール アルテピア 小ホール",
    "official_url": "https://yasugicygnusfes.my.canva.site/cygnetfes",
-   "source_url": "https://yasugicygnusfes.my.canva.site/cygnetfes",
+   "source_url": "https://eplus.jp/sf/detail/4622810001",
    "status": "lineup",
    "image": "https://yasugicygnusfes.my.canva.site/cygnetfes/_assets/images/002f940761ccdb29a20ccb36d66fafc9.jpg",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "lineup": [
     "つじあやの",
     "谷本賢一郎(タニケン)",
@@ -23182,6 +23414,12 @@
      "end": "2027-01-09",
      "url": "https://eplus.jp/sf/detail/4622810001",
      "note": "先着 10:00〜1/9 18:00"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-11-01",
+     "end": "2027-01-09",
+     "url": "https://eplus.jp/sf/detail/4622810001"
     }
    ]
   },
@@ -23493,10 +23731,10 @@
    "venue": "八丈町多目的ホール「おじゃれ」",
    "official_url": "https://8jobunka.jimdofree.com/",
    "status": "unknown",
-   "source_url": "https://8jobunka.jimdofree.com/イベント/第37回八丈島文化フェスティバル開催のお知らせ/",
+   "source_url": "https://8jobunka.jimdofree.com/",
    "lineup_checked": "2026-12-17",
    "lineup": [],
-   "note": "第37回。舞台部門 2027-01-17（日）第1部10:00・第2部13:00・第3部14:35開演、八丈町多目的ホール「おじゃれ」、賛助入場料500円（高校生以下無料）。作品展部門は1/9〜1/11 八丈町民ギャラリー＆商工会研修室（9日13:00-17:00、10・11日9:00-17:00、無料）。出演団体は公式に記載なし（2026-12-13確認）",
+   "note": "第37回。舞台部門 1/17（10:00〜）。賛助入場料500円（高校生以下無料）。出演団体の記載なし",
    "sales": []
   },
   {
@@ -23862,7 +24100,7 @@
     }
    ],
    "image": "https://niigatajazzstreet--com.a07.cms-login.site/_file/ja/file/1/file/",
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-17",
    "lineup": [
     "はやかわよしこQuartet",
     "有地裕之トリオ",
@@ -24199,7 +24437,7 @@
     "the奥歯’s",
     "the奥歯's"
    ],
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "sales": [
     {
      "label": "第1弾出演者FC先行",
@@ -24292,7 +24530,6 @@
      "Laura day romance",
      "TENSAIBAND BEYOND",
      "TENDOUJI",
-     "the奥歯’s",
      "the奥歯's"
     ],
     "2027-01-24": [
@@ -24310,7 +24547,7 @@
     ]
    },
    "image": "https://xhl-music.com/static/fcopen/fanplakit/artist/xHL_s9DuihC8/feature/specialsite_fes_2026/img/ogp_kD8TJVi4.jpg",
-   "ticket_name": "イープラス",
+   "ticket_name": "イープラス／チケットぴあ／ローソンチケット／TicketDive",
    "ticket_url": "https://eplus.jp/hypelikeit/"
   },
   {
@@ -24557,7 +24794,7 @@
    "end": "2027-01-24",
    "pref": "東京都",
    "status": "unknown",
-   "note": "出演者は未発表（出演バンド募集中）",
+   "note": "出演者の記載なし",
    "source_url": "https://aarfes.com/",
    "venue": "新宿ロフト",
    "official_url": "https://aarfes.com/",
@@ -24572,7 +24809,7 @@
    "end": "2027-01-24",
    "pref": "和歌山県",
    "source_url": "https://www.shingu-bunka.jp/event/40473/",
-   "note": "入場無料。12:45開場・13:00開演。出演バンドは未発表",
+   "note": "第19回。入場無料。開場12:45／開演13:00。出演者の記載なし",
    "lineup": [],
    "status": "unknown",
    "lineup_checked": "2026-12-17",
@@ -24819,7 +25056,7 @@
    "note": "公式日程では2027-01-30は『海のシンポジウム』で、フェスとしての開催は未確認（2026-12-16）"
   },
   {
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "name": "UNDER FLOWER FESTIVAL Vol.3",
    "start": "2027-01-30",
    "end": "2027-01-30",
@@ -25110,7 +25347,7 @@
    ],
    "note": "開場10:00／開演11:00",
    "source_url": "https://festival-life.com/169315",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "lineup_days": {
     "2027-02-06": [
      "槇原敬之",
@@ -25528,21 +25765,6 @@
    "note": "開場15:30／開演16:00。2/6は一般が予定枚数終了、2/7は受付中（12/12時点）。official_url の現行ページは2026年2月の回の内容"
   },
   {
-   "name": "倉敷ビートルズストリート",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "pref": "岡山県",
-   "status": "unknown",
-   "lineup": [],
-   "source_url": "https://www.setoohashi.net/event/2472/",
-   "lineup_checked": "2026-12-17",
-   "venue": "瀬戸大橋スパリゾート（倉敷市）",
-   "official_url": "https://www.setoohashi.net/event/2472/",
-   "image": "https://www.setoohashi.net/wp-content/uploads/2025/02/ogp.png",
-   "note": "2027-02-06の開催は公式で未確認（2026-12-16）",
-   "sales": []
-  },
-  {
    "name": "ESSLECTION",
    "start": "2027-02-06",
    "end": "2027-02-06",
@@ -25667,8 +25889,18 @@
     "シンガーズハイ"
    ],
    "note": "出演者は音楽ナタリーの見出し・検索結果で確認（本文は403）",
-   "source_url": "https://natalie.mu/music/news/698230",
-   "lineup_checked": "2026-12-10"
+   "source_url": "https://eplus.jp/sf/detail/4632850001",
+   "lineup_checked": "2026-12-17",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/4632850001",
+   "sales": [
+    {
+     "label": "オフィシャル2次先行（抽選）",
+     "start": "2026-11-29",
+     "end": "2026-12-13",
+     "url": "https://eplus.jp/sf/detail/4632850001"
+    }
+   ]
   },
   {
    "name": "ブクロック!フェスティバル",
@@ -25847,8 +26079,8 @@
     "goethe",
     "DOVETAIL SPECIAL SESSION"
    ],
-   "source_url": "https://festival-life.com/168995",
-   "lineup_checked": "2026-12-11",
+   "source_url": "https://dovetail.asia/",
+   "lineup_checked": "2026-12-17",
    "sales": [
     {
      "label": "最速先行（ぴあ）",
@@ -25890,7 +26122,7 @@
     ]
    },
    "official_url": "https://dovetail.asia/",
-   "ticket_name": "チケットぴあ",
+   "ticket_name": "チケットぴあ／イープラス／ローソンチケット",
    "ticket_url": "https://w.pia.jp/t/dovetail/"
   },
   {
@@ -25921,7 +26153,7 @@
     "マツタケワークス",
     "摩天楼オペラ"
    ],
-   "lineup_checked": "2026-12-09"
+   "lineup_checked": "2026-12-17"
   },
   {
    "name": "Pococha presents HBCアイドル祭り2027 なまら推ささるアイドルWinter in Zepp Sapporo",
@@ -25984,23 +26216,6 @@
    "ticket_name": "ROCK STAKK",
    "ticket_url": "https://rockstakk.shop-pro.jp/?pid=194974031",
    "note": "DAY1は開場15:00／開演16:00。2/14（DAY2）の出演者は未発表または未確認"
-  },
-  {
-   "name": "海と風とピクニック",
-   "start": "2027-02-14",
-   "end": "2027-02-14",
-   "pref": "岡山県",
-   "status": "lineup",
-   "lineup": [
-    "Patrick's",
-    "藍木涼平",
-    "ヤミフジオ",
-    "bohkyoh"
-   ],
-   "source_url": "https://fes.ragnet.co.jp/local-festival/35",
-   "lineup_checked": "2026-12-08",
-   "note": "検索スニペットのみ。本文は2026年5月開催(vol.3)と矛盾があり低信頼。正式な2027年の発表は未確認。出演者名の綴り(bohkyo)は未確認",
-   "venue": "児島駅前西口広場（岡山県倉敷市）"
   },
   {
    "name": "ASYLUM IN OKINAWA20th",
@@ -26229,7 +26444,7 @@
    "status": "lineup",
    "source_url": "https://grapecom.jp/information/news/kanofes2027/",
    "note": "ナビゲーター／MCはサンドウィッチマン・狩野英孝。2/20 開場14:00／開演15:00、2/21 開場13:00／開演14:00。全席指定13,000円（電子チケット）。一般発売日は未発表（2026-11-29確認）",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "lineup": [
     "スキマスイッチ",
     "HOUND DOG",
@@ -26258,8 +26473,8 @@
      "SOPHIA",
      "伊達さゆり",
      "PUFFY",
-     "藤巻亮太（レミオロメン）",
-     "尾形貴弘（パンサー）"
+     "藤巻亮太",
+     "尾形貴弘"
     ]
    },
    "official_url": "https://grapecom.jp/information/news/kanofes2027/",
@@ -26286,6 +26501,20 @@
      "end": "2026-12-27",
      "url": "https://l-tike.com/kanofes2027",
      "note": "12/23 15:00〜12/27 23:59"
+    },
+    {
+     "label": "ローチケ プレリクエスト2次抽選先行",
+     "start": "2026-12-01",
+     "end": "2026-12-20",
+     "url": "https://l-tike.com/kanofes2027",
+     "note": "抽選"
+    },
+    {
+     "label": "ローチケ プレリクエスト3次抽選先行",
+     "start": "2026-12-23",
+     "end": "2026-12-27",
+     "url": "https://l-tike.com/kanofes2027",
+     "note": "抽選・15:00〜23:59"
     }
    ],
    "image": "https://grapecom.jp/wp/wp-content/themes/grapecom/images/ogp.png"
@@ -26469,10 +26698,10 @@
     "7thVega",
     "秘めごと"
    ],
-   "source_url": "https://fes.ragnet.co.jp/rock-festival",
+   "source_url": "https://www.hangekifes.com/artist/",
    "venue": "なんばHatch",
    "official_url": "https://www.hangekifes.com/",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "image": "https://www.hangekifes.com/wp/wp-content/themes/hangekifes2024/aseets/img/seo/ogt.png",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/hangekifes/",
@@ -26483,6 +26712,13 @@
      "end": "2026-12-07",
      "url": "https://eplus.jp/hangekifes/",
      "note": "11/7 20:00〜12/7 23:59。GENERAL 4,000円／STUDENT 3,000円"
+    },
+    {
+     "label": "二次先着先行",
+     "start": "2026-12-09",
+     "end": "2027-01-05",
+     "url": "https://eplus.jp/hangekifes/",
+     "note": "先着"
     }
    ],
    "lineup_days": {
@@ -26568,10 +26804,10 @@
     "稲川淳二",
     "岡野昭仁"
    ],
-   "ticket_name": "スガ シカオ 30周年応援倶楽部（FC先行）",
-   "ticket_url": "https://www.sugamania-club.com/",
-   "source_url": "https://barks.jp/news/1087183/",
-   "lineup_checked": "2026-12-10",
+   "ticket_name": "ローチケ／チケットぴあ／イープラス",
+   "ticket_url": "https://l-tike.com/concert/mevent/?mid=318160",
+   "source_url": "https://www.sugamania-club.com/acoustic_supernova30th/",
+   "lineup_checked": "2026-12-17",
    "sales": [
     {
      "label": "FC年会費コース先行",
@@ -26582,6 +26818,12 @@
      "label": "FC月会費コース先行",
      "start": "2026-09-18",
      "end": "2026-09-23"
+    },
+    {
+     "label": "一般発売",
+     "start": "2026-11-14",
+     "url": "https://l-tike.com/concert/mevent/?mid=318160",
+     "note": "10:00〜"
     }
    ]
   },
@@ -26875,10 +27117,12 @@
     "William Kiss",
     "Yuuki Yoshiyama",
     "YUVIE",
-    "Zedena"
+    "Zedena",
+    "Alex Hayes",
+    "Lucy & Nikki"
    ],
-   "lineup_checked": "2026-12-10",
-   "source_url": "https://www.ragnet.co.jp/music-festival-winter",
+   "lineup_checked": "2026-12-17",
+   "source_url": "https://hakuba.snow-machine.com/",
    "official_url": "https://hakuba.snow-machine.com/",
    "image": "https://www.snow-machine.nz/wp-content/uploads/2023/05/SM_23_Web_ShareThumbnail_1600x900_SMJ_2.png",
    "ticket_name": "Megatix",
@@ -27793,7 +28037,7 @@
    "pref": "埼玉県",
    "venue": "所沢航空記念公園 野外ステージ",
    "note": "開場12:00／開演13:00／終演17:00予定。出演者4組を 2026-11-26 に発表",
-   "source_url": "https://eplus.jp/sf/live/festival/",
+   "source_url": "https://eplus.jp/sf/detail/4635060001-P0030001P021001",
    "lineup": [
     "浮trio",
     "梅津和時",
@@ -27801,7 +28045,7 @@
     "曽我部恵一"
    ],
    "status": "lineup",
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-17",
    "lineup_days": {
     "2027-03-14": [
      "浮trio",
@@ -27812,7 +28056,7 @@
    },
    "official_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/otomachi/MMJ/index.html",
    "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4635060001-P0030001",
+   "ticket_url": "https://eplus.jp/sf/detail/4635060001-P0030001P021001",
    "sales": [
     {
      "label": "一般発売",
@@ -27826,6 +28070,13 @@
      "start": "2026-11-26",
      "url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/otomachi/MMJ/index.html",
      "note": "前売5,000円・当日6,000円"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-11-26",
+     "end": "2027-03-13",
+     "url": "https://eplus.jp/sf/detail/4635060001-P0030001P021001",
+     "note": "12:00〜23:59"
     }
    ]
   },
@@ -28125,7 +28376,7 @@
    "note": "DAY1「BEAUTIFUL SATURDAY」3/20、DAY2「SUNDAY NIGHT FEVER」3/21。各日 開場16:00／開演17:00。14,500円。ゲストは順次発表（2026-11-24 時点で出演者の発表なし）",
    "source_url": "https://barks.jp/news/1106353/",
    "status": "lineup",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "image": "https://www.jvcmusic.co.jp/kyon2/assets/images/common/ogp_20261124.jpg",
    "sales": [
     {
@@ -28143,6 +28394,12 @@
      "start": "2026-11-24",
      "url": "https://kyontwo.com/",
      "note": "14,500円。終了日・一般発売日は未記載"
+    },
+    {
+     "label": "ファンクラブ先行",
+     "start": "2026-11-24",
+     "url": "https://kyontwo.com/",
+     "note": "18:00〜"
     }
    ],
    "lineup": [
@@ -28155,7 +28412,8 @@
     "2027-03-21": [
      "小泉今日子"
     ]
-   }
+   },
+   "ticket_name": "ファンクラブ「US SARITE」"
   },
   {
    "name": "大港開唱 MEGAPORT FESTIVAL",
@@ -28174,9 +28432,17 @@
     "洪榮宏",
     "美秀集團 ft. 王識賢",
     "宇宙人 ft. 蘇慧倫",
-    "Pay money To my Pain"
+    "Pay money To my Pain",
+    "非人物種",
+    "icyball 冰球樂團",
+    "我是機車少女 I'mdifficult ft. 萬芳",
+    "阿跨面 Aquaman × 馬克SAVAGE.M",
+    "公館青少年 ft. 呂允",
+    "昏鴉",
+    "OBSESS",
+    "魚條"
    ],
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-17",
    "sales": [
     {
      "label": "大港人優先販売",
@@ -28187,11 +28453,25 @@
      "label": "一般販売",
      "start": "2026-12-09",
      "note": "12:00〜（現地時間）"
+    },
+    {
+     "label": "大港人 先行",
+     "start": "2026-12-08",
+     "url": "https://megaportfest.com/ticket/",
+     "note": "12:00〜。数量限定"
+    },
+    {
+     "label": "一般前売",
+     "start": "2026-12-09",
+     "url": "https://megaportfest.com/ticket/",
+     "note": "12:00〜"
     }
    ],
    "note": "台湾・高雄のフェス。日ごとの出演者は未発表（報道 2026-11-19 で確認）",
-   "source_url": "https://www.mirrormedia.mg/external/setn_1941659",
-   "image": "https://megaportfest.com/wp-content/uploads/2021/12/title-lineup.png"
+   "source_url": "https://www.nownews.com/news/6897671",
+   "image": "https://megaportfest.com/wp-content/uploads/2021/12/title-lineup.png",
+   "ticket_name": "拓元售票（tixcraft）",
+   "ticket_url": "https://megaportfest.com/ticket/"
   },
   {
    "name": "SANUKI ROCK COLOSSEUM 2027",
@@ -28630,10 +28910,10 @@
     "UK",
     "宇雪"
    ],
-   "lineup_checked": "2026-12-11",
-   "ticket_name": "e+",
-   "ticket_url": "https://eplus.jp/sf/detail/4633410001-P0030001",
-   "source_url": "https://eplus.jp/sf/live/festival/spring/mar",
+   "lineup_checked": "2026-12-17",
+   "ticket_name": "イープラス／ローソンチケット",
+   "ticket_url": "https://eplus.jp/sf/detail/K000000656",
+   "source_url": "https://yokohama-music-style.com/",
    "note": "出演者は2027年分と判断（公式に前年の表示が残る。要確認）",
    "official_url": "https://yokohama-music-style.com/",
    "lineup_days": {
@@ -28654,6 +28934,13 @@
      "end": "2027-03-27",
      "url": "https://eplus.jp/sf/detail/K000000656",
      "note": "3/27分は3/26 18:00まで、3/28分と通し券は3/27 18:00まで。一般前売¥2,500／通し¥4,000"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-11-20",
+     "end": "2027-03-27",
+     "url": "https://eplus.jp/sf/detail/K000000656",
+     "note": "10:00〜。3/27公演は3/26 18:00締切"
     }
    ]
   },
@@ -29010,7 +29297,7 @@
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/4628760001-P0030001",
    "note": "レゲエ・ヒップホップ系の野外フェス。開場9:00／開演10:00。出演者は第一弾（…And More）。公式サイトは URL の転記のみ（本文未読）",
-   "source_url": "https://eplus.jp/sf/detail/4628760001-P0030001",
+   "source_url": "https://aozora-linkup.jp/ticket/",
    "lineup": [
     "APOLLO",
     "ARARE",
@@ -29046,9 +29333,15 @@
      "start": "2026-12-01",
      "url": "https://eplus.jp/sf/detail/4628760001-P0030001",
      "note": "大人3,500円・中高生1,500円・駐車場付き6,000円〜・リザベーション5,000円。小学生以下無料。開始日は公式の告知日（12/01）"
+    },
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-12-01",
+     "end": "2027-04-02",
+     "url": "https://eplus.jp/sf/detail/4628760001-P0030001"
     }
    ],
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-17",
    "lineup_days": {
     "2027-04-03": [
      "APOLLO",
@@ -29705,10 +29998,10 @@
      "SUPER BEAVER"
     ]
    },
-   "ticket_name": "dチケット",
+   "ticket_name": "d ticket",
    "ticket_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
-   "source_url": "https://www.thefirsttimes.jp/news/0000935712/",
-   "lineup_checked": "2026-12-10",
+   "source_url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+   "lineup_checked": "2026-12-17",
    "sales": [
     {
      "label": "FC先行（抽選）",
@@ -29717,6 +30010,20 @@
     {
      "label": "docomo MAX先行（抽選）",
      "start": "2027-01-08"
+    },
+    {
+     "label": "アーティストFC会員先行",
+     "start": "2026-12-11",
+     "end": "2026-12-20",
+     "url": "https://bz-vermillion.com/news/261210.html",
+     "note": "18:00〜23:59。d ticket会員登録が必要"
+    },
+    {
+     "label": "ドコモ MAX先行",
+     "start": "2027-01-08",
+     "end": "2027-01-24",
+     "url": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/",
+     "note": "18:00〜23:59"
     }
    ],
    "image": "https://ssw.web.docomo.ne.jp/ticket/themusicstadium2027/ogp.png"
@@ -29760,7 +30067,8 @@
    ],
    "note": "Day1「琉球海遊祭」、Day2「琉球海音祭」（12/10発表）",
    "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
-   "lineup_checked": "2026-12-14"
+   "lineup_checked": "2026-12-14",
+   "image": "https://piafes.com/okinawa/wp-content/themes/piafes2027/images/ogp_fav/ogp.jpg"
   },
   {
    "name": "TRIANGLE（福岡）",
@@ -29948,11 +30256,39 @@
    "pref": "千葉県",
    "venue": "千葉市蘇我スポーツ公園",
    "official_url": "https://japanjam.jp/",
-   "status": "unknown",
-   "note": "出演者発表・チケット発売は2026年12月中旬からの予定（公式）",
-   "source_url": "https://festival-life.com/168641",
+   "status": "lineup",
+   "note": "2026-12-17 第1弾26組を発表（日割りあり）。第1次抽選先行はシステム対応のため延期（再開日未定）。第2弾は2027年1月下旬予定",
+   "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
    "image": "https://japanjam.jp/2026/favicon/ogp.png?t=20260121",
-   "lineup_checked": "2026-12-15"
+   "lineup_checked": "2026-12-17",
+   "lineup": [
+    "iLiFE!",
+    "CUTIE STREET",
+    "go!go!vanillas",
+    "コレサワ",
+    "MAZZEL",
+    "マルシィ",
+    "MON7A",
+    "SHANK",
+    "10-FEET",
+    "BEYOOOOONDS",
+    "Fear, and Loathing in Las Vegas",
+    "BLUE ENCOUNT",
+    "ヤバイTシャツ屋さん",
+    "アイナ・ジ・エンド",
+    "[Alexandros]",
+    "キタニタツヤ",
+    "CLAN QUEEN",
+    "Chevon",
+    "緑黄色社会",
+    "Cloudy",
+    "Sunny Girl",
+    "SIX LOUNGE",
+    "バチカン市国に愛されたい",
+    "04 Limited Sazabys",
+    "My Hair is Bad",
+    "ヤングスキニー"
+   ]
   },
   {
    "name": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（大阪）",
@@ -30366,8 +30702,8 @@
    "venue": "別府ビーコンプラザ",
    "status": "lineup",
    "note": "第1弾発表：ROTTENGRAFFTYほか",
-   "source_url": "https://news.livedoor.com/article/detail/31333276/",
-   "lineup_checked": "2026-12-10",
+   "source_url": "https://news.yahoo.co.jp/articles/66d635b690610d3b4b48cbc774c9d956f9b7f8ce",
+   "lineup_checked": "2026-12-17",
    "lineup": [
     "JUN SKY WALKER(S)",
     "純烈",
@@ -30391,8 +30727,8 @@
      "JUN SKY WALKER(S)",
      "純烈",
      "FOMARE",
-     "SIX LOUNGE",
-     "ザ・クロマニヨンズ"
+     "ザ・クロマニヨンズ",
+     "SIX LOUNGE"
     ]
    },
    "sales": [
@@ -30990,7 +31326,7 @@
     "OZworld"
    ],
    "source_url": "https://spice.eplus.jp/articles/349615",
-   "lineup_checked": "2026-12-10"
+   "lineup_checked": "2026-12-17"
   },
   {
    "name": "rural 2027",
@@ -31322,28 +31658,28 @@
   {
    "name": "TOKYO SPACESHIP",
    "pref": "東京都",
-   "status": "lineup",
+   "status": "unknown",
    "lineup": [
     "This is LAST",
     "レトロリロン"
    ],
    "source_url": "https://www.event-td.com/tokyospaceship/",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-17",
    "tba": true,
    "venue": "東京ドーム",
    "official_url": "https://www.event-td.com/tokyospaceship/",
-   "note": "2026-09-30付で開催見合わせ（当初2027-02-13・14予定）。新しい日程は未発表（2026-12-16確認）",
+   "note": "2027/2/13・14（東京ドーム）の開催は見合わせ（2026-09-30 株式会社東京ドーム発表）。次回は未発表",
    "image": "https://www.event-td.com/tokyospaceship/ogp_1200x600.png?20260701",
    "sales": []
   },
   {
    "name": "[Alexandros] presents THIS FES",
    "tba": true,
-   "status": "lineup",
+   "status": "unknown",
    "pref": "神奈川県",
-   "note": "2027年秋に相模原で開催決定（2026-11-01発表）。日付・会場・チケットは後日発表（2026-12-16確認）",
+   "note": "「THIS FES '27 in Sagamihara」2027年秋の開催が決定（2026-11-01発表）。日付・会場名は未発表",
    "source_url": "https://alexandros.jp/contents/1124118",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-17",
    "official_url": "https://alexandros.jp/",
    "image": "https://thisfes.com/wp-content/uploads/img_1_pc-1.png",
    "lineup": [
@@ -31352,19 +31688,18 @@
    "sales": []
   },
   {
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-17",
    "name": "KOBE MUSIC COMMONS",
    "pref": "兵庫県",
    "venue": "GLION ARENA KOBE",
    "official_url": "https://event.totteikobe.jp/kmc2026",
    "status": "unknown",
-   "source_url": "https://www.kobe-np.co.jp/info/prtimes/202607/c86732_r235.shtml",
+   "source_url": "https://event.totteikobe.jp/kmc2026",
    "image": "https://storage.googleapis.com/production-os-assets/assets/9e7d65ed-ac4f-4233-9fad-08b1f4dce59b",
-   "note": "出演者は未発表（2026-12-17 確認）",
+   "note": "2026-12-30の開催は2027年の年末に延期（2026-10-02 実行委員会発表）。新しい日程は未発表",
    "lineup": [],
    "sales": [],
-   "start": "2026-12-30",
-   "end": "2026-12-30"
+   "tba": true
   },
   {
    "name": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE",
@@ -31572,10 +31907,10 @@
    "venue": "久留米市内（予定）",
    "official_url": "https://eight-by-eight.com",
    "status": "unknown",
-   "note": "2027年4月ごろ久留米市内で開催決定（日付・会場・出演者は未発表。2026-12-17 確認）",
-   "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000144762.html",
+   "note": "2027年4月ごろ・福岡県久留米市内で開催予定（2026-07-01 製作委員会発表）。日付・会場・出演者は未発表",
+   "source_url": "https://prtimes.com/main/html/rd/p/000000021.000144762.html",
    "tba": true,
-   "lineup_checked": "2026-12-15",
+   "lineup_checked": "2026-12-17",
    "image": "https://eight-by-eight.com/images/ogp.png"
   },
   {
@@ -31868,6 +32203,516 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/rock-festival/7",
    "image": "https://ws-tokyo.com/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNmdXQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--24e805efcb61d2a053db3e36ee586aebbbdccd9f/image0%20(37).jpeg"
+  },
+  {
+   "name": "OGA NAMAHAGE ROCK FESTIVAL",
+   "start": "2027-07-24",
+   "end": "2027-08-01",
+   "pref": "秋田県",
+   "venue": "船川港特設ステージ",
+   "official_url": "http://www.onrf.jp",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/2#s9",
+   "note": "2027年の日程はRAG MUSICの日程欄のみ（仮の可能性あり）",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://onrf.jp/img/og_image_15.jpg"
+  },
+  {
+   "name": "OYAMA NO NEIRO.",
+   "start": "2027-08-28",
+   "end": "2027-08-29",
+   "pref": "青森県",
+   "venue": "岩木青少年スポーツセンターキャンプ場",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/2#s10",
+   "note": "2027年の日程はRAG MUSICの日程欄のみ",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "Monster of FxxK",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "pref": "広島県",
+   "venue": "ライブハウス Reed",
+   "official_url": "https://reed-music.jp/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/11#s114",
+   "note": "2027年の日程はRAG MUSICの日程欄のみ",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "Brown Basket prezents. MIYAKO SUMMIT",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "pref": "京都府",
+   "venue": "ヒューリックホール京都／LIVEHOUSE DEWEY ほか",
+   "official_url": "https://brownbasket.jimdoweb.com/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/11#s103",
+   "note": "2027年の日程はRAG MUSICの日程欄のみ（本文は2026年の記載）",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "CHAORAS FES",
+   "start": "2027-04-29",
+   "end": "2027-04-29",
+   "pref": "大阪府",
+   "venue": "服部緑地野外音楽堂",
+   "official_url": "https://www.chaoras.com/blog/0429fes/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/11#s105",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "1000人ROCK FES.GUNMA",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "pref": "群馬県",
+   "venue": "伊香保グリーン牧場",
+   "official_url": "http://1000-rock.com/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/8#s51",
+   "note": "2027年の日程はRAG MUSICの日程欄のみ",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://1000-rock.com/7th2026m/wp-content/uploads/logo-001.png"
+  },
+  {
+   "name": "FLOW THE FESTIVAL 2027",
+   "start": "2027-06-19",
+   "end": "2027-06-20",
+   "pref": "神奈川県",
+   "venue": "ぴあアリーナMM",
+   "official_url": "https://www.flow-official.jp/cam/flowthefestival2027/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/8#s54",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://www.flow-official.jp/cam/flowthefestival2027/img/og.png"
+  },
+  {
+   "name": "SAMURAI SONIC",
+   "start": "2027-10-24",
+   "end": "2027-10-24",
+   "pref": "千葉県",
+   "venue": "幕張メッセ",
+   "official_url": "https://www.samuraisonic.com/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/8#s59",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://storage.googleapis.com/production-os-assets/assets/8836962f-9f1f-4ed3-9e59-b06fbdd5230c"
+  },
+  {
+   "name": "MASTERPIECE",
+   "start": "2027-11-27",
+   "end": "2027-11-28",
+   "pref": "岐阜県",
+   "venue": "岐阜市文化センター",
+   "official_url": "http://masterpiece-gifu.com",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/10#s81",
+   "note": "2027年の出演者は未発表",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "hoshioto",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "pref": "岡山県",
+   "venue": "葡萄浪漫館",
+   "official_url": "http://hoshioto.net",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/11#s117",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "VIBES FES",
+   "start": "2027-04-03",
+   "end": "2027-04-04",
+   "pref": "佐賀県",
+   "venue": "ZENKEN PARK",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/12#s124",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "FANTOM FES",
+   "start": "2027-10-17",
+   "end": "2027-10-17",
+   "pref": "熊本県",
+   "venue": "熊本県野外劇場アスペクタ",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/12#s128",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "MasterPeace OKINAWA MUSIC & ART FESTIVAL",
+   "start": "2027-07-17",
+   "end": "2027-07-19",
+   "pref": "沖縄県",
+   "venue": "沖縄コンベンションセンター展示棟",
+   "official_url": "https://masterpeace-fes.com",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/rock-festival/12#s131",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://storage.googleapis.com/production-os-assets/assets/8f1490fb-74e0-479a-ba7a-12e3b6641012"
+  },
+  {
+   "name": "新旬祭AKITA STREET LIVE",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "pref": "秋田県",
+   "venue": "秋田駅前特設会場",
+   "official_url": "https://eggs.mu/community/audition/akitastreetlive",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s12",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://images.microcms-assets.io/assets/a5d8943e9015492b986f655bc654c7b0/ddd0a03954ad4ea9a4eb0bf0a835c1d4/akitaFSP__%E6%96%B0.jpg"
+  },
+  {
+   "name": "RIFU MUSIC FES.",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "pref": "宮城県",
+   "venue": "利府町文化交流センター リフノス",
+   "official_url": "https://rifunosu.jp/event/3264/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s10",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://rifunosu.jp/wp-content/uploads/2025/12/a696b35fda223c1bfe33462c63fb72a1.png"
+  },
+  {
+   "name": "雪とろフェス",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "pref": "青森県",
+   "venue": "サンデー野辺地店 駐車場",
+   "official_url": "https://aomori-tourism.com/event/detail_9789.html",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s8",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://aomori-tourism.com/lsc/upfile/spot/0000/9789/9789_1_l.png"
+  },
+  {
+   "name": "ハミダシ・フェス",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "pref": "東京都",
+   "venue": "東京芸術劇場",
+   "official_url": "https://hamidashi.geigeki.jp/",
+   "status": "lineup",
+   "lineup": [
+    "神田紅希",
+    "成田達輝",
+    "山口とも"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s37",
+   "lineup_checked": "2026-12-17",
+   "image": "https://hamidashi.geigeki.jp/img/ogp1001.webp"
+  },
+  {
+   "name": "ラブライブ！フェス Encore in TOKYO DOME",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "pref": "東京都",
+   "venue": "東京ドーム",
+   "official_url": "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
+   "status": "lineup",
+   "lineup": [
+    "新田恵海",
+    "内田彩",
+    "飯田里穂",
+    "Pile",
+    "伊波杏樹",
+    "逢田梨香子",
+    "斉藤朱夏",
+    "伊達さゆり",
+    "Liyuu"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s42",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "LIVE EMPOWER CHILDREN",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "pref": "東京都",
+   "venue": "東京国際フォーラム ホールA",
+   "official_url": "https://empower-children.jp/lec/",
+   "status": "lineup",
+   "lineup": [
+    "青山テルマ",
+    "おお雨",
+    "木山裕策",
+    "K",
+    "SAM・ETSU・CHIHARU・DJ KOO from TRF",
+    "ピコ太郎",
+    "hitomi",
+    "moumoon",
+    "May J.",
+    "LiLiCo"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+   "lineup_checked": "2026-12-17",
+   "image": "https://empower-children.jp/lec/assets/og/ogp_2027.jpg"
+  },
+  {
+   "name": "A'nimyk WONDER LIVE",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "pref": "神奈川県",
+   "venue": "CLUB CITTA'",
+   "official_url": "https://ukinc-official.com/",
+   "status": "lineup",
+   "lineup": [
+    "愛内里菜",
+    "ET-KING",
+    "かすみ草とステラ",
+    "SHY",
+    "高橋ジョージ",
+    "Tama",
+    "D-51",
+    "nobodyknows+",
+    "ハジ→",
+    "FIELD OF VIEW"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+   "lineup_checked": "2026-12-17",
+   "image": "https://ukinc-official.com/wp-content/uploads/2026/05/UK_rogo2.png"
+  },
+  {
+   "name": "BEEEEM FES",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "pref": "神奈川県",
+   "venue": "CLUB CITTA'",
+   "status": "lineup",
+   "lineup": [
+    "ANOSORA",
+    "COLOR of COLOR",
+    "可憐なアイボリー",
+    "クマリデパート",
+    "ケセラブルー",
+    "SUNNY PARADE",
+    "17秒前の瞬きに光を",
+    "selfish",
+    "ツヅリカ",
+    "hakanai",
+    "FULIT BOX",
+    "FRESH CHARM",
+    "Ma'Scar'Piece",
+    "まねきケチャ",
+    "MixVeil",
+    "MEOWMEW",
+    "メイビーME",
+    "山﨑夢羽",
+    "#よーよーよー",
+    "RiNCENT♯",
+    "Root mimi",
+    "ルージュブック"
+   ],
+   "source_url": "https://prtimes.jp/main/html/rd/p/000000622.000141380.html",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "邦楽トリバンフェスティバル",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "pref": "神奈川県",
+   "venue": "CLUB CITTA'",
+   "official_url": "https://tribanfes.wordpress.com/",
+   "status": "lineup",
+   "lineup": [
+    "いとしのエリーズ",
+    "ダンセ★マンBAND",
+    "LOTOS",
+    "米来CLUB",
+    "X KOGURE",
+    "gLove",
+    "雷飢魔II",
+    "CHAOS",
+    "ROXY",
+    "てらるかんぱにー",
+    "中森まみ菜",
+    "N.Kiyotako & ALPHA TRIBE",
+    "BIG GAME 27"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+   "note": "トリビュートバンドのフェス",
+   "lineup_checked": "2026-12-17",
+   "image": "https://tribanfes.wordpress.com/wp-content/uploads/2025/03/image.jpg?w=200"
+  },
+  {
+   "name": "HOMETOWN YOUTH",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "pref": "栃木県",
+   "venue": "HEAVEN'S ROCK Utsunomiya VJ-2／Utsunomiya HELLO DOLLY",
+   "official_url": "https://www.heavensrock.com/utsunomiya/schedule/2027-02-11/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s82",
+   "lineup": [],
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "OLD DAYS BUT GOOD VIBRATIONS",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "pref": "群馬県",
+   "venue": "道の駅しもにた",
+   "official_url": "https://www.shimonita.jp/info/2189/",
+   "status": "lineup",
+   "lineup": [
+    "MICAMACO",
+    "BIVRE",
+    "はっぴいじゅんど100%",
+    "GODSURFERS",
+    "PEPPERMINT 55 !",
+    "At The Pepper's",
+    "ウッパ・ネギーニョ"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s85",
+   "lineup_checked": "2026-12-17",
+   "image": "https://www.shimonita.jp/wp-content/uploads/2025/12/20260103-olddays.jpg"
+  },
+  {
+   "name": "アイメシ!",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "pref": "新潟県",
+   "venue": "NIIGATA LOTS",
+   "official_url": "https://aimeshi.jp/",
+   "status": "unknown",
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s90",
+   "lineup": [],
+   "lineup_checked": "2026-12-17",
+   "image": "https://aimeshi.jp/wp-content/uploads/2026/12/og-img-2027-1024x538.webp"
+  },
+  {
+   "name": "MIYA Fes",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "pref": "山梨県",
+   "venue": "甲府中心街サーキット（BLUE MOON／食人／BICOL／Bar Fuzz Dog）",
+   "status": "lineup",
+   "lineup": [
+    "MIYA",
+    "いとうさくら",
+    "角刈りデートクラブ"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s93",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "シンサカエマコッツサーキット～SSMC～",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "pref": "愛知県",
+   "venue": "名古屋・新栄界隈の複数ライブハウス",
+   "status": "lineup",
+   "lineup": [
+    "ammo",
+    "Danablu",
+    "Dear Chambers",
+    "INKYMAP",
+    "kurage",
+    "LEODRAT",
+    "Marie's Girl",
+    "PAIL OUT",
+    "RAINCOVER",
+    "SHE'll SLEEP",
+    "SideChest",
+    "TETORA",
+    "THE JAPANESE PRIDE",
+    "urei",
+    "アルステイク",
+    "ジ・エンプティ",
+    "ヤングオオハラ"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/11#s101",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "Kolokol PRESENTS 超Eden",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "pref": "大阪府",
+   "venue": "GORILLA HALL OSAKA",
+   "status": "lineup",
+   "lineup": [
+    "Kolokol",
+    "Axelight",
+    ".LiNIXLiNE.",
+    "HIBANA",
+    "Quubi",
+    "Ringwanderung",
+    "SITUASION",
+    "ジエメイ",
+    "THE ORCHESTRA TOKYO",
+    "yosugala"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/11#s112",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "ESP DIPLOMA CIRCUIT",
+   "start": "2027-02-13",
+   "end": "2027-02-14",
+   "pref": "大阪府",
+   "venue": "大阪・中津界隈の複数会場",
+   "official_url": "https://espdiploma2027.wixsite.com/my-site-1",
+   "status": "lineup",
+   "lineup": [
+    "THE BOYS&GIRLS",
+    "炙りなタウン"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/11#s114",
+   "lineup_checked": "2026-12-17"
+  },
+  {
+   "name": "Air Chm Fes",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "pref": "東京都",
+   "venue": "阿佐ヶ谷 mogumogu",
+   "official_url": "https://pointed.jp/2026/12/03/air-chm-fes/",
+   "status": "lineup",
+   "lineup": [
+    "theトラウツ",
+    "水都あやみ",
+    "Blankcabin",
+    "John Tremendous' Soft Adult Explosion",
+    "シャイガンティ",
+    "安島夕貴",
+    "零進法",
+    "平松稜大",
+    "Air Chm",
+    "M.E.C.",
+    "Setter & The Teammates",
+    "山梔",
+    "あっけらかんず",
+    "俺はこんなもんじゃない",
+    "Boyish",
+    "after20時",
+    "三輪二郎"
+   ],
+   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/6#s34",
+   "lineup_checked": "2026-12-17",
+   "image": "https://pointed.jp/wp-content/uploads/2026/12/HYm-QjqasAAnArb-e1796303142760.jpg"
   }
  ],
  "artist_links": {
@@ -32363,13 +33208,13 @@
  "artist_status": {
   "Hi-STANDARD": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "Mrs. GREEN APPLE": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "back number": {
    "state": "ok",
@@ -32383,9 +33228,9 @@
   },
   "ELLEGARDEN": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
+   "checked": "2026-12-17T20:14:27+09:00",
    "note": "10/23名古屋は延期（振替日程は調整中・未発表）",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "ヤバイTシャツ屋さん": {
    "state": "ok",
@@ -32399,8 +33244,8 @@
   },
   "HEY-SMITH": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "マキシマム ザ ホルモン": {
    "state": "ok",
@@ -32409,8 +33254,8 @@
   },
   "サンボマスター": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "あいみょん": {
    "state": "ok",
@@ -32430,13 +33275,13 @@
   },
   "ROTTENGRAFFTY": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "SiM": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "[Alexandros]": {
    "state": "ok",
@@ -32450,13 +33295,13 @@
   },
   "a flood of circle": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "THE KEBABS": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "coldrain": {
    "state": "ok",
@@ -32465,8 +33310,8 @@
   },
   "TenTwenty": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "Wienners": {
    "state": "ok",
@@ -32475,14 +33320,14 @@
   },
   "ハルカミライ": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "UNISON SQUARE GARDEN": {
    "state": "no_events",
-   "checked": "2026-12-15T20:13:04+09:00",
+   "checked": "2026-12-17T20:14:27+09:00",
    "note": "2026-04-27に活動休止を発表。最終公演は2026-07-15。再開の発表なし",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "Fear, and Loathing in Las Vegas": {
    "state": "ok",
@@ -32496,8 +33341,8 @@
   },
   "斎藤宏介": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "BUMP OF CHICKEN": {
    "state": "ok",
@@ -32522,8 +33367,8 @@
   },
   "福山雅治": {
    "state": "ok",
-   "checked": "2026-12-15T20:13:04+09:00",
-   "news_checked": "2026-12-15T20:13:04+09:00"
+   "checked": "2026-12-17T20:14:27+09:00",
+   "news_checked": "2026-12-17T20:14:27+09:00"
   },
   "竹内まりや": {
    "state": "no_events",

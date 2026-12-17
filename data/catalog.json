@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:10:31+09:00",
+ "updated": "2026-12-17T20:14:27+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -98,6 +98,14 @@
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -150,6 +158,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
      "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -206,19 +222,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-05-02",
-     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-     "kind": "フェス",
-     "venue": "GMOアリーナさいたま（埼玉）",
-     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-20",
      "title": "ツタロックフェス2027（出演日は後日発表）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
      "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+     "kind": "フェス",
+     "venue": "GMOアリーナさいたま（埼玉）",
+     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
      "confidence": "high"
     }
    ]
@@ -290,6 +306,14 @@
      "kind": "フェス",
      "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -506,6 +530,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-04",
+     "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE（4/4）",
+     "kind": "フェス",
+     "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-18",
      "title": "ぴあふぇす in OKINAWA 2027（4/18）",
      "kind": "フェス",
@@ -514,11 +546,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-04",
-     "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE（4/4）",
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
      "kind": "フェス",
-     "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
-     "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -600,6 +632,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-28",
+     "title": "EIGHT BALL FESTIVAL 2027（3/28）",
+     "kind": "フェス",
+     "venue": "CONVEX岡山（岡山県）",
+     "source_url": "https://eightballfestival.jp/artist/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-24",
      "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
      "kind": "フェス",
@@ -613,6 +653,14 @@
      "kind": "フェス",
      "venue": "GMOアリーナさいたま（埼玉）",
      "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "JAPAN JAM（5/2）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     },
     {
@@ -645,14 +693,6 @@
      "kind": "フェス",
      "venue": "京都府立山城総合運動公園 太陽が丘特設野外ステージ（京都府）",
      "source_url": "https://kyoto-daisakusen.kyoto/27/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-28",
-     "title": "EIGHT BALL FESTIVAL 2027（3/28）",
-     "kind": "フェス",
-     "venue": "CONVEX岡山（岡山県）",
-     "source_url": "https://eightballfestival.jp/artist/",
      "confidence": "high"
     }
    ]
@@ -693,19 +733,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-05-02",
-     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-     "kind": "フェス",
-     "venue": "GMOアリーナさいたま（埼玉）",
-     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-28",
      "title": "EIGHT BALL FESTIVAL 2027（3/28）",
      "kind": "フェス",
      "venue": "CONVEX岡山（岡山県）",
      "source_url": "https://eightballfestival.jp/artist/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+     "kind": "フェス",
+     "venue": "GMOアリーナさいたま（埼玉）",
+     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
      "confidence": "high"
     }
    ]
@@ -997,6 +1037,14 @@
      "confidence": "low"
     },
     {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-24",
      "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
      "kind": "フェス",
@@ -1005,19 +1053,19 @@
      "confidence": "low"
     },
     {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM（5/1）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-22",
      "title": "電撃BEPPU",
      "kind": "フェス",
      "venue": "別府ビーコンプラザ（大分県）",
      "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
-     "kind": "フェス",
-     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
      "confidence": "high"
     }
    ]
@@ -1071,6 +1119,14 @@
      "kind": "フェス",
      "venue": "神戸ワールド記念ホール（兵庫県）",
      "source_url": "https://lasvegas-jp.com/topics/9312",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -1257,6 +1313,14 @@
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-05-04",
+     "title": "JAPAN JAM（5/4）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -1341,6 +1405,14 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://anisama.tv/2027/fukuoka/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -1803,6 +1875,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-02-28",
+     "title": "リプレイスメンツ2027",
+     "kind": "フェス",
+     "venue": "川崎クラブチッタ & Y's（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/6",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-06",
      "title": "見放題東京2027（3/6）",
      "kind": "フェス",
@@ -1827,11 +1907,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-02-28",
-     "title": "リプレイスメンツ2027",
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
      "kind": "フェス",
-     "venue": "川崎クラブチッタ & Y's（神奈川県）",
-     "source_url": "https://fes.ragnet.co.jp/rock-festival/6",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -1893,20 +1973,20 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-24",
-     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
-     "kind": "フェス",
-     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
-     "source_url": "https://www.arabaki.com/lineup/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-20",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/20）",
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "low"
     }
    ]
   },
@@ -2088,6 +2168,14 @@
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -2221,6 +2309,14 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     },
     {
@@ -2491,6 +2587,14 @@
      "venue": "神戸ワールド記念ホール（兵庫県）",
      "source_url": "https://megavegas.jp/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -2593,6 +2697,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-02",
      "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
      "kind": "フェス",
@@ -2672,20 +2784,20 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-24",
-     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
-     "kind": "フェス",
-     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
-     "source_url": "https://www.arabaki.com/lineup/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-20",
      "title": "ツタロックフェス2027（出演日は後日発表）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
      "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "low"
     }
    ]
   },
@@ -2860,6 +2972,14 @@
      "venue": "両国国技館（東京都）",
      "source_url": "https://www.j-wave.co.jp/special/guitarjamboree2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -2898,6 +3018,14 @@
      "kind": "フェス",
      "venue": "CONVEX岡山（岡山）",
      "source_url": "https://eightballfestival.jp/artist/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -2996,6 +3124,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-21",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
      "kind": "フェス",
@@ -3004,11 +3140,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
      "kind": "フェス",
-     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -3110,11 +3246,35 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-03",
+     "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE（4/3）",
+     "kind": "フェス",
+     "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-17",
      "title": "ジゴロック大分2027 supported by ニカソー",
      "kind": "フェス",
      "venue": "大分スポーツ公園（大分）",
      "source_url": "https://festival-life.com/169474",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     },
     {
@@ -3131,22 +3291,6 @@
      "kind": "フェス",
      "venue": "別府ビーコンプラザ（大分県）",
      "source_url": "https://news.livedoor.com/article/detail/31333276/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-04-03",
-     "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE（4/3）",
-     "kind": "フェス",
-     "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
-     "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-04-24",
-     "title": "TRIANGLE（福岡）（出演日は後日発表）",
-     "kind": "フェス",
-     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
-     "source_url": "https://triangle-official.jp/",
      "confidence": "high"
     },
     {
@@ -3417,20 +3561,20 @@
      "confidence": "low"
     },
     {
-     "date": "2027-04-24",
-     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
-     "kind": "フェス",
-     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
-     "source_url": "https://www.arabaki.com/lineup/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-04-04",
      "title": "CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE（4/4）",
      "kind": "フェス",
      "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "low"
     },
     {
      "date": "2027-04-24",
@@ -3523,12 +3667,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-06-30",
-     "title": "Resurrection Fest EG 2027（6/30〜7/3のうち出演日未発表）",
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
      "kind": "フェス",
-     "venue": "スペイン・ガリシア州ビベイロ（海外）",
-     "source_url": "https://festival-life.com/169583",
-     "confidence": "low"
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
     },
     {
      "date": "2027-05-15",
@@ -3539,12 +3683,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-24",
-     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "date": "2027-06-30",
+     "title": "Resurrection Fest EG 2027（6/30〜7/3のうち出演日未発表）",
      "kind": "フェス",
-     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
-     "source_url": "https://triangle-official.jp/",
-     "confidence": "high"
+     "venue": "スペイン・ガリシア州ビベイロ（海外）",
+     "source_url": "https://festival-life.com/169583",
+     "confidence": "low"
     },
     {
      "date": "2027-07-31",
@@ -3589,6 +3733,14 @@
      "kind": "フェス",
      "venue": "大分スポーツ公園（大分）",
      "source_url": "https://festival-life.com/169474",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -3919,19 +4071,19 @@
      "confidence": "low"
     },
     {
-     "date": "2027-03-14",
-     "title": "RUMBLE×JAG 2027（3/14）",
-     "kind": "フェス",
-     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://ontaq.jp/artist",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "RUMBLE×JAG 2027（3/14）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://yabaitshirtsyasan.com/news/",
      "confidence": "high"
     }
    ]
@@ -4540,43 +4692,19 @@
      "confidence": "high"
     },
     {
+     "date": "2027-02-21",
+     "title": "四星球企画 ふざけてナイト（2/21）",
+     "kind": "フェス",
+     "venue": "BOAT RACE鳴門（徳島県）",
+     "source_url": "https://su-xing-cyu.com/contents/1109783",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-27",
      "title": "風のリズム FEST.2027",
      "kind": "フェス",
      "venue": "NIIGATA LOTS（新潟県）",
      "source_url": "https://eplus.jp/sf/detail/4637040001-P0030001",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-27",
-     "title": "EIGHT BALL FESTIVAL 2027（3/27・28のどちらか）",
-     "kind": "フェス",
-     "venue": "CONVEX岡山（岡山）",
-     "source_url": "https://eightballfestival.jp/artist/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-04-09",
-     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
-     "kind": "フェス",
-     "venue": "ふもとっぱら（静岡県）",
-     "source_url": "https://festival-life.com/169924",
-     "confidence": "low"
-    },
-    {
-     "date": "2027-04-24",
-     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
-     "kind": "フェス",
-     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
-     "source_url": "https://www.arabaki.com/lineup/",
-     "confidence": "low"
-    },
-    {
-     "date": "2027-05-22",
-     "title": "電撃BEPPU",
-     "kind": "フェス",
-     "venue": "別府ビーコンプラザ（大分県）",
-     "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
      "confidence": "high"
     },
     {
@@ -4596,11 +4724,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-04",
-     "title": "WALK INN FES!2027 IN桜島（4/4）",
+     "date": "2027-03-27",
+     "title": "EIGHT BALL FESTIVAL 2027（3/27・28のどちらか）",
      "kind": "フェス",
-     "venue": "南栄リース桜島広場（桜島多目的広場）野外ステージ（鹿児島県）",
-     "source_url": "https://eplus.jp/sf/detail/3259940001",
+     "venue": "CONVEX岡山（岡山）",
+     "source_url": "https://eightballfestival.jp/artist/",
      "confidence": "high"
     },
     {
@@ -4612,6 +4740,30 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-04",
+     "title": "WALK INN FES!2027 IN桜島（4/4）",
+     "kind": "フェス",
+     "venue": "南栄リース桜島広場（桜島多目的広場）野外ステージ（鹿児島県）",
+     "source_url": "https://eplus.jp/sf/detail/3259940001",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-09",
+     "title": "GO OUT JAMBOREE 2027（4/9〜11・出演日未発表）",
+     "kind": "フェス",
+     "venue": "ふもとっぱら（静岡県）",
+     "source_url": "https://festival-life.com/169924",
+     "confidence": "low"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "low"
+    },
+    {
      "date": "2027-04-24",
      "title": "TRIANGLE（福岡）（出演日は後日発表）",
      "kind": "フェス",
@@ -4620,11 +4772,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-02-21",
-     "title": "四星球企画 ふざけてナイト（2/21）",
+     "date": "2027-05-22",
+     "title": "電撃BEPPU",
      "kind": "フェス",
-     "venue": "BOAT RACE鳴門（徳島県）",
-     "source_url": "https://su-xing-cyu.com/contents/1109783",
+     "venue": "別府ビーコンプラザ（大分県）",
+     "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
      "confidence": "high"
     }
    ]
@@ -4919,6 +5071,14 @@
      "kind": "フェス",
      "venue": "GMOアリーナさいたま（埼玉）",
      "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "JAPAN JAM（5/2）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     },
     {
@@ -5716,19 +5876,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-14",
-     "title": "TENJIN ONTAQ（3/14）",
-     "kind": "フェス",
-     "venue": "（福岡県）",
-     "source_url": "https://fes.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-13",
      "title": "エダフェス（3/13）",
      "kind": "フェス",
      "venue": "クリエイティブセンター大阪（大阪府）",
      "source_url": "https://eplus.jp/edafes/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "TENJIN ONTAQ（3/14）",
+     "kind": "フェス",
+     "venue": "（福岡県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival",
      "confidence": "high"
     }
    ]
@@ -6040,14 +6200,6 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "DEAD POP FESTiVAL",
-     "kind": "フェス",
-     "venue": "東扇島東公園 特設会場（神奈川）",
-     "source_url": "https://deadpopfest.com/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-28",
      "title": "EIGHT BALL FESTIVAL 2027（3/28）",
      "kind": "フェス",
@@ -6056,11 +6208,27 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-10",
+     "title": "DEAD POP FESTiVAL",
+     "kind": "フェス",
+     "venue": "東扇島東公園 特設会場（神奈川）",
+     "source_url": "https://deadpopfest.com/artist/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-24",
      "title": "TRIANGLE（福岡）（出演日は後日発表）",
      "kind": "フェス",
      "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
      "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "JAPAN JAM（5/2）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     },
     {
@@ -7799,6 +7967,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-04-03",
+     "title": "WALK INN FES!2027 IN桜島（4/3）",
+     "kind": "フェス",
+     "venue": "南栄リース桜島広場（桜島多目的広場）野外ステージ（鹿児島県）",
+     "source_url": "https://eplus.jp/sf/detail/3259940001",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-16",
      "title": "I ROCKS 2027",
      "kind": "フェス",
@@ -7821,14 +7997,6 @@
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
      "confidence": "low"
-    },
-    {
-     "date": "2027-04-03",
-     "title": "WALK INN FES!2027 IN桜島（4/3）",
-     "kind": "フェス",
-     "venue": "南栄リース桜島広場（桜島多目的広場）野外ステージ（鹿児島県）",
-     "source_url": "https://eplus.jp/sf/detail/3259940001",
-     "confidence": "high"
     }
    ]
   },
@@ -8400,6 +8568,14 @@
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -8636,14 +8812,6 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-27",
-     "title": "EIGHT BALL FESTIVAL 2027（3/27・28のどちらか）",
-     "kind": "フェス",
-     "venue": "CONVEX岡山（岡山）",
-     "source_url": "https://eightballfestival.jp/artist/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
      "kind": "フェス",
@@ -8657,6 +8825,14 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-27",
+     "title": "EIGHT BALL FESTIVAL 2027（3/27・28のどちらか）",
+     "kind": "フェス",
+     "venue": "CONVEX岡山（岡山）",
+     "source_url": "https://eightballfestival.jp/artist/",
      "confidence": "high"
     }
    ]
@@ -8789,6 +8965,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-02-07",
+     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
+     "kind": "フェス",
+     "venue": "柏PALOOZA（千葉県）",
+     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-11",
      "title": "ブクロック!フェスティバル",
      "kind": "フェス",
@@ -8802,14 +8986,6 @@
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-02-07",
-     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
-     "kind": "フェス",
-     "venue": "柏PALOOZA（千葉県）",
-     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
      "confidence": "high"
     }
    ]
@@ -8839,6 +9015,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-02-06",
+     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/6）",
+     "kind": "フェス",
+     "venue": "柏PALOOZA（千葉県）",
+     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-07",
      "title": "でらロックフェスティバル（2/7）",
      "kind": "フェス",
@@ -8860,14 +9044,6 @@
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://ontaq.jp/artist",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-02-06",
-     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/6）",
-     "kind": "フェス",
-     "venue": "柏PALOOZA（千葉県）",
-     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
      "confidence": "high"
     }
    ]
@@ -9489,6 +9665,14 @@
      "venue": "Kアリーナ横浜／ぴあアリーナMM／横浜赤レンガ倉庫 赤レンガパーク特設会場／KT Zepp Yokohama（神奈川県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000938066/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
@@ -9612,20 +9796,20 @@
      "venue": "GMOアリーナさいたま（埼玉）",
      "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "JAPAN JAM（5/2）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
     }
    ]
   },
   "GLIM SPANKY": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    },
     {
      "date": "2026-12-20",
      "title": "MERRY ROCK PARADE 2026（12/20）",
@@ -10798,6 +10982,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-05-01",
+     "title": "JAPAN JAM",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-02",
      "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
      "kind": "フェス",
@@ -11322,6 +11514,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-20",
+     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
+     "kind": "フェス",
+     "venue": "渋谷WOMB（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
      "date": "2026-12-27",
      "title": "LEADING PREMIUM 年末感謝祭'26",
      "kind": "フェス",
@@ -11343,14 +11543,6 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-20",
-     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
-     "kind": "フェス",
-     "venue": "渋谷WOMB（東京都）",
-     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
      "confidence": "high"
     }
    ]
@@ -11734,6 +11926,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-13",
+     "title": "エダフェス（3/13）",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-14",
      "title": "TENJIN ONTAQ（3/14）",
      "kind": "フェス",
@@ -11747,14 +11947,6 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-13",
-     "title": "エダフェス（3/13）",
-     "kind": "フェス",
-     "venue": "クリエイティブセンター大阪（大阪府）",
-     "source_url": "https://eplus.jp/edafes/",
      "confidence": "high"
     }
    ]
@@ -12143,19 +12335,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-21",
-     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
-     "kind": "フェス",
-     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
-     "source_url": "https://www.duke.co.jp/src/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-20",
      "title": "ツタロックフェス2027（出演日は後日発表）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
      "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
+     "kind": "フェス",
+     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
+     "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
     }
    ]
@@ -12681,6 +12873,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-02-07",
+     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
+     "kind": "フェス",
+     "venue": "柏PALOOZA（千葉県）",
+     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-11",
      "title": "ブクロック!フェスティバル",
      "kind": "フェス",
@@ -12710,14 +12910,6 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-02-07",
-     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
-     "kind": "フェス",
-     "venue": "柏PALOOZA（千葉県）",
-     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
      "confidence": "high"
     }
    ]
@@ -12888,6 +13080,14 @@
      "venue": "幕張メッセ国際展示場1・2・3ホール（千葉県）",
      "source_url": "https://xhl-music.com/feature/hypelikeit",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
     }
    ]
   },
@@ -12921,6 +13121,14 @@
      "kind": "フェス",
      "venue": "東扇島東公園 特設会場（神奈川）",
      "source_url": "https://deadpopfest.com/artist/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-03",
+     "title": "JAPAN JAM（5/3）",
+     "kind": "フェス",
+     "venue": "千葉市蘇我スポーツ公園（千葉県）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
     }
    ]
@@ -14487,6 +14695,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-21",
+     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
+     "kind": "フェス",
+     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
+     "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY'27",
      "kind": "フェス",
@@ -14508,14 +14724,6 @@
      "kind": "フェス",
      "venue": "GMOアリーナさいたま（埼玉）",
      "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-03-21",
-     "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
-     "kind": "フェス",
-     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
-     "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
     }
    ]
@@ -15566,14 +15774,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-07",
      "title": "J-WAVE TOKYO GUITAR JAMBOREE（3/7）",
      "kind": "フェス",
@@ -16167,19 +16367,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-02-11",
-     "title": "ブクロック!フェスティバル",
-     "kind": "フェス",
-     "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
-     "source_url": "https://www.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
      "date": "2027-02-07",
      "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
      "kind": "フェス",
      "venue": "柏PALOOZA（千葉県）",
      "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-11",
+     "title": "ブクロック!フェスティバル",
+     "kind": "フェス",
+     "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
+     "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
     }
    ]
@@ -20886,6 +21086,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-20",
+     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
+     "kind": "フェス",
+     "venue": "渋谷WOMB（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
      "date": "2026-12-24",
      "title": "Idol Xmas Fes",
      "kind": "フェス",
@@ -20899,14 +21107,6 @@
      "kind": "フェス",
      "venue": "渋谷7会場（東京都）",
      "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-20",
-     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
-     "kind": "フェス",
-     "venue": "渋谷WOMB（東京都）",
-     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
      "confidence": "high"
     }
    ]
@@ -20999,6 +21199,14 @@
      "kind": "フェス",
      "venue": "フェニックス・プラザ エルピス大ホール（福井県）",
      "source_url": "https://www.beatphoenix.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-11",
+     "title": "DOVETAIL",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST / Spotify O-WEST / duo MUSIC EXCHANGE（東京都）",
+     "source_url": "https://dovetail.asia/",
      "confidence": "high"
     }
    ]
@@ -22383,6 +22591,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-20",
+     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
+     "kind": "フェス",
+     "venue": "渋谷WOMB（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-27",
      "title": "ZERO NEN CIRCUIT 2027",
      "kind": "フェス",
@@ -22404,14 +22620,6 @@
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-20",
-     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
-     "kind": "フェス",
-     "venue": "渋谷WOMB（東京都）",
-     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
      "confidence": "high"
     }
    ]
@@ -22598,6 +22806,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2026-12-20",
+     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
+     "kind": "フェス",
+     "venue": "渋谷WOMB（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
      "date": "2026-12-27",
      "title": "LEADING PREMIUM 年末感謝祭'26",
      "kind": "フェス",
@@ -22619,14 +22835,6 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
-     "confidence": "high"
-    },
-    {
-     "date": "2026-12-20",
-     "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
-     "kind": "フェス",
-     "venue": "渋谷WOMB（東京都）",
-     "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
      "confidence": "high"
     }
    ]
@@ -24816,19 +25024,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-27",
-     "title": "LEADING PREMIUM 年末感謝祭'26",
-     "kind": "フェス",
-     "venue": "渋谷7会場（東京都）",
-     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "LEADING PREMIUM 年末感謝祭'26",
+     "kind": "フェス",
+     "venue": "渋谷7会場（東京都）",
+     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
      "confidence": "high"
     }
    ]
@@ -25645,19 +25853,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-27",
-     "title": "LEADING PREMIUM 年末感謝祭'26",
-     "kind": "フェス",
-     "venue": "渋谷7会場（東京都）",
-     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "LEADING PREMIUM 年末感謝祭'26",
+     "kind": "フェス",
+     "venue": "渋谷7会場（東京都）",
+     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
      "confidence": "high"
     }
    ]
@@ -25692,71 +25900,11 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    },
-    {
      "date": "2027-02-05",
      "title": "出逢いは 億千万の胸騒ぎ（売野雅勇作詞活動45周年 MIND CIRCUS SPECIAL SHOW）",
      "kind": "フェス",
      "venue": "東京国際フォーラム ホールA（東京都）",
      "source_url": "https://www.thefirsttimes.jp/news/0000932115/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "JUJU": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ふぉ～ゆ～": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    }
-   ]
-  },
-  "ONE N' ONLY（TETTA・EIKU）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "high"
-    }
-   ]
-  },
-  "SION": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
      "confidence": "high"
     }
    ]
@@ -27480,6 +27628,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-02-07",
+     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
+     "kind": "フェス",
+     "venue": "柏PALOOZA（千葉県）",
+     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-21",
      "title": "ホ。フェス2027（2/21）",
      "kind": "フェス",
@@ -27493,14 +27649,6 @@
      "kind": "フェス",
      "venue": "京都KBSホール（全3ステージ）（京都府）",
      "source_url": "https://ototoy.jp/news/132992",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-02-07",
-     "title": "重ROCK COLISEUM 〜オモロック コロシアム〜（2/7）",
-     "kind": "フェス",
-     "venue": "柏PALOOZA（千葉県）",
-     "source_url": "https://eplus.jp/sf/detail/4637940001-P0030001P021001?P1=0175",
      "confidence": "high"
     }
    ]
@@ -29372,6 +29520,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-03-20",
+     "title": "SANUKI ROCK COLOSSEUM 2027（3/20）",
+     "kind": "フェス",
+     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
+     "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-02",
      "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
      "kind": "フェス",
@@ -29386,14 +29542,6 @@
      "venue": "スペイン・ガリシア州ビベイロ（海外）",
      "source_url": "https://festival-life.com/169583",
      "confidence": "low"
-    },
-    {
-     "date": "2027-03-20",
-     "title": "SANUKI ROCK COLOSSEUM 2027（3/20）",
-     "kind": "フェス",
-     "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
-     "source_url": "https://www.duke.co.jp/src/",
-     "confidence": "high"
     }
    ]
   },
@@ -29495,19 +29643,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-05-02",
-     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
-     "kind": "フェス",
-     "venue": "GMOアリーナさいたま（埼玉）",
-     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-21",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-02",
+     "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
+     "kind": "フェス",
+     "venue": "GMOアリーナさいたま（埼玉）",
+     "source_url": "https://vivalarock.jp/2027/artist/lineup.html",
      "confidence": "high"
     }
    ]
@@ -30800,6 +30948,14 @@
      "venue": "Spotify O-EAST（東京都）",
      "source_url": "https://spice.eplus.jp/articles/350793",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-02",
+     "title": "Snow Machine Japan",
+     "kind": "フェス",
+     "venue": "白馬のスキーリゾート（長野県）",
+     "source_url": "https://hakuba.snow-machine.com/",
+     "confidence": "high"
     }
    ]
   },
@@ -30846,19 +31002,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-02-06",
-     "title": "でらロックフェスティバル（出演日は未発表）",
-     "kind": "フェス",
-     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
-     "source_url": "http://derarockfes.radcreation.jp",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "でらロックフェスティバル（出演日は未発表）",
+     "kind": "フェス",
+     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
+     "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
     }
    ]
@@ -30867,19 +31023,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-02-06",
-     "title": "でらロックフェスティバル（出演日は未発表）",
-     "kind": "フェス",
-     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
-     "source_url": "http://derarockfes.radcreation.jp",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "でらロックフェスティバル（出演日は未発表）",
+     "kind": "フェス",
+     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
+     "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
     }
    ]
@@ -30901,19 +31057,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-02-06",
-     "title": "でらロックフェスティバル（出演日は未発表）",
-     "kind": "フェス",
-     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
-     "source_url": "http://derarockfes.radcreation.jp",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-06",
+     "title": "でらロックフェスティバル（出演日は未発表）",
+     "kind": "フェス",
+     "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
+     "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
     }
    ]
@@ -33745,45 +33901,6 @@
      "venue": "福岡天神地区のライブハウス8会場（福岡県）",
      "source_url": "https://ontaq.jp/artist",
      "confidence": "high"
-    }
-   ]
-  },
-  "SION（スペシャルゲスト）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "low"
-    }
-   ]
-  },
-  "リリー・フランキー（MC）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "low"
-    }
-   ]
-  },
-  "上白石萌歌（MC）": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-16",
-     "title": "The Covers' ウインターフェス",
-     "kind": "フェス",
-     "venue": "狭山市市民会館（埼玉県）",
-     "source_url": "https://natalie.mu/music/news/698752",
-     "confidence": "low"
     }
    ]
   },
@@ -36760,6 +36877,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-02-28",
+     "title": "リプレイスメンツ2027",
+     "kind": "フェス",
+     "venue": "川崎クラブチッタ & Y's（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/6",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-06",
      "title": "見放題東京2027（3/6）",
      "kind": "フェス",
@@ -36773,14 +36898,6 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-02-28",
-     "title": "リプレイスメンツ2027",
-     "kind": "フェス",
-     "venue": "川崎クラブチッタ & Y's（神奈川県）",
-     "source_url": "https://fes.ragnet.co.jp/rock-festival/6",
      "confidence": "high"
     }
    ]
@@ -41564,20 +41681,20 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-24",
-     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
-     "kind": "フェス",
-     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
-     "source_url": "https://www.arabaki.com/lineup/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-21",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
+     "kind": "フェス",
+     "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
+     "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "low"
     }
    ]
   },
@@ -41942,19 +42059,19 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-27",
-     "title": "LEADING PREMIUM 年末感謝祭'26",
-     "kind": "フェス",
-     "venue": "Spotify O-EAST ほか渋谷9会場（東京都）",
-     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
-     "confidence": "high"
-    },
-    {
      "date": "2026-12-20",
      "title": "GEKIROCK CLOTHING Presents \"WEAR THE MUSIC!\"",
      "kind": "フェス",
      "venue": "渋谷WOMB（東京都）",
      "source_url": "https://skream.jp/news/2026/12/wear_the_music_timetable.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "LEADING PREMIUM 年末感謝祭'26",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST ほか渋谷9会場（東京都）",
+     "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
      "confidence": "high"
     }
    ]
@@ -44764,6 +44881,162 @@
      "kind": "フェス",
      "venue": "Spotify O-WEST ほか（東京）",
      "source_url": "https://spice.eplus.jp/articles/351158",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Alex Hayes": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-02",
+     "title": "Snow Machine Japan",
+     "kind": "フェス",
+     "venue": "白馬のスキーリゾート（長野県）",
+     "source_url": "https://hakuba.snow-machine.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lucy & Nikki": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-02",
+     "title": "Snow Machine Japan",
+     "kind": "フェス",
+     "venue": "白馬のスキーリゾート（長野県）",
+     "source_url": "https://hakuba.snow-machine.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "美秀集團 ft. 王識賢": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "宇宙人 ft. 蘇慧倫": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "非人物種": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "icyball 冰球樂團": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "我是機車少女 I'mdifficult ft. 萬芳": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "阿跨面 Aquaman × 馬克SAVAGE.M": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "公館青少年 ft. 呂允": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "昏鴉": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OBSESS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
+     "confidence": "high"
+    }
+   ]
+  },
+  "魚條": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://www.nownews.com/news/6897671",
      "confidence": "high"
     }
    ]
