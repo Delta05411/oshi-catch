@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:14:27+09:00",
+ "updated": "2026-12-18T07:11:38+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -44,109 +44,6 @@
   "go!go!vanillas"
  ],
  "events": [
-  {
-   "artist": "9mm Parabellum Bullet",
-   "date": "2026-12-17",
-   "title": "LIQUIDROOM 22nd ANNIVERSARY アルカラ × 9mm Parabellum Bullet × cinema staff",
-   "kind": "対バン",
-   "venue": "LIQUIDROOM（東京）",
-   "with": "アルカラ / cinema staff",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/sf/detail/4607720001-P0030001",
-   "sale_info": "開場18:15／開演19:00。前売6,000円（ドリンク代別）",
-   "sales": [
-    {
-     "label": "先行（抽選）",
-     "start": "2026-09-23",
-     "end": "2026-10-21"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-10-25",
-     "url": "https://eplus.jp/sf/detail/4607720001-P0030001",
-     "note": "10:00開始〜12/16 18:00",
-     "end": "2026-12-16"
-    },
-    {
-     "label": "先着先行",
-     "start": "2026-09-23",
-     "end": "2026-10-21",
-     "url": "https://eplus.jp/sf/detail/4607720001-P0030001",
-     "note": "先着。9/23 18:00開始（受付終了）"
-    },
-    {
-     "label": "一般販売",
-     "start": "2026-10-25",
-     "end": "2026-12-16",
-     "url": "https://eplus.jp/sf/detail/4607720001-P0030001",
-     "note": "締切 12/16 18:00"
-    }
-   ],
-   "source_url": "https://cinemastaff.net/schedule/6931/",
-   "confidence": "high"
-  },
-  {
-   "artist": "HEY-SMITH",
-   "date": "2026-12-17",
-   "title": "SKAramble Japan",
-   "kind": "対バン",
-   "venue": "神奈川（KT Zepp Yokohama）",
-   "source_url": "https://hey-smith.com/live?y=2026&m=12",
-   "confidence": "high",
-   "with": "東京スカパラダイスオーケストラ, Mad Caddies, カライドスコープ",
-   "sale_info": "1F 6,000円／2F 6,500円。開場16:30/開演17:30。e+の一般発売は「予定枚数終了」（2026-12-13確認）",
-   "ticket_name": "イープラス",
-   "sales": [
-    {
-     "label": "オフィシャル1次先行（抽選）",
-     "start": "2026-09-10",
-     "end": "2026-09-20",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "19:00〜23:59"
-    },
-    {
-     "label": "オフィシャル2次先行（抽選）",
-     "start": "2026-10-03",
-     "end": "2026-10-11",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "12:00〜23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-11-01",
-     "end": "2026-12-16",
-     "url": "https://eplus.jp/skaramblejapan/",
-     "note": "先着。11/1 10:00開始、最終日18:00まで"
-    }
-   ],
-   "ticket_url": "https://eplus.jp/skaramblejapan/"
-  },
-  {
-   "artist": "[Alexandros]",
-   "date": "2026-12-17",
-   "title": "solm「FREESTYLE JAM SESSION – Vol.4」（白井眞輝）",
-   "kind": "その他",
-   "venue": "名古屋ボトムライン（愛知）",
-   "with": "KARAS、YUNA（ex CHAI）",
-   "ticket_name": "イープラス",
-   "sale_info": "前売6,500円。1st 18:45／2nd 21:00開演の2回公演",
-   "sales": [
-    {
-     "label": "イープラスプレオーダー",
-     "start": "2026-11-24",
-     "end": "2026-11-30",
-     "note": "10:00〜23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-12-04",
-     "end": "2026-12-16",
-     "note": "19:00〜"
-    }
-   ],
-   "source_url": "https://alexandros.jp/contents/1122489",
-   "confidence": "high"
-  },
   {
    "artist": "SHANK",
    "date": "2026-12-18",
@@ -3001,6 +2898,20 @@
      "end": "2026-12-14",
      "url": "https://alexandros-crew.bitfan.id/events/25679",
      "note": "当落12/18 18:00"
+    },
+    {
+     "label": "特典付入場券（トーク付き・CREW抽選）",
+     "start": "2026-12-12",
+     "end": "2026-12-14",
+     "url": "https://alexandros.jp/contents/1136163",
+     "note": "6,600円。当落12/18 18:00"
+    },
+    {
+     "label": "通常入場券（CREW・MOBILE先着。トーク無し）",
+     "start": "2026-12-21",
+     "end": "2026-12-28",
+     "url": "https://alexandros.jp/contents/1136163",
+     "note": "1,100円・時間指定制。12/21 12:00〜各来場日の前日23:59"
     }
    ],
    "source_url": "https://alexandros.jp/contents/1136163",
@@ -6260,6 +6171,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -6731,6 +6648,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -7094,6 +7017,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -8638,6 +8567,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -9693,6 +9628,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -10159,6 +10100,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -10790,6 +10737,12 @@
      "end": "2026-12-08",
      "url": "https://novelbright.jp/news/detail/2558",
      "note": "抽選 13:00開始〜23:59"
+    },
+    {
+     "label": "プレイガイド先行（ローソン・ぴあ・e+）",
+     "start": "2026-12-18",
+     "url": "https://eplus.jp/yudai-takenaka/",
+     "note": "12/18 11:00〜、公演ごとに順に開始"
     }
    ],
    "source_url": "https://novelbright.jp/news/detail/2549",
@@ -17715,6 +17668,11 @@
      "end": "2027-01-11",
      "url": "https://w.pia.jp/t/coldrain-20th/",
      "note": "12/9(水) 22:00〜1/11(月・祝) 23:59。公式ページは年の表記なし（曜日と公演日から2026-12〜2027-01と判断）。抽選か先着かは公式ページに記載なし。URLは公式ページ記載の転記（w.pia.jp の本文は未読）"
+    },
+    {
+     "label": "オフィシャル最速先行",
+     "end": "2027-01-11",
+     "note": "1/11 23:59まで（開始日は未確認。出典 Real Sound https://realsound.jp/2026/12/post-2609341.html）"
     }
    ],
    "source_url": "https://coldrain.jp/blogs/live/coldrain-20th-anniversary-one-man-live-n-r-o-m-at-%E5%B9%95%E5%BC%B5%E3%83%A1%E3%83%83%E3%82%BB",
@@ -19384,7 +19342,7 @@
    "pref": "埼玉県",
    "status": "unknown",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter/5",
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "venue": "アメージングカレッジ（東松山市）",
    "lineup": [],
    "note": "公式・ニュースで2026-12-20の開催情報を確認できず（2026-12-13再確認）。2025年は8/24にガーデン&カフェ プラナスで開催（別会場・別日）。運営は合同会社TOMIROCK entertainment、告知は主催Instagramのみの様子"
@@ -20879,7 +20837,7 @@
     "RISA TANIGUCHI",
     "MONSTER BALLAZ"
    ],
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/bud150/",
    "sales": [
@@ -21310,7 +21268,7 @@
    "lineup_checked": "2026-12-17"
   },
   {
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "name": "LEADING PREMIUM 年末感謝祭'26",
    "start": "2026-12-27",
    "end": "2026-12-27",
@@ -21523,7 +21481,21 @@
     "Falench.",
     "FRESH CHARM",
     "metarium",
-    "YA'ABURNEE"
+    "YA'ABURNEE",
+    "kimikara（きみから）",
+    "君とのシナリオ",
+    "JAPANARIZM",
+    "Chuu♡Cute",
+    "強がりセンセーション",
+    "てんしめし！",
+    "ハニースパイスRe.",
+    "ハレとハレ！",
+    "Bibbidi Chu",
+    "Blueberry Girls",
+    "Melodys High",
+    "めろばぐ",
+    "Rea Lis",
+    "wolfwaltz"
    ],
    "sales": [
     {
@@ -21565,7 +21537,7 @@
     "Shingo Takahashi"
    ],
    "status": "lineup",
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "image": "https://flows-jp.com/img/og_26.png?v=20261010",
    "ticket_url": "https://flows.zaiko.io/item/385433",
    "sales": []
@@ -21968,7 +21940,7 @@
    "venue": "NNF-Nukata Nature Field（愛知県）",
    "status": "unknown",
    "source_url": "https://festival-life.com/festival/aufbooth_2026-2",
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "note": "会場住所：愛知県岡崎市石原町宮ノ入30（festival-life 掲載）。告知は主催のX・Instagramのみで公式サイトは見当たらない。出演者はぴあ・festival-life とも記載なし（2026-12-14）",
    "lineup": [],
    "ticket_name": "チケットぴあ",
@@ -21996,7 +21968,11 @@
     "呂布カルマ",
     "DECATIⓃ",
     "武井勇輝",
-    "湾岸の羊～Sheep living on the edge～"
+    "湾岸の羊～Sheep living on the edge～",
+    "湾岸の羊 ～Sheep living on the edge～",
+    "中野重治バンド",
+    "DECATIN",
+    "Produced by HIRØ"
    ],
    "lineup_days": {
     "2026-12-31": [
@@ -22006,7 +21982,11 @@
      "キングギドラ",
      "KYONO BAND",
      "Mountainman",
-     "呂布カルマ"
+     "呂布カルマ",
+     "湾岸の羊 ～Sheep living on the edge～",
+     "中野重治バンド",
+     "DECATIN",
+     "Produced by HIRØ"
     ]
    },
    "official_url": "https://www.newyearrockfestival.com/",
@@ -22014,7 +21994,7 @@
    "ticket_url": "https://eplus.jp/54th-1231/",
    "source_url": "https://gekirock.com/news/2026/11/54th_new_year_rock_festival_1st_lineup.php",
    "note": "第1弾",
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "image": "https://static.wixstatic.com/media/1f651b_fc1737d63cbd40518763102d1cc5e3c9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/1f651b_fc1737d63cbd40518763102d1cc5e3c9%7Emv2.png",
    "sales": [
     {
@@ -22134,7 +22114,7 @@
     }
    ],
    "source_url": "https://www.liquidroom.net/schedule/lr_nyp2027_20261231",
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "image": "https://www.liquidroom.net/wp-content/uploads/2026/11/NYF2026LR_A01.jpeg",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/4631590001-P0030001",
@@ -22216,7 +22196,7 @@
     "五木ひろし"
    ],
    "source_url": "https://www.thefirsttimes.jp/news/0000931890/",
-   "lineup_checked": "2026-12-12",
+   "lineup_checked": "2026-12-18",
    "venue": "有明アリーナ",
    "official_url": "https://www.momoclo.net/",
    "image": "https://www.momoclo.net/wp-content/themes/mcz/img/ogp/ogp.png",
@@ -22307,7 +22287,7 @@
    ]
   },
   {
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "name": "徳島カウントダウン2027",
    "start": "2026-12-31",
    "end": "2027-01-01",
@@ -22491,7 +22471,7 @@
    },
    "source_url": "https://fes.ragnet.co.jp/rock-festival/8#s48",
    "note": "開催は1/6・13・14・19の4日（期間中の毎日ではない）",
-   "lineup_checked": "2026-12-11"
+   "lineup_checked": "2026-12-18"
   },
   {
    "name": "新春!アヤヲフェス2027",
@@ -22608,7 +22588,7 @@
     "プッシュプルポット",
     "ペルシカリア"
    ],
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-18",
    "source_url": "https://www.ragnet.co.jp/music-festival-winter",
    "note": "ragnetの記載は1/9（土）の1日開催（2026-12-11確認。公式の2027年告知は未確認）",
    "official_url": "https://radcreation.jp/trustrecords/",
@@ -23618,7 +23598,7 @@
    "pref": "茨城県",
    "status": "lineup",
    "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
-   "lineup_checked": "2026-12-11",
+   "lineup_checked": "2026-12-18",
    "venue": "トヨペットスマイルホール大洗",
    "lineup": [
     "KEN EBISAWA",
@@ -23732,7 +23712,7 @@
    "official_url": "https://8jobunka.jimdofree.com/",
    "status": "unknown",
    "source_url": "https://8jobunka.jimdofree.com/",
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "lineup": [],
    "note": "第37回。舞台部門 1/17（10:00〜）。賛助入場料500円（高校生以下無料）。出演団体の記載なし",
    "sales": []
@@ -24437,7 +24417,7 @@
     "the奥歯’s",
     "the奥歯's"
    ],
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "sales": [
     {
      "label": "第1弾出演者FC先行",
@@ -24761,7 +24741,7 @@
     "ペルシカリア"
    ],
    "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
-   "lineup_checked": "2026-12-09",
+   "lineup_checked": "2026-12-18",
    "venue": "Zepp Haneda",
    "ticket_name": "チケットぴあ",
    "ticket_url": "https://w.pia.jp/t/fhc2027/",
@@ -24788,7 +24768,7 @@
    }
   },
   {
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "name": "Anything Allright Festival",
    "start": "2027-01-24",
    "end": "2027-01-24",
@@ -24812,7 +24792,7 @@
    "note": "第19回。入場無料。開場12:45／開演13:00。出演者の記載なし",
    "lineup": [],
    "status": "unknown",
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "venue": "新宮市文化複合施設「丹鶴ホール」文化ホール",
    "official_url": "https://www.shingu-bunka.jp/event/40473/",
    "sales": []
@@ -25051,7 +25031,7 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "venue": "リビエラ逗子マリーナ（神奈川県）",
    "note": "公式日程では2027-01-30は『海のシンポジウム』で、フェスとしての開催は未確認（2026-12-16）"
   },
@@ -25302,7 +25282,7 @@
    },
    "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s64",
    "note": "既存の「フリ放題コーリング 東京／愛知」の大阪公演",
-   "lineup_checked": "2026-12-10",
+   "lineup_checked": "2026-12-18",
    "image": "https://freehoudaicalling.com/wp-content/uploads/2024/09/ff.jpg"
   },
   {
@@ -26335,7 +26315,7 @@
    },
    "source_url": "https://fes.ragnet.co.jp/rock-festival/6#s28",
    "note": "開催日は2/19・2/22・2/25・2/28・3/3（ragnet記載）。公式未確認",
-   "lineup_checked": "2026-12-11"
+   "lineup_checked": "2026-12-18"
   },
   {
    "name": "てゲてゲハイスクールフェスティバル",
@@ -32237,11 +32217,49 @@
    "pref": "広島県",
    "venue": "ライブハウス Reed",
    "official_url": "https://reed-music.jp/",
-   "status": "unknown",
-   "source_url": "https://fes.ragnet.co.jp/rock-festival/11#s114",
+   "status": "lineup",
+   "source_url": "https://reed-music.jp/topics.php?ID=735",
    "note": "2027年の日程はRAG MUSICの日程欄のみ",
-   "lineup": [],
-   "lineup_checked": "2026-12-17"
+   "lineup": [
+    "SNAGGLETOOTH",
+    "VOLKIN",
+    "KICK ASS",
+    "DrugMisQ",
+    "はらだまさみバンド",
+    "PUNISHER",
+    "eFReeT",
+    "ROSENKREUZ",
+    "motoki",
+    "悪徒ノ魔II凛",
+    "Fang & claw"
+   ],
+   "lineup_checked": "2026-12-18",
+   "lineup_days": {
+    "2027-02-13": [
+     "SNAGGLETOOTH",
+     "VOLKIN",
+     "KICK ASS",
+     "DrugMisQ",
+     "はらだまさみバンド",
+     "PUNISHER"
+    ],
+    "2027-02-14": [
+     "eFReeT",
+     "ROSENKREUZ",
+     "motoki",
+     "悪徒ノ魔II凛",
+     "Fang & claw",
+     "PUNISHER"
+    ]
+   },
+   "ticket_name": "イープラス",
+   "sales": [
+    {
+     "label": "一般発売",
+     "start": "2026-12-12",
+     "note": "10:00〜（イープラス）"
+    }
+   ]
   },
   {
    "name": "Brown Basket prezents. MIYAKO SUMMIT",
@@ -32378,7 +32396,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s12",
    "lineup": [],
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "image": "https://images.microcms-assets.io/assets/a5d8943e9015492b986f655bc654c7b0/ddd0a03954ad4ea9a4eb0bf0a835c1d4/akitaFSP__%E6%96%B0.jpg"
   },
   {
@@ -32391,7 +32409,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s10",
    "lineup": [],
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "image": "https://rifunosu.jp/wp-content/uploads/2025/12/a696b35fda223c1bfe33462c63fb72a1.png"
   },
   {
@@ -32404,7 +32422,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/2#s8",
    "lineup": [],
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "image": "https://aomori-tourism.com/lsc/upfile/spot/0000/9789/9789_1_l.png"
   },
   {
@@ -32566,7 +32584,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s82",
    "lineup": [],
-   "lineup_checked": "2026-12-17"
+   "lineup_checked": "2026-12-18"
   },
   {
    "name": "OLD DAYS BUT GOOD VIBRATIONS",
@@ -32599,7 +32617,7 @@
    "status": "unknown",
    "source_url": "https://fes.ragnet.co.jp/music-festival-winter/10#s90",
    "lineup": [],
-   "lineup_checked": "2026-12-17",
+   "lineup_checked": "2026-12-18",
    "image": "https://aimeshi.jp/wp-content/uploads/2026/12/og-img-2027-1024x538.webp"
   },
   {
@@ -33223,8 +33241,8 @@
   },
   "04 Limited Sazabys": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "ELLEGARDEN": {
    "state": "ok",
@@ -33285,13 +33303,13 @@
   },
   "[Alexandros]": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "a flood of circle": {
    "state": "ok",
@@ -33305,8 +33323,8 @@
   },
   "coldrain": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "TenTwenty": {
    "state": "ok",
@@ -33315,8 +33333,8 @@
   },
   "Wienners": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "ハルカミライ": {
    "state": "ok",
@@ -33331,13 +33349,13 @@
   },
   "Fear, and Loathing in Las Vegas": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "9mm Parabellum Bullet": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "斎藤宏介": {
    "state": "ok",
@@ -33346,24 +33364,24 @@
   },
   "BUMP OF CHICKEN": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00",
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00",
    "note": "2026-11-29 広島は途中中止、12/12・13 福岡は延期（公式NEWS 11/29・12/7）。振替日程は未発表。発表されたら追加する"
   },
   "ブランデー戦記": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "muque": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "久石譲": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "福山雅治": {
    "state": "ok",
@@ -33372,13 +33390,13 @@
   },
   "竹内まりや": {
    "state": "no_events",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "Novelbright": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   },
   "THE ALFEE": {
    "state": "ok",
@@ -33412,8 +33430,8 @@
   },
   "go!go!vanillas": {
    "state": "ok",
-   "checked": "2026-12-16T20:10:31+09:00",
-   "news_checked": "2026-12-16T20:10:31+09:00"
+   "checked": "2026-12-18T07:11:38+09:00",
+   "news_checked": "2026-12-18T07:11:38+09:00"
   }
  }
 }
