@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:11:38+09:00",
+ "updated": "2026-12-18T20:23:10+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -285,6 +285,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ（千葉）",
      "source_url": "https://festival-life.com/168983",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
      "confidence": "high"
     }
    ]
@@ -718,11 +726,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-03-27",
@@ -738,6 +746,14 @@
      "kind": "フェス",
      "venue": "CONVEX岡山（岡山県）",
      "source_url": "https://eightballfestival.jp/artist/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
      "confidence": "high"
     },
     {
@@ -794,6 +810,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-02",
      "title": "VIVA LA ROCK 2027（出演日は後日発表：5/2〜5/5のどれか）",
      "kind": "フェス",
@@ -831,19 +855,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -891,6 +907,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -1030,11 +1054,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-03-20",
@@ -1226,6 +1250,14 @@
      "venue": "別府ビーコンプラザ（大分県）",
      "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
      "confidence": "high"
+    },
+    {
+     "date": "2027-07-31",
+     "title": "TRIANGLE（関東）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "LaLa arena TOKYO-BAY（千葉県）",
+     "source_url": "https://triangle-official.jp/kanto/artists/",
+     "confidence": "high"
     }
    ]
   },
@@ -1292,11 +1324,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-03-27",
@@ -1315,11 +1347,27 @@
      "confidence": "low"
     },
     {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-04",
      "title": "JAPAN JAM（5/4）",
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-07-31",
+     "title": "TRIANGLE（関東）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "LaLa arena TOKYO-BAY（千葉県）",
+     "source_url": "https://triangle-official.jp/kanto/artists/",
      "confidence": "high"
     }
    ]
@@ -1937,11 +1985,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-04-03",
@@ -2251,6 +2299,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-24",
      "title": "ARABAKI ROCK FEST.27（4/24〜。出演日未定）",
      "kind": "フェス",
@@ -2387,11 +2443,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     }
    ]
   },
@@ -3242,7 +3298,7 @@
      "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -3328,6 +3384,14 @@
      "kind": "フェス",
      "venue": "GORILLA HALL OSAKA（大阪府）",
      "source_url": "https://muque.jp/live/live-1753/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
     }
    ]
@@ -3659,6 +3723,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-03-14",
+     "title": "RUMBLE×JAG 2027（3/14）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-10",
      "title": "DEAD POP FESTiVAL",
      "kind": "フェス",
@@ -3784,6 +3856,14 @@
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
     }
    ]
   },
@@ -3824,11 +3904,19 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
+    },
+    {
+     "date": "2027-07-31",
+     "title": "TRIANGLE（関東）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "LaLa arena TOKYO-BAY（千葉県）",
+     "source_url": "https://triangle-official.jp/kanto/artists/",
+     "confidence": "high"
     }
    ]
   },
@@ -3944,19 +4032,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -3977,7 +4057,7 @@
      "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -4064,14 +4144,6 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
-     "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
      "kind": "フェス",
      "venue": "（福岡県）",
@@ -4083,7 +4155,7 @@
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -4298,11 +4370,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-04-10",
@@ -4645,6 +4717,14 @@
      "venue": "（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
     }
    ]
   },
@@ -4823,6 +4903,14 @@
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "high"
     }
    ]
   },
@@ -4898,7 +4986,7 @@
      "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -5026,19 +5114,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（3/13・14のどちらか。出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -5471,19 +5551,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -5509,6 +5581,14 @@
      "venue": "別府ビーコンプラザ（大分県）",
      "source_url": "https://www.billboard-japan.com/d_news/detail/166666/2",
      "confidence": "high"
+    },
+    {
+     "date": "2027-07-31",
+     "title": "TRIANGLE（関東）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "LaLa arena TOKYO-BAY（千葉県）",
+     "source_url": "https://triangle-official.jp/kanto/artists/",
+     "confidence": "high"
     }
    ]
   },
@@ -5529,6 +5609,14 @@
      "kind": "フェス",
      "venue": "TOYOTA ARENA TOKYO（東京）",
      "source_url": "https://eplus.jp/new-horizon-fest/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "RUMBLE×JAG 2027（3/14）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -5666,6 +5754,14 @@
      "kind": "フェス",
      "venue": "東扇島東公園 特設会場（神奈川）",
      "source_url": "https://deadpopfest.com/artist/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-07-31",
+     "title": "TRIANGLE（関東）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "LaLa arena TOKYO-BAY（千葉県）",
+     "source_url": "https://triangle-official.jp/kanto/artists/",
      "confidence": "high"
     }
    ]
@@ -6022,11 +6118,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-03-27",
@@ -6103,6 +6199,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-05-23",
      "title": "電撃BEPPU",
      "kind": "フェス",
@@ -6176,19 +6280,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -6254,11 +6350,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（出演日は後日発表）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     }
    ]
   },
@@ -7411,6 +7507,14 @@
      "venue": "神戸VARIT.ほか（兵庫県）",
      "source_url": "https://eplus.jp/sf/detail/K000000646",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
     }
    ]
   },
@@ -7778,19 +7882,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -7836,19 +7932,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -7975,20 +8063,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     },
     {
      "date": "2027-04-24",
@@ -8024,6 +8104,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     },
     {
@@ -8402,7 +8490,7 @@
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -9134,20 +9222,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -9373,6 +9453,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-14",
      "title": "TENJIN ONTAQ（3/14）",
      "kind": "フェス",
@@ -9483,6 +9571,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-06",
      "title": "でらロックフェスティバル（2/6〜2/7のいずれか）",
      "kind": "フェス",
@@ -9586,20 +9682,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -9635,6 +9723,14 @@
      "kind": "フェス",
      "venue": "豊洲PIT（東京）",
      "source_url": "https://festival-life.com/169100",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -11474,6 +11570,14 @@
      "kind": "フェス",
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
     },
     {
@@ -15347,6 +15451,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-19",
      "title": "HY SKY Fes 2027 & 前夜祭（3/19）",
      "kind": "フェス",
@@ -15664,20 +15776,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -16224,11 +16328,11 @@
     },
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     },
     {
      "date": "2027-03-27",
@@ -16854,6 +16958,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
+    {
      "date": "2027-01-22",
      "title": "Music Lane Festival Okinawa（1/22〜1/24のいずれか）",
      "kind": "フェス",
@@ -17280,6 +17392,14 @@
      "venue": "Spotify O-EAST / Spotify O-WEST / duo MUSIC EXCHANGE（東京都）",
      "source_url": "https://festival-life.com/168995",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
     }
    ]
   },
@@ -17307,6 +17427,14 @@
   "TiDE": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
     {
      "date": "2027-02-11",
      "title": "DOVETAIL",
@@ -17939,6 +18067,14 @@
      "confidence": "high"
     },
     {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-13",
      "title": "IDORISE!! FESTIVAL 2027",
      "kind": "フェス",
@@ -18242,11 +18378,11 @@
    "events": [
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     }
    ]
   },
@@ -18254,19 +18390,11 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -18275,19 +18403,11 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -18296,19 +18416,11 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -18318,11 +18430,11 @@
    "events": [
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     }
    ]
   },
@@ -18331,11 +18443,11 @@
    "events": [
     {
      "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
+     "title": "RUMBLE×JAG 2027（3/13）",
      "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
      "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
+     "confidence": "high"
     }
    ]
   },
@@ -18351,19 +18463,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-13",
-     "title": "RUMBLE×JAG 2027（出演日未定）",
-     "kind": "フェス",
-     "venue": "AICHI SKY EXPO（愛知県）",
-     "source_url": "https://rumble-jag.jp/",
-     "confidence": "low"
-    },
-    {
      "date": "2027-03-14",
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -18502,6 +18606,14 @@
      "kind": "フェス",
      "venue": "Zepp Nagoya（愛知県）",
      "source_url": "https://eplus.jp/sf/detail/1999020001-P0030013",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -19264,20 +19376,12 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -19359,6 +19463,14 @@
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
     }
    ]
   },
@@ -19392,6 +19504,14 @@
      "kind": "フェス",
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
     }
    ]
@@ -21797,7 +21917,7 @@
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -22182,6 +22302,14 @@
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://eplus.jp/bukurock-fes2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-24",
+     "title": "TRIANGLE（福岡）（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
+     "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
     }
    ]
   },
@@ -22558,6 +22686,14 @@
      "venue": "Live House浜松 窓枠（静岡県）",
      "source_url": "https://rotten-g.com/live/detail/1287",
      "confidence": "low"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "RUMBLE×JAG 2027（3/14）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "high"
     }
    ]
   },
@@ -24173,6 +24309,14 @@
      "kind": "フェス",
      "venue": "YUMORI ONSEN HOSTEL（福島市土湯温泉町）（福島県）",
      "source_url": "https://www.arafudo.com/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
      "confidence": "high"
     },
     {
@@ -27277,7 +27421,7 @@
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -27290,7 +27434,7 @@
      "title": "RUMBLE×JAG 2027（3/14）",
      "kind": "フェス",
      "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
-     "source_url": "https://yabaitshirtsyasan.com/news/",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -27450,6 +27594,14 @@
      "kind": "フェス",
      "venue": "名古屋 今池 THE BOTTOM LINE（愛知県）",
      "source_url": "https://www.jailhouse.jp/event/nenmatsugig-2026/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
     },
     {
@@ -28237,6 +28389,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    },
+    {
      "date": "2027-01-09",
      "title": "YAMATO spirit フェス（1/9）",
      "kind": "フェス",
@@ -28316,6 +28476,14 @@
   "愛内里菜": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    },
     {
      "date": "2027-01-10",
      "title": "YAMATO spirit フェス（1/10）",
@@ -30651,19 +30819,27 @@
    "events": [
     {
      "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "title": "I ROCKS 2027（4/16）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
     },
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
     }
    ]
   },
@@ -30671,20 +30847,12 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -30693,40 +30861,11 @@
    "events": [
     {
      "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "title": "I ROCKS 2027（4/16）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
-    }
-   ]
-  },
-  "DJ ガッツいわせ with スベリィ・マーキュリー": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -30735,19 +30874,11 @@
    "events": [
     {
      "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "title": "I ROCKS 2027（4/16）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -30755,20 +30886,12 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027",
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
-    },
-    {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
-     "kind": "フェス",
-     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
     }
    ]
   },
@@ -31487,6 +31610,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-14",
+     "title": "RUMBLE×JAG 2027（3/14）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
      "confidence": "high"
     }
    ]
@@ -32488,12 +32619,20 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-16",
-     "title": "I ROCKS 2027（04/16〜04/18のいずれか）",
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
      "kind": "フェス",
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
-     "source_url": "https://natalie.mu/music/news/699154",
-     "confidence": "low"
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
     }
    ]
   },
@@ -33583,6 +33722,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
+    {
      "date": "2027-02-28",
      "title": "ONE WEEK WONDER",
      "kind": "フェス",
@@ -34093,6 +34240,14 @@
      "kind": "フェス",
      "venue": "郡山 #9／PEAK ACTION／M&J（福島県）",
      "source_url": "https://livepocket.jp/e/shikarock",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
     }
    ]
@@ -34667,6 +34822,14 @@
   "NaCl": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
     {
      "date": "2027-02-06",
      "title": "でらロックフェスティバル（2/6）",
@@ -41946,6 +42109,14 @@
      "venue": "CONVEX岡山（岡山県）",
      "source_url": "https://eightballfestival.jp/artist/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-29",
+     "title": "Far East Union: RETURNS（東京）",
+     "kind": "フェス",
+     "venue": "Zepp DiverCity (TOKYO)（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/monoeyes_mexican_standoff_tour_2027.php",
+     "confidence": "high"
     }
    ]
   },
@@ -42458,6 +42629,14 @@
      "confidence": "low"
     },
     {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-07",
      "title": "J-WAVE TOKYO GUITAR JAMBOREE（3/7）",
      "kind": "フェス",
@@ -42529,6 +42708,14 @@
      "venue": "INTEX OSAKA（大阪）",
      "source_url": "https://festival-life.com/170530",
      "confidence": "low"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -42555,6 +42742,14 @@
      "venue": "INTEX OSAKA（大阪）",
      "source_url": "https://festival-life.com/170530",
      "confidence": "low"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -42659,6 +42854,14 @@
   "IrisaVior": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
     {
      "date": "2027-03-13",
      "title": "TENJIN ONTAQ（3/13）",
@@ -42824,6 +43027,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
+    {
      "date": "2027-03-21",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/21）",
      "kind": "フェス",
@@ -42948,6 +43159,14 @@
   "YONA YONA WEEKENDERS": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-02-06",
+     "title": "ESSLECTION",
+     "kind": "フェス",
+     "venue": "WWW X（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    },
     {
      "date": "2027-03-20",
      "title": "SANUKI ROCK COLOSSEUM 2027（3/20）",
@@ -43907,6 +44126,14 @@
      "venue": "INTEX大阪（大阪）",
      "source_url": "https://skream.jp/news/2026/12/fm802_radio_crazy_yutori_conton_candy_nakigoto.php",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -43920,6 +44147,14 @@
      "venue": "INTEX大阪（大阪）",
      "source_url": "https://skream.jp/news/2026/12/fm802_radio_crazy_yutori_conton_candy_nakigoto.php",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -43932,6 +44167,14 @@
      "kind": "フェス",
      "venue": "INTEX大阪（大阪）",
      "source_url": "https://skream.jp/news/2026/12/fm802_radio_crazy_yutori_conton_candy_nakigoto.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
      "confidence": "high"
     }
    ]
@@ -45407,6 +45650,1865 @@
      "kind": "フェス",
      "venue": "Spotify O-EAST ほか（東京）",
      "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DJ RYOW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "¥ellow Bucks": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "RUMBLE×JAG 2027（3/13）",
+     "kind": "フェス",
+     "venue": "Aichi Sky Expo 展示ホールA（愛知県）",
+     "source_url": "https://rumble-jag.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Anna": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-16",
+     "title": "I ROCKS 2027（4/16）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "こぴ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-16",
+     "title": "I ROCKS 2027（4/16）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The Gentle Flower.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-16",
+     "title": "I ROCKS 2027（4/16）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "村松拓（Nothing's Carved In Stone / ABSTRACT MASH / とまとくらぶ）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "I ROCKS 2027（4/17）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "UNCHAIN": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "片平里菜": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SHAKALABBITS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LEGO BIG MORL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "I ROCKS 2027（4/18）",
+     "kind": "フェス",
+     "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
+     "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OAU": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "RADIO CRAZY（12/28）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "FIRE EX.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-29",
+     "title": "Far East Union: RETURNS（東京）",
+     "kind": "フェス",
+     "venue": "Zepp DiverCity (TOKYO)（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/monoeyes_mexican_standoff_tour_2027.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "THORNAPPLE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-29",
+     "title": "Far East Union: RETURNS（東京）",
+     "kind": "フェス",
+     "venue": "Zepp DiverCity (TOKYO)（東京都）",
+     "source_url": "https://skream.jp/news/2026/12/monoeyes_mexican_standoff_tour_2027.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "楠木ともり": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（3/13）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "赤﨑千夏": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "福原綾香": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ZAQ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "牧野由依": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "田村睦心": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "安野希世乃": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "伊織もえ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "アプリファクトリーはるni presents Wazze!かごちなフェスⅡ（出演日は後日発表）",
+     "kind": "フェス",
+     "venue": "ライカ南国ホール（鹿児島県）",
+     "source_url": "https://spice.eplus.jp/articles/351306",
+     "confidence": "high"
+    }
+   ]
+  },
+  "cero": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TANQUA WATER": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "早瀬直久": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "蔡忠浩": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "磯野くん（YONA YONA WEEKENDERS）": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ACO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "阿部芙蓉美": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-22",
+     "title": "POP PRISM SHINJUKU",
+     "kind": "フェス",
+     "venue": "新宿文化センター 大ホール・小ホール（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4602230001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "エレクトロニコス・ファンタスティコス！": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "KYOTOPHONIE 2027 春（4/17）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ペドロ・ウィンター": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "KYOTOPHONIE 2027 春（4/17）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ジョスラン・ミエニエル": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "KYOTOPHONIE 2027 春（4/18）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "U-zhaan": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "KYOTOPHONIE 2027 春（4/18）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "古舘健": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "KYOTOPHONIE 2027 春（4/18）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中山晃子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-18",
+     "title": "KYOTOPHONIE 2027 春（4/18）",
+     "kind": "フェス",
+     "venue": "国立京都国際会館（ICC京都）、京都コンサートホール、CLUB METRO ほか（京都府）",
+     "source_url": "https://festival-life.com/170788",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Ar_kcy": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Nextarts": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MAZZO.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Titanic Swan": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "IBUKI": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ノグチアサヒ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "江守人也": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TRY D": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Arcadia": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "STELLA☆MEMORIE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "電脳空間": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "フログレット": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "島村優輝": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "プレーメン特攻隊": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "vivi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "AS undecide": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "RisGrasyu": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "SAGAMIHARA ROCK FESTIVAL",
+     "kind": "フェス",
+     "venue": "相模原市民会館ホール（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Almi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Baby Canta": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Belleyes": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "COX2": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Khamai Leon(OHBtrio)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Laica": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "malord": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "melto": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Nape": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Olive Automatic Door": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "shallm": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "wagamama": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "WHIMSY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "yoursヅ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "あのと": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "雨烏(Amagaras)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "宇宙団": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ガラスの靴は落とさない": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "伽乱堂": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "久遠": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "海月にさされたら": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "だてぃが": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "冷たいのんのん": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中島寂": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "百円音盤(100YEN RECORD)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ミスフィットプラネット": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "魅力女。": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ゆとりくん": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "揺らいで凪": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "夜々": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ろっくとぱんく": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "VUW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Dr.Musica": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Abspann": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Boston terrier": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "CHARMING FREAKS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DawnLuLu": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "dot10": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Kanon": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "katawara": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Kucci": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "mugi band": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OKOJO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Old Shoe's": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "QLQ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TORO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "一寸先闇バンド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "大宮陽和": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "みゆな": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "結美": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "六花(Licca)": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Strangers Inc.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "masa": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LADY OCEAN": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MONICA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Navy HERETIC": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "tokki": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "弁天ランド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "琳子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "95": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-17",
+     "title": "Melody Line 〜はじまりのうた〜",
+     "kind": "フェス",
+     "venue": "新宿歌舞伎町の複数会場（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "AFRO PARKER": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-06",
+     "title": "ESSLECTION",
+     "kind": "フェス",
+     "venue": "WWW X（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "西恵利香": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-06",
+     "title": "ESSLECTION",
+     "kind": "フェス",
+     "venue": "WWW X（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "wnfu": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-06",
+     "title": "ESSLECTION",
+     "kind": "フェス",
+     "venue": "WWW X（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+     "confidence": "high"
+    }
+   ]
+  },
+  "青山テルマ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "おお雨": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "木山裕策": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "K": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SAM・ETSU・CHIHARU・DJ KOO from TRF": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ピコ太郎": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "hitomi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "moumoon": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "May J.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LiLiCo": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-15",
+     "title": "LIVE EMPOWER CHILDREN",
+     "kind": "フェス",
+     "venue": "東京国際フォーラム ホールA（東京都）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7#s43",
+     "confidence": "high"
+    }
+   ]
+  },
+  "いとしのエリーズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ダンセ★マンBAND": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LOTOS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "米来CLUB": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "X KOGURE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "gLove": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "雷飢魔II": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "CHAOS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ROXY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "てらるかんぱにー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中森まみ菜": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "N.Kiyotako & ALPHA TRIBE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BIG GAME 27": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "邦楽トリバンフェスティバル",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s78",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SHY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    }
+   ]
+  },
+  "高橋ジョージ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Tama": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    }
+   ]
+  },
+  "nobodyknows+": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ハジ→": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
+     "confidence": "high"
+    }
+   ]
+  },
+  "FIELD OF VIEW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-08",
+     "title": "A'nimyk WONDER LIVE",
+     "kind": "フェス",
+     "venue": "CLUB CITTA'（神奈川県）",
+     "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
      "confidence": "high"
     }
    ]
