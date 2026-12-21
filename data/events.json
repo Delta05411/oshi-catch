@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:12:00+09:00",
+ "updated": "2026-12-22T07:10:02+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -46,17 +46,6 @@
   "SixTONES"
  ],
  "events": [
-  {
-   "artist": "Age Factory",
-   "date": "2026-12-21",
-   "title": "ANORAK! presents FINGERS CROSSED Tour 2026 AFTER PARTY（清水英介がDJで出演。バンドの出演ではない）",
-   "kind": "その他",
-   "venue": "奈良 HAOH（奈良県）",
-   "with": "【LIVE】aryy / Maphie / teemaeda 【DJ】EisukeShimizu ほか",
-   "sale_info": "2,000円(+1DRINK / 当日のみ) 22:00開始",
-   "source_url": "https://agefactory.biz/",
-   "confidence": "high"
-  },
   {
    "artist": "SiM",
    "date": "2026-12-22",
@@ -928,6 +917,27 @@
    ]
   },
   {
+   "artist": "[Alexandros]",
+   "date": "2026-12-26",
+   "title": "磯部寛之「ヒロによるヒロの為の絵心向上教室 卒業展示会」",
+   "kind": "イベント",
+   "venue": "原宿スペース（東京）",
+   "ticket_name": "通常入場券（CREW・MOBILE会員先着）",
+   "ticket_url": "https://alexandros.jp/contents/1140058",
+   "sale_info": "1,100円（税込）・30分ごとの時間指定制・再入場不可。11:00〜19:00（最終入場18:00）。12/26〜12/29の4日間",
+   "sales": [
+    {
+     "label": "通常入場券 CREW・MOBILE会員先着",
+     "start": "2026-12-21",
+     "end": "2026-12-25",
+     "url": "https://alexandros.jp/contents/1140058",
+     "note": "12/21 12:00〜来場日の前日23:59。1会員各日1枠・2枚まで"
+    }
+   ],
+   "source_url": "https://alexandros.jp/contents/1140058",
+   "confidence": "high"
+  },
+  {
    "artist": "Age Factory",
    "date": "2026-12-27",
    "title": "COUNTDOWN JAPAN 26/27（12/27）",
@@ -1248,6 +1258,27 @@
      "note": "12:00〜23:59（予定）"
     }
    ]
+  },
+  {
+   "artist": "[Alexandros]",
+   "date": "2026-12-27",
+   "title": "磯部寛之「ヒロによるヒロの為の絵心向上教室 卒業展示会」",
+   "kind": "イベント",
+   "venue": "原宿スペース（東京）",
+   "ticket_name": "通常入場券（CREW・MOBILE会員先着）",
+   "ticket_url": "https://alexandros.jp/contents/1140058",
+   "sale_info": "1,100円（税込）・30分ごとの時間指定制・再入場不可。11:00〜19:00（最終入場18:00）。12/26〜12/29の4日間",
+   "sales": [
+    {
+     "label": "通常入場券 CREW・MOBILE会員先着",
+     "start": "2026-12-21",
+     "end": "2026-12-26",
+     "url": "https://alexandros.jp/contents/1140058",
+     "note": "12/21 12:00〜来場日の前日23:59"
+    }
+   ],
+   "source_url": "https://alexandros.jp/contents/1140058",
+   "confidence": "high"
   },
   {
    "artist": "04 Limited Sazabys",
@@ -1912,6 +1943,27 @@
    "ticket_url": "https://eplus.jp/sf/word/0000062761",
    "sale_info": "R STAGE 18:20〜（FM802&怒髪天 presents レディクレ歌合戦の枠）。同日の TenTwenty としての出演とは別枠",
    "source_url": "https://spice.eplus.jp/articles/351071",
+   "confidence": "high"
+  },
+  {
+   "artist": "[Alexandros]",
+   "date": "2026-12-28",
+   "title": "磯部寛之「ヒロによるヒロの為の絵心向上教室 卒業展示会」",
+   "kind": "イベント",
+   "venue": "原宿スペース（東京）",
+   "ticket_name": "通常入場券（CREW・MOBILE会員先着）",
+   "ticket_url": "https://alexandros.jp/contents/1140058",
+   "sale_info": "1,100円（税込）・30分ごとの時間指定制・再入場不可。11:00〜19:00（最終入場18:00）。12/26〜12/29の4日間",
+   "sales": [
+    {
+     "label": "通常入場券 CREW・MOBILE会員先着",
+     "start": "2026-12-21",
+     "end": "2026-12-27",
+     "url": "https://alexandros.jp/contents/1140058",
+     "note": "12/21 12:00〜来場日の前日23:59"
+    }
+   ],
+   "source_url": "https://alexandros.jp/contents/1140058",
    "confidence": "high"
   },
   {
@@ -5318,6 +5370,20 @@
      "end": "2026-11-11",
      "url": "https://w.pia.jp/s/thekebabs27oss/",
      "note": "11/5 18:00〜11/11 23:59"
+    },
+    {
+     "label": "抽選◆公式プレオーダー（e+）",
+     "start": "2026-12-01",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030079P021001?P1=0175",
+     "note": "12/1 12:00〜12/6 18:00"
+    },
+    {
+     "label": "抽選2次プレオーダー（e+）",
+     "start": "2026-12-08",
+     "end": "2026-12-14",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030079P021001?P1=0175",
+     "note": "12/8 12:00〜12/14 23:59"
     }
    ],
    "source_url": "https://kebabsband.com/live/93549/",
@@ -6170,6 +6236,13 @@
      "end": "2026-11-11",
      "url": "https://w.pia.jp/s/thekebabs27oss/",
      "note": "受付終了"
+    },
+    {
+     "label": "抽選◆公式プレオーダー（e+）",
+     "start": "2026-12-01",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030078P021001?P1=0175",
+     "note": "12/1 12:00〜12/6 18:00"
     }
    ],
    "ticket_name": "チケットぴあ",
@@ -6588,6 +6661,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/v/agefactory27hp/",
      "note": "受付終了。一般発売日は未確認"
+    },
+    {
+     "label": "オフィシャル2次先行（抽選）",
+     "start": "2026-12-21",
+     "end": "2027-01-13",
+     "url": "https://w.pia.jp/v/agefactory27hp2/",
+     "note": "12/21 22:00～1/13 23:59"
     }
    ],
    "source_url": "https://agefactory.biz/",
@@ -7000,6 +7080,17 @@
    "confidence": "high"
   },
   {
+   "artist": "Age Factory",
+   "date": "2027-02-14",
+   "title": "NOT WONK Presents “BEING THERE 10.5” supported by club SONIC iwaki",
+   "kind": "対バン",
+   "venue": "club SONIC iwaki（福島県）",
+   "with": "NOT WONK / to overflow evidence",
+   "sale_info": "4,500円／開場16:00・開演16:30",
+   "source_url": "https://agefactory.biz/content/content.json",
+   "confidence": "high"
+  },
+  {
    "artist": "SiM",
    "date": "2027-02-15",
    "title": "SiM HOOMAN AFTER ALL World Tour",
@@ -7036,6 +7127,12 @@
      "end": "2026-11-11",
      "url": "https://w.pia.jp/s/thekebabs27oss/",
      "note": "11/5 18:00〜11/11 23:59"
+    },
+    {
+     "label": "抽選◆公式プレオーダー（e+）",
+     "start": "2026-12-01",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030077P021001?P1=0175"
     }
    ],
    "ticket_name": "チケットぴあ",
@@ -7198,6 +7295,20 @@
      "end": "2026-11-11",
      "url": "https://w.pia.jp/s/thekebabs27oss/",
      "note": "11/5 18:00〜11/11 23:59"
+    },
+    {
+     "label": "抽選◆公式プレオーダー（e+）",
+     "start": "2026-12-01",
+     "end": "2026-12-06",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030076P021001?P1=0175",
+     "note": "12/1 12:00〜12/6 18:00"
+    },
+    {
+     "label": "抽選プレオーダー（e+）",
+     "start": "2026-12-19",
+     "end": "2026-12-24",
+     "url": "https://eplus.jp/sf/detail/2807570001-P0030076P021001?P1=0175",
+     "note": "12/19 12:00〜12/24 23:59"
     }
    ],
    "ticket_name": "チケットぴあ",
@@ -7395,6 +7506,13 @@
      "end": "2026-12-06",
      "url": "https://w.pia.jp/v/agefactory27hp/",
      "note": "受付終了。一般発売日は未確認"
+    },
+    {
+     "label": "オフィシャル2次先行（抽選）",
+     "start": "2026-12-21",
+     "end": "2027-01-13",
+     "url": "https://w.pia.jp/v/agefactory27hp2/",
+     "note": "12/21 22:00～1/13 23:59"
     }
    ],
    "source_url": "https://agefactory.biz/",
@@ -12797,6 +12915,27 @@
    "confidence": "high"
   },
   {
+   "artist": "ハルカミライ",
+   "date": "2027-04-21",
+   "title": "ハルカミライ「ヨーロー劇場 - futures2 -」",
+   "kind": "ワンマン",
+   "venue": "日本武道館（東京）",
+   "ticket_name": "MS先行（MEMBERSHIP先行）",
+   "ticket_url": "https://www.harukamirai.com/feature/83178726796e354cf6adac2fd07aae3_4016a09b27f147af06f367cd31272ecc",
+   "sale_info": "一般指定席 7,777円／着席指定席 7,777円。開場18:00／開演19:00",
+   "sales": [
+    {
+     "label": "MS先行（MEMBERSHIP先行）",
+     "start": "2026-12-21",
+     "end": "2026-12-27",
+     "url": "https://www.harukamirai.com/feature/83178726796e354cf6adac2fd07aae3_4016a09b27f147af06f367cd31272ecc",
+     "note": "12/21 20:00〜12/27 23:59"
+    }
+   ],
+   "source_url": "https://www.harukamirai.com/news/detail/1385",
+   "confidence": "high"
+  },
+  {
    "artist": "Mrs. GREEN APPLE",
    "date": "2027-04-22",
    "title": "Harmony2",
@@ -16027,7 +16166,16 @@
    "venue": "モリコロパーク（愛知）",
    "sale_info": "主催フェス。開場9:30／開演11:00／終演19:00（予定）。一般11,000円・U-18 7,000円（オリジナル特典付きは一般13,000円・U-18 9,000円）。両日開催、公式NEWS 2026-12-20「開催決定」",
    "source_url": "https://www.04limitedsazabys.com/schedule",
-   "confidence": "high"
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "YON TOWN先行",
+     "start": "2026-12-20",
+     "end": "2027-01-11",
+     "url": "https://www.04limitedsazabys.com/news/detail/2489",
+     "note": "12/20 20:00〜1/11 23:59。YON TOWN会員限定"
+    }
+   ]
   },
   {
    "date": "2027-06-19",
@@ -16067,7 +16215,16 @@
    "venue": "モリコロパーク（愛知）",
    "sale_info": "主催フェス。開場9:30／開演11:00／終演19:00（予定）。一般11,000円・U-18 7,000円（オリジナル特典付きは一般13,000円・U-18 9,000円）。両日開催、公式NEWS 2026-12-20「開催決定」",
    "source_url": "https://www.04limitedsazabys.com/schedule",
-   "confidence": "high"
+   "confidence": "high",
+   "sales": [
+    {
+     "label": "YON TOWN先行",
+     "start": "2026-12-20",
+     "end": "2027-01-11",
+     "url": "https://www.04limitedsazabys.com/news/detail/2489",
+     "note": "12/20 20:00〜1/11 23:59。YON TOWN会員限定"
+    }
+   ]
   },
   {
    "artist": "[Alexandros]",
@@ -17155,7 +17312,7 @@
    "venue": "LaLa arena TOKYO-BAY（千葉）",
    "ticket_name": "ローソンチケット",
    "ticket_url": "https://l-tike.com/triangle2027/",
-   "sale_info": "7/31・8/1のどちらか1日に出演（日割りは後日発表）",
+   "sale_info": "7/31・8/1のどちらか1日に出演（日割りは後日発表） ※出演日は7/31・8/1のどちらか後日発表（公式）",
    "sales": [
     {
      "label": "オフィシャル3次先行",
@@ -17211,7 +17368,7 @@
    "venue": "LaLa arena TOKYO-BAY（千葉）",
    "ticket_name": "ローソンチケット",
    "ticket_url": "https://l-tike.com/triangle2027/",
-   "sale_info": "7/31・8/1のどちらか1日に出演（日割りは後日発表）",
+   "sale_info": "7/31・8/1のどちらか1日に出演（日割りは後日発表） ※7/31・8/1の2日間開催。出演日は未確認",
    "sales": [
     {
      "label": "オフィシャル3次先行",
@@ -19046,7 +19203,7 @@
     "365°"
    ],
    "source_url": "https://idol-xmas-fes.com/",
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "venue": "横浜アリーナ",
    "official_url": "https://idol-xmas-fes.com/",
    "ticket_name": "ローチケ・イープラス",
@@ -19297,7 +19454,7 @@
     "みきまりあ",
     "meiyo"
    ],
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "sales": [
     {
      "label": "第1次抽選先行",
@@ -19548,7 +19705,7 @@
    "pref": "東京",
    "status": "lineup",
    "source_url": "https://festival-life.com/169100",
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "lineup": [
     "ACIDMAN",
     "Survive Said The Prophet",
@@ -19744,7 +19901,7 @@
     "OAU",
     "羊文学"
    ],
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "sales": [
     {
      "label": "オフィシャル3次抽選",
@@ -20548,7 +20705,7 @@
     "ねぐせ。"
    ],
    "status": "lineup",
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "source_url": "https://www.beatphoenix.com/",
    "note": "公式の出演は上記8組（既存6組より増）",
    "venue": "フェニックス・プラザ エルピス大ホール",
@@ -20943,7 +21100,7 @@
     "Shingo Takahashi"
    ],
    "status": "lineup",
-   "lineup_checked": "2026-12-18",
+   "lineup_checked": "2026-12-22",
    "image": "https://flows-jp.com/img/og_26.png?v=20261010",
    "ticket_url": "https://flows.zaiko.io/item/385433",
    "sales": []
@@ -21059,7 +21216,7 @@
    "pref": "愛知",
    "status": "lineup",
    "source_url": "https://www.ragnet.co.jp/rock-festival",
-   "lineup_checked": "2026-12-14",
+   "lineup_checked": "2026-12-22",
    "official_url": "https://www.ctv.co.jp/rockwave2026/",
    "lineup": [
     "INGRY'S(前島正義・永島浩之)",
@@ -21158,7 +21315,7 @@
    "source_url": "https://kai-you.net/article/96807",
    "venue": "有明アリーナ",
    "note": "RAPSTAR 2026 FINALSを含む。13:00開場／14:00開演。Sonsiは出演キャンセル、代わりにVERRY SMoLが出演（12/5報道）。12/16に公式が追加出演者を発表したが、画像のみで名前を読み取れず（12/19）",
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "official_url": "https://rapstar-abema.com/",
    "ticket_name": "ローチケ",
    "ticket_url": "https://l-tike.com/starz2026/",
@@ -21182,6 +21339,12 @@
      "start": "2026-11-21",
      "url": "https://l-tike.com/starz2026/",
      "note": "12:00〜。締切の記載なし"
+    },
+    {
+     "label": "一般先着",
+     "start": "2026-11-21",
+     "url": "https://rapstar-abema.com/",
+     "note": "12:00〜"
     }
    ],
    "image": "https://rapstar-abema.com/img_common/fbimg2026b.png",
@@ -21362,7 +21525,7 @@
    "venue": "NNF-Nukata Nature Field（愛知県）",
    "status": "unknown",
    "source_url": "https://festival-life.com/festival/aufbooth_2026-2",
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "note": "会場住所：愛知県岡崎市石原町宮ノ入30（festival-life 掲載）。告知は主催のX・Instagramのみで公式サイトは見当たらない。出演者はぴあ・festival-life とも記載なし（2026-12-14）",
    "lineup": [],
    "ticket_name": "チケットぴあ",
@@ -21416,7 +21579,7 @@
    "ticket_url": "https://eplus.jp/54th-1231/",
    "source_url": "https://gekirock.com/news/2026/11/54th_new_year_rock_festival_1st_lineup.php",
    "note": "第1弾",
-   "lineup_checked": "2026-12-18",
+   "lineup_checked": "2026-12-22",
    "image": "https://static.wixstatic.com/media/1f651b_fc1737d63cbd40518763102d1cc5e3c9%7Emv2.png/v1/fit/w_2500,h_1330,al_c/1f651b_fc1737d63cbd40518763102d1cc5e3c9%7Emv2.png",
    "sales": [
     {
@@ -21470,6 +21633,12 @@
      "start": "2026-11-16",
      "url": "https://www.newyearrockfestival.com/",
      "note": "イープラスでも販売中"
+    },
+    {
+     "label": "ぴあ・ローチケ 一般発売",
+     "start": "2026-11-16",
+     "url": "https://www.newyearrockfestival.com/",
+     "note": "12:00〜"
     }
    ]
   },
@@ -21533,10 +21702,17 @@
      "start": "2026-11-14",
      "end": "2026-11-29",
      "url": "https://www.liquidroom.net/schedule/lr_nyp2027_20261231"
+    },
+    {
+     "label": "先着先行",
+     "start": "2026-11-14",
+     "end": "2026-11-29",
+     "url": "https://www.liquidroom.net/schedule/lr_nyp2027_20261231",
+     "note": "6,000円"
     }
    ],
    "source_url": "https://www.liquidroom.net/schedule/lr_nyp2027_20261231",
-   "lineup_checked": "2026-12-18",
+   "lineup_checked": "2026-12-22",
    "image": "https://www.liquidroom.net/wp-content/uploads/2026/11/NYF2026LR_A01.jpeg",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/4631590001-P0030001",
@@ -21707,7 +21883,7 @@
    ]
   },
   {
-   "lineup_checked": "2026-12-21",
+   "lineup_checked": "2026-12-22",
    "name": "徳島カウントダウン2027",
    "start": "2026-12-31",
    "end": "2027-01-01",
@@ -34008,13 +34184,13 @@
  "artist_status": {
   "Hi-STANDARD": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "Mrs. GREEN APPLE": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "back number": {
    "state": "ok",
@@ -34023,8 +34199,8 @@
   },
   "04 Limited Sazabys": {
    "state": "ok",
-   "checked": "2026-12-20T20:10:15+09:00",
-   "news_checked": "2026-12-20T20:10:15+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "ELLEGARDEN": {
    "state": "ok",
@@ -34075,38 +34251,38 @@
   },
   "ROTTENGRAFFTY": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "SiM": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "[Alexandros]": {
    "state": "ok",
-   "checked": "2026-12-20T20:10:15+09:00",
-   "news_checked": "2026-12-20T20:10:15+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-12-20T20:10:15+09:00",
-   "news_checked": "2026-12-20T20:10:15+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "a flood of circle": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "THE KEBABS": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "coldrain": {
    "state": "ok",
-   "checked": "2026-12-20T20:10:15+09:00",
-   "news_checked": "2026-12-20T20:10:15+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "TenTwenty": {
    "state": "ok",
@@ -34120,8 +34296,8 @@
   },
   "ハルカミライ": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "UNISON SQUARE GARDEN": {
    "state": "no_events",
@@ -34191,9 +34367,9 @@
    "news_checked": "2026-12-21T07:09:09+09:00"
   },
   "Bro.KORN": {
-   "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "state": "no_events",
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "ブラザートム": {
    "state": "ok",
@@ -34207,8 +34383,8 @@
   },
   "Age Factory": {
    "state": "ok",
-   "checked": "2026-12-18T20:23:10+09:00",
-   "news_checked": "2026-12-18T20:23:10+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   },
   "go!go!vanillas": {
    "state": "ok",
@@ -34222,8 +34398,8 @@
   },
   "SixTONES": {
    "state": "ok",
-   "checked": "2026-12-19T07:07:29+09:00",
-   "news_checked": "2026-12-19T07:07:29+09:00"
+   "checked": "2026-12-22T07:10:02+09:00",
+   "news_checked": "2026-12-22T07:10:02+09:00"
   }
  }
 }
