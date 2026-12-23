@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:24:00+09:00",
+ "updated": "2026-12-24T07:13:26+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -44,6 +44,14 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "Tank-top Festival 2027（5/9）",
+     "kind": "フェス",
+     "venue": "志摩スペイン村パルケエスパーニャ（三重県）",
+     "source_url": "https://yabaitshirtsyasan.com/news/299931/",
      "confidence": "high"
     }
    ]
@@ -290,6 +298,14 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
      "confidence": "high"
     }
    ]
@@ -1265,6 +1281,22 @@
      "venue": "LaLa arena TOKYO-BAY（千葉県）",
      "source_url": "https://triangle-official.jp/kanto/artists/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-06-19",
+     "title": "YON FES 2027（6/19）",
+     "kind": "フェス",
+     "venue": "モリコロパーク（愛・地球博記念公園）",
+     "source_url": "https://festival-life.com/festival/yon_fes_2027",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "YON FES 2027（6/20）",
+     "kind": "フェス",
+     "venue": "モリコロパーク（愛・地球博記念公園）",
+     "source_url": "https://festival-life.com/festival/yon_fes_2027",
+     "confidence": "high"
     }
    ]
   },
@@ -1518,6 +1550,14 @@
      "kind": "フェス",
      "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
      "confidence": "high"
     }
    ]
@@ -2745,6 +2785,14 @@
      "venue": "幕張メッセ（千葉）",
      "source_url": "https://festival-life.com/168983",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-29",
+     "title": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（河口湖）（5/29）",
+     "kind": "フェス",
+     "venue": "河口湖ステラシアター（山梨県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000099.000054342.html",
+     "confidence": "high"
     }
    ]
   },
@@ -3191,6 +3239,14 @@
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "MEGA VEGAS 2027（3/20）",
+     "kind": "フェス",
+     "venue": "神戸ワールド記念ホール（兵庫県）",
+     "source_url": "https://megavegas.jp/",
+     "confidence": "high"
     }
    ]
   },
@@ -3800,6 +3856,14 @@
      "venue": "メガネのイタガキ文化ホール伊勢崎（伊勢崎市文化会館）（群馬県）",
      "source_url": "https://www.irocks.jp/IROCKS2027/news/5248/",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -3852,6 +3916,14 @@
      "kind": "フェス",
      "venue": "LaLa arena TOKYO-BAY（千葉県）",
      "source_url": "https://triangle-official.jp/kanto/artists/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "Tank-top Festival 2027（5/9）",
+     "kind": "フェス",
+     "venue": "志摩スペイン村パルケエスパーニャ（三重県）",
+     "source_url": "https://yabaitshirtsyasan.com/news/299931/",
      "confidence": "high"
     }
    ]
@@ -4335,20 +4407,20 @@
      "venue": "東扇島東公園 特設会場（神奈川）",
      "source_url": "https://deadpopfest.com/artist/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "MEGA VEGAS 2027（3/21）",
+     "kind": "フェス",
+     "venue": "神戸ワールド記念ホール（兵庫県）",
+     "source_url": "https://megavegas.jp/",
+     "confidence": "high"
     }
    ]
   },
   "Adult family": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
-     "confidence": "high"
-    },
     {
      "date": "2027-02-06",
      "title": "でらロックフェスティバル（2/6）",
@@ -5098,6 +5170,14 @@
      "kind": "フェス",
      "venue": "志摩スペイン村（三重）",
      "source_url": "https://natalie.mu/music/news/684927",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-11",
+     "title": "サバフェス Vol.5",
+     "kind": "フェス",
+     "venue": "TACHIKAWA STAGE GARDEN（東京都）",
+     "source_url": "https://sabafes.com/",
      "confidence": "high"
     }
    ]
@@ -6224,14 +6304,6 @@
    "aliases": [],
    "events": [
     {
-     "date": "2026-12-28",
-     "title": "NEW HORIZON FEST",
-     "kind": "フェス",
-     "venue": "TOYOTA ARENA TOKYO（東京）",
-     "source_url": "https://eplus.jp/new-horizon-fest/",
-     "confidence": "high"
-    },
-    {
      "date": "2027-03-13",
      "title": "RUMBLE×JAG 2027（出演日は後日発表）",
      "kind": "フェス",
@@ -6387,8 +6459,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -7897,6 +7969,14 @@
      "venue": "幕張メッセ（千葉県）",
      "source_url": "https://countdownjapan.jp/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-22",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/22）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
     }
    ]
   },
@@ -8288,8 +8368,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -8780,8 +8860,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -9449,8 +9529,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -9506,14 +9586,6 @@
   "月追う彼方": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
-     "confidence": "high"
-    },
     {
      "date": "2027-02-07",
      "title": "でらロックフェスティバル（2/7）",
@@ -9927,6 +9999,14 @@
      "kind": "フェス",
      "venue": "INTEX OSAKA（大阪府）",
      "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "LOOP at itoshima",
+     "kind": "フェス",
+     "venue": "糸島市前原エリア7店舗（Dishes／bistro vines／music bar en／ARGO／庭 GARDEN／SHARE MY BASE／前原カラオケセンター）（福岡県）",
+     "source_url": "https://www.nakamurakeishi.com/live",
      "confidence": "high"
     }
    ]
@@ -11866,6 +11946,14 @@
      "venue": "shibuya eggman（東京都）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -12941,6 +13029,14 @@
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://anisama.tv/2027/fukuoka/",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
     }
    ]
   },
@@ -13673,6 +13769,14 @@
      "venue": "TOYOTA ARENA TOKYO（東京都）",
      "source_url": "https://www.thefirsttimes.jp/news/0000909966/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-22",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/22）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
     }
    ]
   },
@@ -14290,8 +14394,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -14947,8 +15051,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -14999,19 +15103,6 @@
    ]
   },
   "KYONO BAND": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "54th NEW YEAR ROCK FESTIVAL 2026-2027",
-     "kind": "フェス",
-     "venue": "SHIBUYA PLEASURE PLEASURE（東京）",
-     "source_url": "https://gekirock.com/news/2026/11/54th_new_year_rock_festival_1st_lineup.php",
-     "confidence": "high"
-    }
-   ]
-  },
-  "キングギドラ": {
    "aliases": [],
    "events": [
     {
@@ -15279,6 +15370,14 @@
      "kind": "フェス",
      "venue": "台中・清水鰲峰山運動公園（台湾）",
      "source_url": "https://natalie.mu/music/news/696450",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-31",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/31）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
      "confidence": "high"
     }
    ]
@@ -15709,8 +15808,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -16293,8 +16392,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -16414,8 +16513,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -17127,6 +17226,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
     }
    ]
   },
@@ -17621,8 +17728,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -17651,6 +17758,14 @@
      "venue": "横浜赤レンガ倉庫（神奈川県）",
      "source_url": "https://greenroom.jp",
      "confidence": "low"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -17950,43 +18065,9 @@
     }
    ]
   },
-  "梵": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Hyuga": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
-     "confidence": "high"
-    }
-   ]
-  },
   "pug": {
    "aliases": [],
    "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
-     "confidence": "high"
-    },
     {
      "date": "2027-01-14",
      "title": "PUNK IN WINTER 2027",
@@ -18001,19 +18082,6 @@
      "kind": "フェス",
      "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）（東京都）",
      "source_url": "https://tokyo.mihoudai.jp/artists/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Lucky Age": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-23",
-     "title": "RED HOME PARTY（12/23）",
-     "kind": "フェス",
-     "venue": "LIVE SQUARE 2nd LINE（大阪府）",
-     "source_url": "https://spice.eplus.jp/articles/350189",
      "confidence": "high"
     }
    ]
@@ -20365,6 +20433,14 @@
      "venue": "横浜アリーナ（神奈川県）",
      "source_url": "https://idol-xmas-fes.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-09",
+     "title": "ニューイヤーだよ！六本木アイドルフェスティバル",
+     "kind": "フェス",
+     "venue": "EX THEATER ROPPONGI（東京都）",
+     "source_url": "https://asis-official.com/schedule/live-2027-0109/",
+     "confidence": "high"
     }
    ]
   },
@@ -20406,6 +20482,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -20606,6 +20690,14 @@
      "kind": "フェス",
      "venue": "CLUB CITTA'（神奈川県）",
      "source_url": "https://ukinc-official.com/2026/12/14/animyk-02/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-09",
+     "title": "ニューイヤーだよ！六本木アイドルフェスティバル",
+     "kind": "フェス",
+     "venue": "EX THEATER ROPPONGI（東京都）",
+     "source_url": "https://asis-official.com/schedule/live-2027-0109/",
      "confidence": "high"
     }
    ]
@@ -21615,8 +21707,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21699,8 +21791,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21720,8 +21812,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21741,8 +21833,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21831,8 +21923,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21881,8 +21973,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -21902,8 +21994,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -22264,6 +22356,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/17）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -24283,6 +24383,14 @@
      "venue": "ゼビオアリーナ仙台（宮城）",
      "source_url": "https://grapecom.jp/information/news/kanofes2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-23",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/23）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
     }
    ]
   },
@@ -25352,6 +25460,14 @@
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
     }
    ]
   },
@@ -25875,8 +25991,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -26451,6 +26567,14 @@
      "venue": "クリエイティブセンター大阪（大阪府）",
      "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
      "confidence": "low"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -26498,6 +26622,14 @@
      "venue": "クリエイティブセンター大阪（大阪府）",
      "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
      "confidence": "low"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -26770,6 +26902,14 @@
      "kind": "フェス",
      "venue": "多摩区総合庁舎アトリウム（1階）・多摩市民館大ホール（2階）（川崎市多摩区）（神奈川県）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter-east",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "In Unity",
+     "kind": "フェス",
+     "venue": "エポックなかはら（川崎市総合福祉センター）ホール",
+     "source_url": "https://www.city.kawasaki.jp/templates/prs/cmsfiles/contents/0000191/191824/hodo1.pdf",
      "confidence": "high"
     }
    ]
@@ -27117,8 +27257,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -27279,6 +27419,14 @@
      "kind": "フェス",
      "venue": "京都KBSホール（全3ステージ）（京都府）",
      "source_url": "https://ototoy.jp/news/132992",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
      "confidence": "high"
     }
    ]
@@ -28063,6 +28211,14 @@
      "venue": "YUMORI ONSEN HOSTEL（福島市土湯温泉町）（福島県）",
      "source_url": "https://www.arafudo.com/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -28266,6 +28422,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/",
      "confidence": "low"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "グリーンランドアイドルフェスティバル 年末SP（12/30）",
+     "kind": "フェス",
+     "venue": "グリーンランド（熊本県荒尾市）",
+     "source_url": "https://t-dv.com/GIF20261230",
+     "confidence": "high"
     }
    ]
   },
@@ -30172,6 +30336,14 @@
      "venue": "両国国技館（東京都）",
      "source_url": "https://www.j-wave.co.jp/special/guitarjamboree2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -30322,6 +30494,14 @@
      "kind": "フェス",
      "venue": "Spotify O-EAST（東京都）",
      "source_url": "https://spice.eplus.jp/articles/350793",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
      "confidence": "high"
     }
    ]
@@ -31744,6 +31924,14 @@
      "venue": "両国国技館（東京）",
      "source_url": "https://festival-life.com/170519",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-01",
+     "title": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（大阪）",
+     "kind": "フェス",
+     "venue": "大阪城音楽堂（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000099.000054342.html",
+     "confidence": "high"
     }
    ]
   },
@@ -32068,6 +32256,22 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/17）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
     }
    ]
   },
@@ -32109,6 +32313,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/17）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -32180,6 +32392,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/17）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -32397,6 +32617,14 @@
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s77",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/29）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
+     "confidence": "high"
     }
    ]
   },
@@ -32409,6 +32637,14 @@
      "kind": "フェス",
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/9#s77",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/27）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
      "confidence": "high"
     }
    ]
@@ -34594,8 +34830,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -35562,8 +35798,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -35695,8 +35931,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -36222,6 +36458,14 @@
      "kind": "フェス",
      "venue": "有明アリーナ（東京都）",
      "source_url": "https://www.thefirsttimes.jp/news/0000931890/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-22",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/22）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
      "confidence": "high"
     }
    ]
@@ -39048,8 +39292,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -39061,8 +39305,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -39095,8 +39339,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -39108,8 +39352,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -39134,8 +39378,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/12/synchronicity27_2nd_lineup.php",
@@ -39394,6 +39638,14 @@
      "kind": "フェス",
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-28",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/28）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
      "confidence": "high"
     }
    ]
@@ -39759,6 +40011,14 @@
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/30）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
+     "confidence": "high"
     }
    ]
   },
@@ -39962,6 +40222,14 @@
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/26）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
+     "confidence": "high"
     }
    ]
   },
@@ -40104,6 +40372,14 @@
      "kind": "フェス",
      "venue": "CRAZYMAMA 2ndRoom（岡山市）（岡山県）",
      "source_url": "https://banquetunion.com/mama2nd/schedule?startdate=2026-12-26",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/27）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
      "confidence": "high"
     }
    ]
@@ -40264,6 +40540,14 @@
      "venue": "LIVEHOUSE 尾道BxB ほか（広島県）",
      "source_url": "https://eplus.jp/sf/detail/4654980001-P0030001",
      "confidence": "high"
+    },
+    {
+     "date": "2026-12-30",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/30）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
+     "confidence": "high"
     }
    ]
   },
@@ -40336,6 +40620,14 @@
      "kind": "フェス",
      "venue": "LIVEHOUSE 尾道BxB ほか（広島県）",
      "source_url": "https://eplus.jp/sf/detail/4654980001-P0030001",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-29",
+     "title": "PEPPERLAND FINAL AND NEW YEAR LIVE（12/29）",
+     "kind": "フェス",
+     "venue": "岡山PEPPERLAND（岡山県）",
+     "source_url": "http://www.pepperland.net/2026final.html",
      "confidence": "high"
     }
    ]
@@ -40492,6 +40784,14 @@
      "kind": "フェス",
      "venue": "大津市民会館 大ホール（滋賀県）",
      "source_url": "https://www.e-radio.co.jp/pg_news/sic2027pre/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -41225,8 +41525,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -43243,6 +43543,14 @@
      "venue": "AEC オープンエアーシアターぎのわん（宜野湾海浜公園屋外劇場）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
+     "confidence": "high"
     }
    ]
   },
@@ -44330,32 +44638,6 @@
    ]
   },
   "中野重治バンド": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "54th NEW YEAR ROCK FESTIVAL 2026-2027",
-     "kind": "フェス",
-     "venue": "渋谷PLEASURE PLEASURE（東京）",
-     "source_url": "https://www.newyearrockfestival.com/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "DECATIN": {
-   "aliases": [],
-   "events": [
-    {
-     "date": "2026-12-31",
-     "title": "54th NEW YEAR ROCK FESTIVAL 2026-2027",
-     "kind": "フェス",
-     "venue": "渋谷PLEASURE PLEASURE（東京）",
-     "source_url": "https://www.newyearrockfestival.com/",
-     "confidence": "high"
-    }
-   ]
-  },
-  "Produced by HIRØ": {
    "aliases": [],
    "events": [
     {
@@ -48668,8 +48950,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48707,8 +48989,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48733,8 +49015,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48759,8 +49041,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48772,8 +49054,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48811,8 +49093,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48850,8 +49132,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48902,8 +49184,8 @@
    "aliases": [],
    "events": [
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -48923,8 +49205,8 @@
      "confidence": "high"
     },
     {
-     "date": "2027-04-10",
-     "title": "SYNCHRONICITY'27（4/10）",
+     "date": "2027-04-11",
+     "title": "SYNCHRONICITY'27（4/11）",
      "kind": "フェス",
      "venue": "渋谷エリア（東京）",
      "source_url": "https://skream.jp/news/2026/11/synchronicity27_1st_lineup.php",
@@ -49439,14 +49721,6 @@
     }
    ]
   },
-  "Lala": {
-   "aliases": [],
-   "events": []
-  },
-  "606号室": {
-   "aliases": [],
-   "events": []
-  },
   "Whimey": {
    "aliases": [],
    "events": [
@@ -49784,6 +50058,14 @@
      "kind": "フェス",
      "venue": "GORILLA HALL OSAKA（大阪府）",
      "source_url": "https://eplus.jp/kolokol_eden",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-17",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/17）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
@@ -51424,6 +51706,14 @@
      "venue": "MoN Takanawa: The Museum of Narratives Box1000（東京都）",
      "source_url": "https://spice.eplus.jp/articles/351417",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
     }
    ]
   },
@@ -51475,6 +51765,590 @@
      "kind": "フェス",
      "venue": "MoN Takanawa: The Museum of Narratives Box1000（東京都）",
      "source_url": "https://spice.eplus.jp/articles/351417",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SUPER☆GiRLS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "ニューイヤーだよ！六本木アイドルフェスティバル",
+     "kind": "フェス",
+     "venue": "EX THEATER ROPPONGI（東京都）",
+     "source_url": "https://asis-official.com/schedule/live-2027-0109/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Rain Tree": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-09",
+     "title": "ニューイヤーだよ！六本木アイドルフェスティバル",
+     "kind": "フェス",
+     "venue": "EX THEATER ROPPONGI（東京都）",
+     "source_url": "https://asis-official.com/schedule/live-2027-0109/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Jupiter": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Altessimo": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Beit": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "W": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Café Parade": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "もふもふえん": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "S.E.M": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "C.FIRST": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-23",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/23）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "315 Production presents F@NTASTIC BATTLE FES（1/24）",
+     "kind": "フェス",
+     "venue": "幕張イベントホール（千葉県）",
+     "source_url": "https://idolmaster-official.jp/live_event/sidem_fbfes_wsi/information/makuhari.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "黒木渚": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "佐藤タイジ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "仲野茂": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "中村獅童": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "YO-KING": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "宮崎朝子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-27",
+     "title": "RADIO CRAZY（12/27）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Sezko": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "RADIO CRAZY（12/28）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The Deity": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-31",
+     "title": "54th NEW YEAR ROCK FESTIVAL 2026-2027",
+     "kind": "フェス",
+     "venue": "SHIBUYA PLEASURE PLEASURE（東京都）",
+     "source_url": "https://gekirock.com/news/2026/12/54th_new_year_rock_festival_timetable.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DJ SHOT LUV": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2026-12-31",
+     "title": "54th NEW YEAR ROCK FESTIVAL 2026-2027",
+     "kind": "フェス",
+     "venue": "SHIBUYA PLEASURE PLEASURE（東京都）",
+     "source_url": "https://gekirock.com/news/2026/12/54th_new_year_rock_festival_timetable.php",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TAMANARAMEN": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
+    }
+   ]
+  },
+  "青海龍": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MFS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KM": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "結いのおと2027（4/17〜4/18・出演日は要確認）",
+     "kind": "フェス",
+     "venue": "結城市民文化センターアクロス、奥順つむぎの館、健田須賀神社、yuinowa ほか（結城市内各所）",
+     "source_url": "https://festival-life.com/170179",
+     "confidence": "high"
+    }
+   ]
+  },
+  "hy4_4yh": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "FLAMYNGS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "DEFROCK": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "飯坂八幡神社祭太鼓保存会": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "飯坂だ♨べしたーず with 美智子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ゆげお": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "飯坂温泉ミュージックフェスティバル【おと酔い2027】",
+     "kind": "フェス",
+     "venue": "飯坂温泉 旧堀切邸・常泉寺本堂（福島県）",
+     "source_url": "https://eplus.jp/sf/detail/4644790001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Tani Yuuki": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-30",
+     "title": "SUSTAINABLE BEAUTY FES 2027 - Butterfly Effect -（河口湖）（5/30）",
+     "kind": "フェス",
+     "venue": "河口湖ステラシアター（山梨県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000099.000054342.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "新しい学校のリーダーズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Toua": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "かわにしなつき": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-27",
+     "title": "ASOBIEXPO OSAKA 2027",
+     "kind": "フェス",
+     "venue": "大阪城ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000987.000017258.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "杉本琢弥": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-23",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/23）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "矢井田 瞳": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-23",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/23）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "イセキとシンタとガクエムシー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-23",
+     "title": "HAKUBA ヤッホー！FESTIVAL 2027（5/23）",
+     "kind": "フェス",
+     "venue": "白馬岩岳マウンテンリゾート 山頂（長野県）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000000744.000042346.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "anemoreel": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "大阪24区ガールズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "感情線は時をこえて": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "キューハチパーセント！": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-16",
+     "title": "HABAFES COLLECTION（はばフェス×IDOL FILE）（1/16）",
+     "kind": "フェス",
+     "venue": "テレビ大阪本社1階ホール（大阪府）",
+     "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
     }
    ]
