@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:54:03+09:00",
+ "updated": "2026-12-25T20:13:59+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -146,10 +146,10 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -158,6 +158,14 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-28",
+     "title": "BARIYOKA ROCK 2027",
+     "kind": "フェス",
+     "venue": "福岡国際センター（福岡県）",
+     "source_url": "https://www.kyodo-west.co.jp/performance/256",
      "confidence": "high"
     }
    ]
@@ -207,10 +215,10 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -981,11 +989,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -1678,10 +1686,18 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -1896,6 +1912,22 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -2131,6 +2163,14 @@
      "venue": "大分スポーツ公園（大分）",
      "source_url": "https://festival-life.com/169474",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -2357,6 +2397,22 @@
      "kind": "フェス",
      "venue": "有明アリーナ（東京都）",
      "source_url": "https://natalie.mu/music/news/701692",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -2840,11 +2896,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -2986,6 +3042,14 @@
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
      "confidence": "high"
+    },
+    {
+     "date": "2027-06-06",
+     "title": "TALTOナイト2027",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST（東京都）",
+     "source_url": "https://en.skream.jp/news/2026/12/taltonight_2027.php",
+     "confidence": "high"
     }
    ]
   },
@@ -3074,6 +3138,14 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-28",
+     "title": "BARIYOKA ROCK 2027",
+     "kind": "フェス",
+     "venue": "福岡国際センター（福岡県）",
+     "source_url": "https://www.kyodo-west.co.jp/performance/256",
      "confidence": "high"
     }
    ]
@@ -3173,10 +3245,10 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -3201,6 +3273,14 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
      "confidence": "high"
     }
    ]
@@ -3262,6 +3342,14 @@
      "kind": "フェス",
      "venue": "神戸ワールド記念ホール（兵庫県）",
      "source_url": "https://megavegas.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -3483,6 +3571,14 @@
      "venue": "Zepp Haneda（東京都）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
+     "confidence": "high"
     }
    ]
   },
@@ -3593,6 +3689,14 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://festival-life.com/169244",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（3/20）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -3761,6 +3865,14 @@
      "venue": "LaLa arena TOKYO-BAY（千葉県）",
      "source_url": "https://triangle-official.jp/kanto/artists/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
     }
    ]
   },
@@ -3837,11 +3949,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -4505,6 +4617,22 @@
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -5009,11 +5137,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -5980,6 +6108,14 @@
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（3/20）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -7778,6 +7914,14 @@
      "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）（東京都）",
      "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -8332,6 +8476,14 @@
      "venue": "東京",
      "source_url": "https://synchronicity.tv/festival/news/261117/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -8449,6 +8601,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -8684,6 +8844,14 @@
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -8860,6 +9028,14 @@
      "kind": "フェス",
      "venue": "CONVEX岡山（岡山県）",
      "source_url": "https://gekirock.com/news/2026/12/eight_ball_festival_2027_1st_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -9304,6 +9480,14 @@
      "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）（東京都）",
      "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -9361,6 +9545,14 @@
      "kind": "フェス",
      "venue": "シーサイドももち海浜公園 地行浜ビーチ特設ステージ（福岡県）",
      "source_url": "https://triangle-official.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（3/20）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -11030,6 +11222,14 @@
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-28",
+     "title": "BARIYOKA ROCK 2027",
+     "kind": "フェス",
+     "venue": "福岡国際センター（福岡県）",
+     "source_url": "https://www.kyodo-west.co.jp/performance/256",
+     "confidence": "high"
     }
    ]
   },
@@ -11750,6 +11950,14 @@
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -11826,10 +12034,10 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -11961,6 +12169,14 @@
      "kind": "フェス",
      "venue": "INTEX OSAKA（大阪府）",
      "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -12138,10 +12354,10 @@
     },
     {
      "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "title": "ツタロックフェス2027（3/20）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     },
     {
@@ -12150,6 +12366,14 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -12440,6 +12664,14 @@
      "venue": "神戸メリケンパーク（兵庫県）",
      "source_url": "https://greenroom.jp",
      "confidence": "low"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（出演日は未定）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://festival-life.com/171085",
+     "confidence": "high"
     }
    ]
   },
@@ -14558,6 +14790,30 @@
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（3/20）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -14678,6 +14934,14 @@
      "kind": "フェス",
      "venue": "INTEX OSAKA（大阪府）",
      "source_url": "https://eplus.jp/radiocrazy2026/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "ツタロックフェス2027（3/20）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -15345,6 +15609,14 @@
      "venue": "両国国技館（東京都）",
      "source_url": "https://www.j-wave.co.jp/special/guitarjamboree2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（出演日は未定）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://festival-life.com/171085",
+     "confidence": "high"
     }
    ]
   },
@@ -15443,6 +15715,14 @@
      "kind": "フェス",
      "venue": "台中・清水鰲峰山運動公園（台湾）",
      "source_url": "https://natalie.mu/music/news/696450",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
      "confidence": "high"
     }
    ]
@@ -15706,6 +15986,14 @@
      "kind": "フェス",
      "venue": "（福岡県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -16830,6 +17118,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -17226,6 +17522,14 @@
      "venue": "テレビ大阪本社1階ホール（大阪府）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -17415,6 +17719,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -18054,6 +18366,14 @@
      "venue": "新宿界隈12会場（Zepp Shinjuku／新宿LOFT／新宿LOFT bar／SHINJUKU HOLIDAY／新宿ACB HALL／新宿MARZ／新宿Marble／新宿Motion／新宿SAMURAI／club SCIENCE／Shinjuku HEIST／Zirco Tokyo）（東京都）",
      "source_url": "https://tokyo.mihoudai.jp/artists/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -18246,6 +18566,14 @@
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -18317,6 +18645,14 @@
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -18342,6 +18678,14 @@
      "kind": "フェス",
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -18605,6 +18949,14 @@
      "venue": "新宿歌舞伎町の複数会場（東京都）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -18651,6 +19003,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -18714,6 +19074,14 @@
      "kind": "フェス",
      "venue": "LIVE SQUARE 2nd LINE（大阪府）",
      "source_url": "https://spice.eplus.jp/articles/350189",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -20085,6 +20453,14 @@
      "venue": "東京国際フォーラム ホールA（東京都）",
      "source_url": "https://www.joqr.co.jp/lp/recofes2027/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
+     "confidence": "high"
     }
    ]
   },
@@ -20417,6 +20793,14 @@
      "venue": "テレビ大阪本社1階ホール（大阪府）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
     }
    ]
   },
@@ -20463,6 +20847,14 @@
      "kind": "フェス",
      "venue": "Zepp DiverCity(TOKYO) ほか（東京都）",
      "source_url": "https://atjam.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -21073,11 +21465,19 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
      "confidence": "high"
     }
    ]
@@ -22259,6 +22659,14 @@
      "venue": "テレビ大阪本社1階ホール（大阪府）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -22351,6 +22759,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -22434,6 +22850,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -22536,6 +22960,14 @@
      "kind": "フェス",
      "venue": "Electric Lady Land / ell.FITS ALL / ell.SIZE（名古屋市中区大須）（愛知県）",
      "source_url": "https://spice.eplus.jp/articles/350442",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-13",
+     "title": "エダフェス",
+     "kind": "フェス",
+     "venue": "クリエイティブセンター大阪（大阪府）",
+     "source_url": "https://eplus.jp/edafes/",
      "confidence": "high"
     }
    ]
@@ -23946,6 +24378,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -24020,6 +24460,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -24061,6 +24509,14 @@
      "kind": "フェス",
      "venue": "Zepp DiverCity(TOKYO) ほか（東京都）",
      "source_url": "https://atjam.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -24172,6 +24628,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -25467,6 +25931,14 @@
      "venue": "渋谷7会場（東京都）",
      "source_url": "https://shibuya-o.com/east/schedule/leading-premium-%E5%B9%B4%E6%9C%AB%E6%84%9F%E8%AC%9D%E7%A5%AD26/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -25760,6 +26232,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -26584,6 +27064,14 @@
      "venue": "Spotify O-WEST・Spotify O-nest（東京）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "low"
+    },
+    {
+     "date": "2027-06-06",
+     "title": "TALTOナイト2027",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST（東京都）",
+     "source_url": "https://en.skream.jp/news/2026/12/taltonight_2027.php",
+     "confidence": "high"
     }
    ]
   },
@@ -27101,11 +27589,11 @@
      "confidence": "high"
     },
     {
-     "date": "2027-03-20",
-     "title": "ツタロックフェス2027（出演日は後日発表）",
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
-     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_1st_lineup.php",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
      "confidence": "high"
     }
    ]
@@ -27471,6 +27959,14 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-06",
+     "title": "TALTOナイト2027",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST（東京都）",
+     "source_url": "https://en.skream.jp/news/2026/12/taltonight_2027.php",
      "confidence": "high"
     }
    ]
@@ -28021,6 +28517,14 @@
      "kind": "フェス",
      "venue": "鹿屋市文化会館（鹿児島県）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/13",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "KANOA MEGA BROCK FES（KANOFES）（2/21）",
+     "kind": "フェス",
+     "venue": "北九州市立総合体育館（福岡県）",
+     "source_url": "https://kanoa-vb.com/news_detail_0000955.html",
      "confidence": "high"
     }
    ]
@@ -29139,6 +29643,14 @@
      "venue": "（福岡県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-03-21",
+     "title": "ツタロックフェス2027（3/21）",
+     "kind": "フェス",
+     "venue": "幕張メッセ国際展示場 1・2・3・4ホール（千葉県）",
+     "source_url": "https://skream.jp/news/2026/12/tsutarock_2027_2nd_lineup.php",
+     "confidence": "high"
     }
    ]
   },
@@ -29577,6 +30089,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
      "confidence": "high"
     }
    ]
@@ -32085,6 +32605,14 @@
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
     }
    ]
   },
@@ -32263,6 +32791,14 @@
      "kind": "フェス",
      "venue": "渋谷10会場（Spotify O-EAST ほか）（東京都）",
      "source_url": "https://idorisefes.jp/news/3201/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -34312,6 +34848,14 @@
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -34397,6 +34941,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -35620,6 +36172,14 @@
      "kind": "フェス",
      "venue": "児島駅前西口広場（岡山県倉敷市）（岡山県）",
      "source_url": "https://fes.ragnet.co.jp/local-festival/35",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -40813,6 +41373,14 @@
      "venue": "テレビ大阪本社1階ホール（大阪府）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
      "confidence": "high"
+    },
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
     }
    ]
   },
@@ -41538,6 +42106,14 @@
      "venue": "神戸メリケンパーク（兵庫県）",
      "source_url": "https://greenroom.jp",
      "confidence": "low"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
+     "confidence": "high"
     }
    ]
   },
@@ -42322,6 +42898,14 @@
      "venue": "（福岡県）",
      "source_url": "https://ontaq.jp/artist",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -42882,6 +43466,14 @@
      "kind": "フェス",
      "venue": "festhalle／オリーブホール／DIME／MONSTER／TOONICE／SUMUS café（有料）、瓦町駅地下広場（無料）ほか（高松市）（香川県）",
      "source_url": "https://www.duke.co.jp/src/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-05-09",
+     "title": "GIGA TOWN MEETING 2027（OSAKA GIGANTIC MUSIC FESTIVAL スピンオフ）",
+     "kind": "フェス",
+     "venue": "Zepp Namba ほか全3会場（大阪府）",
+     "source_url": "https://eplus.jp/sf/detail/3399210001-P0030009",
      "confidence": "high"
     }
    ]
@@ -44001,6 +44593,14 @@
      "venue": "川崎クラブチッタ & Y's（神奈川県）",
      "source_url": "https://fes.ragnet.co.jp/rock-festival/6",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
     }
    ]
   },
@@ -44378,6 +44978,14 @@
      "kind": "フェス",
      "venue": "ハーモニーランド フェスティバルステージ（4/17・18）／GORILLA HALL OSAKA（5/8・9）（大分県・大阪府）",
      "source_url": "https://eplus.jp/hellojourney",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
      "confidence": "high"
     }
    ]
@@ -48323,6 +48931,14 @@
      "kind": "フェス",
      "venue": "WHATAWON Floor Disco Ball（岸和田市）（大阪府）",
      "source_url": "https://prtimes.com/main/html/rd/p/000000955.000096544.html",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
      "confidence": "high"
     }
    ]
@@ -52756,6 +53372,14 @@
      "kind": "フェス",
      "venue": "KANDA SQUARE HALL（2/6夜の「CHAOS」は秋葉原ANTHEM AKIBA）（東京都）",
      "source_url": "https://livepocket.jp/e/anirave202702060207",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
      "confidence": "high"
     }
    ]
@@ -58596,6 +59220,1748 @@
      "kind": "フェス",
      "venue": "INTEX OSAKA（大阪府）",
      "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "楽市JAZZ楽団": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "野々田万照": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "粥川なつ紀": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "川鰭祐子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "荒川\"B\"琢哉": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "吉田大将": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "小川和也": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "田中菜緒子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-31",
+     "title": "ぎふジャズフェスティバル",
+     "kind": "フェス",
+     "venue": "会場未確認（岐阜県）",
+     "source_url": "https://gifu-civic.info/sponsors/sponsors-9729/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "HOME MADE 家族": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "KANOA MEGA BROCK FES（KANOFES）（2/21）",
+     "kind": "フェス",
+     "venue": "北九州市立総合体育館（福岡県）",
+     "source_url": "https://kanoa-vb.com/news_detail_0000955.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アンツレイト": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "追い風、朝": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KALASU": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "カタメツムリ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "三人一同": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Suck Noise": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Shaftray": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Nollie": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "beckel": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "braNdrop": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Madam's": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Messy last girl": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MiMiNaRe:": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "YonePi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "LUDENS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "綾": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "インタールード": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Cuspid": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "CUTLASS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "CRYSOON": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SootyWest": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "魂ラーメン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ハイグレードピーマンズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MA'IN LIGHT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ロンリーズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アフターブルー": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Arank": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "上海中毒": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TURBO LIGHTER": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "the glory": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Re.ripe": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "IQ2": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "安達花": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "乙音": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KAKUSEI HYPER": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "kasane": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "The Night Bandits": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "神曲": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SkaPunCelt": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "セツナフレンド": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "PULPS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MADPLANT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "結東亰-key-": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "IrisRoar": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アオニサイズ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "アシガルユース": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "有近朋恵": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Innate Goodness": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "竹姫": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "後藤大": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Zattt": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "JACK": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Style 5.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "STITCHES": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "3springs": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "星愛": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Deep Nail": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ドロップワンドル": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BadasZ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "HARERU": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "はるたか": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Pitch Blue": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "PrizzM DoLL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Brave Back": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "VEŁŁY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "街蜥蜴塾": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "マッドショットガン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Mi0": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "美日": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Urushite": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lailah": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Louve noir": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ROVING GRANDPA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "WTSKZ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ワンダフル放送局": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-13",
+     "title": "ESP DIPLOMA CIRCUIT（出演日は未定）",
+     "kind": "フェス",
+     "venue": "大阪・中津界隈の複数会場（大阪府）",
+     "source_url": "https://livepocket.jp/e/tfn4n",
+     "confidence": "high"
+    }
+   ]
+  },
+  ".ENDRECHERI.": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BE:FIRST": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ICEx": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ShowMinorSavage": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "D.U.N.K. Showcase in Ariake Arena 2027（出演日は未定）",
+     "kind": "フェス",
+     "venue": "有明アリーナ（東京都）",
+     "source_url": "https://dunk.dance/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "折坂悠太": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-28",
+     "title": "CIRCLE'27 -EXTRA-",
+     "kind": "フェス",
+     "venue": "市民会館シアーズホーム夢ホール（熊本市民会館）（熊本県）",
+     "source_url": "https://eplus.jp/sf/detail/0189410006-P0030030",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ana": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "拍謝少年": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "陰式搖滾 Radiohand": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "甜約翰 Sweet John": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "SoulFa 靈魂沙發": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "上山 Over The Top": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Usay Panan": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Xmoraz": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Niki the Unicorn": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "薄暮 EVENFALL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Vuize王鍾惟": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Rainy Knight": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "鄭宜農 Enno Cheng": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "存在証明NFNR -BAND SET-": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "黑狼找到就放回去那卡西": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Kim Oki": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-20",
+     "title": "大港開唱 MEGAPORT FESTIVAL（出演日は未定）",
+     "kind": "フェス",
+     "venue": "駁二芸術特区（高雄）（海外（台湾））",
+     "source_url": "https://megaportfest.com/artists/%e6%89%80%e6%9c%89%e8%97%9d%e4%ba%ba/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "KREVA": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（出演日は未定）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://festival-life.com/171085",
+     "confidence": "high"
+    }
+   ]
+  },
+  "eill": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-04-17",
+     "title": "Orion Island Waves 2027 - Music & Beer Festival -（出演日は未定）",
+     "kind": "フェス",
+     "venue": "瀬長島ウミカジテラス（沖縄県）",
+     "source_url": "https://festival-life.com/171085",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ARCANA PROJECT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "稲場愛香": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "鈴木萌花": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "WHITE SCORPION": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "REIRIE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "いつかの夜に僕たちが、、": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "サイレントフィルム": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "RealRomantic": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lastmira": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-24",
+     "title": "HERO GATE",
+     "kind": "フェス",
+     "venue": "代々木公園野外ステージ・特設ステージ（東京都）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "confidence": "high"
+    }
+   ]
+  },
+  "藤江れいな": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
+    }
+   ]
+  },
+  "空野青空": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
+    }
+   ]
+  },
+  "君色＋シンクロニシティ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
+    }
+   ]
+  },
+  "さくらいと": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
+    }
+   ]
+  },
+  "unFinale Tokyo": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-01-10",
+     "title": "HAB金沢アイドルフェス",
+     "kind": "フェス",
+     "venue": "本多の森 北電ホール（石川県）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2644763",
+     "confidence": "high"
+    }
+   ]
+  },
+  "韻シストBAND": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-07",
+     "title": "ONE GROOVE FES",
+     "kind": "フェス",
+     "venue": "天満橋周辺の複数会場（大阪府）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2692681",
+     "confidence": "high"
+    }
+   ]
+  },
+  "N4TURALKILLERS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-07",
+     "title": "ONE GROOVE FES",
+     "kind": "フェス",
+     "venue": "天満橋周辺の複数会場（大阪府）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2692681",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OSAKA ROOTS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-07",
+     "title": "ONE GROOVE FES",
+     "kind": "フェス",
+     "venue": "天満橋周辺の複数会場（大阪府）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2692681",
+     "confidence": "high"
+    }
+   ]
+  },
+  "平岡タカノリ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-07",
+     "title": "ONE GROOVE FES",
+     "kind": "フェス",
+     "venue": "天満橋周辺の複数会場（大阪府）",
+     "source_url": "https://t.pia.jp/pia/event/event.do?eventCd=2692681",
+     "confidence": "high"
+    }
+   ]
+  },
+  "絶リン☆ハグキ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Jin-Machine": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Sharaku Kobayashi": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "のろゐみこ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TЯicKY": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "JESTIVAL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ピノキヲ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "すぴか": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-03-13",
+     "title": "CRUSH OF MODE-SPRING SHOWCASE'27-",
+     "kind": "フェス",
+     "venue": "Music Lab.濱書房・BAYSIS（神奈川県）",
+     "source_url": "https://tiget.net/events/539960",
+     "confidence": "high"
+    }
+   ]
+  },
+  "東京カランコロン": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-06",
+     "title": "TALTOナイト2027",
+     "kind": "フェス",
+     "venue": "Spotify O-EAST（東京都）",
+     "source_url": "https://en.skream.jp/news/2026/12/taltonight_2027.php",
      "confidence": "high"
     }
    ]
