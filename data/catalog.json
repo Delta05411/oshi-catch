@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:48:59+09:00",
+ "updated": "2026-12-25T12:51:57+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -58520,6 +58520,23 @@
      "kind": "フェス",
      "venue": "テレビ大阪本社1階ホール（大阪府）",
      "source_url": "https://prtimes.jp/main/html/rd/p/000002934.000020945.html",
+     "confidence": "high"
+    }
+   ]
+  },
+  "GEN（04 Limited Sazabys）": {
+   "aliases": [
+    "GEN",
+    "フォーリミ GEN",
+    "04 Limited Sazabys GEN"
+   ],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
      "confidence": "high"
     }
    ]
