@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:51:57+09:00",
+ "updated": "2026-12-25T15:54:03+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -58534,6 +58534,65 @@
     {
      "date": "2026-12-26",
      "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ありぼぼ（ヤバイTシャツ屋さん）": {
+   "aliases": [
+    "ありぼぼ",
+    "ヤバT ありぼぼ",
+    "ヤバイTシャツ屋さん ありぼぼ"
+   ],
+   "events": [
+    {
+     "date": "2026-12-26",
+     "title": "RADIO CRAZY（12/26）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    },
+    {
+     "date": "2026-12-27",
+     "title": "COUNTDOWN JAPAN 26/27（12/27）",
+     "kind": "フェス",
+     "venue": "幕張メッセ（千葉県）",
+     "source_url": "https://countdownjapan.jp/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "綾小路 翔（氣志團）": {
+   "aliases": [
+    "綾小路 翔",
+    "綾小路翔",
+    "氣志團 綾小路 翔"
+   ],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "RADIO CRAZY（12/28）",
+     "kind": "フェス",
+     "venue": "INTEX OSAKA（大阪府）",
+     "source_url": "https://radiocrazy.fm/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "斎藤宏介（UNISON SQUARE GARDEN/TenTwenty）": {
+   "aliases": [
+    "斎藤宏介",
+    "UNISON SQUARE GARDEN 斎藤宏介",
+    "TenTwenty 斎藤宏介"
+   ],
+   "events": [
+    {
+     "date": "2026-12-28",
+     "title": "RADIO CRAZY（12/28）",
      "kind": "フェス",
      "venue": "INTEX OSAKA（大阪府）",
      "source_url": "https://radiocrazy.fm/",
