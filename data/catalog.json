@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:09:33+09:00",
+ "updated": "2026-12-27T07:12:33+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -889,6 +889,14 @@
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
      "confidence": "low"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
     }
    ]
   },
@@ -1603,6 +1611,22 @@
      "kind": "フェス",
      "venue": "みずほPayPayドーム福岡（福岡県）",
      "source_url": "https://anisama.tv/2027/fukuoka/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
      "confidence": "high"
     }
    ]
@@ -5497,6 +5521,14 @@
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
     }
    ]
   },
@@ -5525,6 +5557,14 @@
      "kind": "フェス",
      "venue": "瀬長島ウミカジテラス（沖縄県）",
      "source_url": "https://orionislandwaves.jp/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
      "confidence": "high"
     }
    ]
@@ -9929,6 +9969,14 @@
      "kind": "フェス",
      "venue": "千葉市蘇我スポーツ公園（千葉県）",
      "source_url": "https://www.thefirsttimes.jp/news/0000939894/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
      "confidence": "high"
     }
    ]
@@ -47265,6 +47313,14 @@
      "venue": "CLUB CITTA'（神奈川県）",
      "source_url": "https://fes.ragnet.co.jp/music-festival-winter/9#s66",
      "confidence": "high"
+    },
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
     }
    ]
   },
@@ -61175,6 +61231,71 @@
      "kind": "フェス",
      "venue": "幕張メッセ国際展示場1・2・3ホール（千葉県）",
      "source_url": "https://xhl-music.com/feature/hypelikeit",
+     "confidence": "high"
+    }
+   ]
+  },
+  "藍井エイル": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "GRANRODEO": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TOTALFAT": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "トゲナシトゲアリ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-19",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "ポルノグラフィティ": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-06-20",
+     "title": "FLOW THE FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "ぴあアリーナMM（神奈川）",
+     "source_url": "https://www.thefirsttimes.jp/news/0000946677/",
      "confidence": "high"
     }
    ]
