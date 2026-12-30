@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:14:02+09:00",
+ "updated": "2026-12-31T07:11:05+09:00",
  "artists": [
   "04 Limited Sazabys",
   "ELLEGARDEN",
@@ -46,112 +46,6 @@
   "SixTONES"
  ],
  "events": [
-  {
-   "artist": "Age Factory",
-   "date": "2026-12-30",
-   "title": "CIRCUS × CIRCUS 2026（12/30）",
-   "kind": "フェス",
-   "venue": "Creative Center Osaka（名村造船所跡地）（大阪府）",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/circuscircus/",
-   "sale_info": "8,000円（1ドリンク付き） 開場12:00 開演13:00",
-   "source_url": "https://agefactory.biz/",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "一般発売（先着）",
-     "start": "2026-11-26",
-     "end": "2026-12-29",
-     "url": "https://eplus.jp/circuscircus/",
-     "note": "開場12:00／開演13:00 開始12:00 締切23:59"
-    }
-   ]
-  },
-  {
-   "artist": "ROTTENGRAFFTY",
-   "date": "2026-12-30",
-   "title": "J 2026「放火魔大暴年会」（2025年12/30公演の振替開催）",
-   "kind": "対バン",
-   "venue": "Spotify O-EAST（東京）",
-   "ticket_name": "イープラス",
-   "ticket_url": "https://eplus.jp/j-live/",
-   "sale_info": "開場15:15／開演16:00。スタンディング7,700円（ドリンク別）。旧公演のチケットも有効。一般発売は予定枚数終了（イープラス）",
-   "sales": [
-    {
-     "label": "オフィシャル先行",
-     "start": "2026-10-13",
-     "end": "2026-10-20",
-     "url": "https://eplus.jp/j-live/",
-     "note": "18:00〜23:59"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-11-28",
-     "end": "2026-12-29",
-     "url": "https://eplus.jp/sf/detail/0040180001-P0030322P021001",
-     "note": "先着。予定枚数終了"
-    }
-   ],
-   "source_url": "https://rotten-g.com/live/detail/1279",
-   "confidence": "high"
-  },
-  {
-   "artist": "go!go!vanillas",
-   "date": "2026-12-30",
-   "title": "COUNTDOWN JAPAN 26/27（12/30）",
-   "kind": "フェス",
-   "venue": "幕張メッセ国際展示場 1〜11ホール・イベントホール（千葉県）",
-   "ticket_url": "https://countdownjapan.jp/2627/ticket/",
-   "source_url": "https://gogovanillas.com/news/15/?range=future_event_end_time&sort=asc&lang=ja",
-   "confidence": "high",
-   "sales": [
-    {
-     "label": "第1次抽選先行",
-     "start": "2026-10-14",
-     "end": "2026-10-20",
-     "url": "https://countdownjapan.jp/2627/ticket/",
-     "note": "終了。入金〜10/26 16:00"
-    },
-    {
-     "label": "第2次抽選先行",
-     "start": "2026-10-28",
-     "end": "2026-11-02",
-     "url": "https://countdownjapan.jp/2627/ticket/",
-     "note": "公式アプリ「Jフェス」のみ受付。11/2 16:00締切"
-    },
-    {
-     "label": "公式リセール",
-     "start": "2026-12-07",
-     "note": "全券種ソールドアウト",
-     "end": "2026-12-14",
-     "url": "https://countdownjapan.jp/2627/news/5987/"
-    },
-    {
-     "label": "ステージ前方エリア抽選",
-     "start": "2026-11-25",
-     "end": "2026-11-30",
-     "url": "https://countdownjapan.jp/2627/news/6033/",
-     "note": "11/30 16:00まで（チケット購入者向け）"
-    },
-    {
-     "label": "クロークチケット事前販売",
-     "start": "2026-11-24",
-     "end": "2026-12-09",
-     "url": "https://countdownjapan.jp/2627/news/6026/",
-     "note": "12/9 16:00まで"
-    }
-   ]
-  },
-  {
-   "artist": "『ユイカ』",
-   "date": "2026-12-30",
-   "title": "COUNTDOWN JAPAN 26/27（12/30）",
-   "kind": "フェス",
-   "venue": "幕張メッセ（千葉県）",
-   "source_url": "https://countdownjapan.jp/",
-   "confidence": "high",
-   "sale_info": "全券種ソールドアウト（一般発売・当日券なし）"
-  },
   {
    "artist": "04 Limited Sazabys",
    "date": "2026-12-31",
@@ -4398,13 +4292,15 @@
      "label": "一般発売（名古屋2部のみ）",
      "start": "2026-12-12",
      "url": "https://eplus.jp/slowshank2027/",
-     "note": "12/12 正午〜（公式12/11NEWS：名古屋2部・大阪・横浜・東京が一般発売）"
+     "note": "12/12 正午〜（公式12/11NEWS：名古屋2部・大阪・横浜・東京が一般発売）。e+の締切は2/7 18:00、予定枚数終了",
+     "end": "2027-02-07"
     },
     {
      "label": "一般発売",
      "start": "2026-12-12",
      "url": "https://www.shankofficial.com/news/17a8a506-9426-4850-82b4-83f4921a6024",
-     "note": "正午～（名古屋2部・大阪・横浜・東京）"
+     "note": "正午～（名古屋2部・大阪・横浜・東京）。e+の締切は2/7 18:00、予定枚数終了",
+     "end": "2027-02-07"
     }
    ],
    "source_url": "https://www.shankofficial.com/news/5b8f5c05-b171-4f8a-a64a-ff112b1affdc",
@@ -7982,7 +7878,7 @@
    "date": "2027-03-07",
    "title": "HEY-SMITH 20th ANNIVERSARY『ALL OVER JAPAN TOUR』",
    "kind": "対バン",
-   "venue": "愛媛WstudioRED（愛媛）",
+   "venue": "松山WstudioRED（愛媛）",
    "with": "ROTTENGRAFFTY",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/heysmith_AOJ47tour/",
@@ -9426,7 +9322,7 @@
    "venue": "碓氷峠の森公園（群馬県）",
    "ticket_name": "チケットぴあ",
    "ticket_url": "https://w.pia.jp/t/domannaka2027/",
-   "sale_info": "第2次先行販売 2026-11-22 12:00〜12-13 12:00（通行手形 8,000円／駐車場付き 10,000円）。開場9:00／開演10:00（予定）",
+   "sale_info": "一般販売 12/27（日）正午〜（枚数限定・通行手形8,000円）。開場9:00／開演10:00（予定）",
    "sales": [
     {
      "label": "第2次先行販売",
@@ -9440,6 +9336,13 @@
      "end": "2026-12-13",
      "url": "https://rotten-g.com/live/detail/1288",
      "note": "12/13(日)12:00まで。通行手形8,000円／駐車場付き10,000円（税込）。開場9:00／開演10:00（予定）"
+    },
+    {
+     "label": "一般販売",
+     "start": "2026-12-27",
+     "end": "2027-03-16",
+     "url": "https://eplus.jp/sf/detail/4439820001-P0030002P021001",
+     "note": "12/27 正午〜。締切はe+ 3/16 18:00、ぴあ 3/11 23:59、ローチケ 3/11 23:00"
     }
    ],
    "source_url": "https://gekirock.com/news/2026/11/domannaka2027_2nd_lineup.php",
@@ -10529,8 +10432,8 @@
    "kind": "対バン",
    "venue": "Zepp Osaka Bayside（大阪）",
    "with": "GENERATIONS",
-   "ticket_name": "[Alexandros] CREW会員先行（抽選）",
-   "ticket_url": "https://alexandros-crew.jp/contents/ticket",
+   "ticket_name": "イープラス",
+   "ticket_url": "https://eplus.jp/sf/detail/1465430001-P0030089P021003?P1=0175",
    "sale_info": "オールスタンディング12,100円（ドリンク代別）／開場17:30／開演18:30。6歳以上有料・5歳以下入場不可。一般発売は後日発表。問い合わせ：サウンドクリエーター",
    "sales": [
     {
@@ -10539,6 +10442,13 @@
      "end": "2026-12-06",
      "url": "https://alexandros-crew.jp/contents/ticket",
      "note": "抽選。11/30 15:00〜12/6 23:00"
+    },
+    {
+     "label": "イープラス プレオーダー（抽選）",
+     "start": "2026-12-30",
+     "end": "2027-01-05",
+     "url": "https://eplus.jp/sf/detail/1465430001-P0030089P021003?P1=0175",
+     "note": "12/30 12:00〜1/5 23:59。スマチケ"
     }
    ],
    "source_url": "https://alexandros.jp/contents/1129336",
@@ -15203,6 +15113,24 @@
    "sale_info": "6/3・4・5の3日間"
   },
   {
+   "artist": "SiM",
+   "date": "2027-06-03",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "CLUB CITTA'（神奈川）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "久石譲",
    "date": "2027-06-04",
    "title": "Joe Hisaishi（サンタ・チェチーリア国立アカデミア）",
@@ -15491,6 +15419,24 @@
    "sale_info": "6/9・10の2日間"
   },
   {
+   "artist": "SiM",
+   "date": "2027-06-10",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "高崎 Club JAMMERS（群馬）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "date": "2027-06-11",
    "title": "THE ALFEE Spring Celebration 2027「Rhapsody in Dreams」",
    "kind": "ワンマン",
@@ -15499,6 +15445,24 @@
    "source_url": "https://s.alfee.com/news/live/2027s/",
    "confidence": "high",
    "artist": "THE ALFEE"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-11",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "新潟 LOTS（新潟）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "あいみょん",
@@ -15593,6 +15557,24 @@
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
+   "artist": "SiM",
+   "date": "2027-06-14",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "長野 CLUB JUNK BOX（長野）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "Mrs. GREEN APPLE",
    "date": "2027-06-16",
    "title": "CEREMONY 2027",
@@ -15611,6 +15593,24 @@
    "source_url": "https://s.alfee.com/news/live/2027s/",
    "confidence": "high",
    "artist": "THE ALFEE"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-16",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "富山 SOUL POWER（富山）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "Mrs. GREEN APPLE",
@@ -15641,6 +15641,24 @@
     }
    ],
    "source_url": "https://www.philharmonie.lu/fr/programme/2026-27/hisaishi-conducts-hisaishi-000000e9001be922",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-18",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "金沢 エイトホール（石川）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -15756,6 +15774,42 @@
    ],
    "ticket_name": "チケットぴあ",
    "ticket_url": "https://w.pia.jp/t/ftf2027/"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-20",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "奈良 EVANS CASTLE HALL（奈良）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-21",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "和歌山 CLUB GATE（和歌山）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "[Alexandros]",
@@ -15895,6 +15949,42 @@
     }
    ],
    "sale_info": "開場17:30／開演18:30。全席指定10,000円（税込）。未就学児入場不可"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-23",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "高松 festhalle（香川）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-06-25",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "徳島 club GRINDHOUSE（徳島）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "Novelbright",
@@ -16111,6 +16201,24 @@
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
+   "artist": "SiM",
+   "date": "2027-06-28",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "出雲アポロ（島根）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "date": "2027-06-29",
    "title": "THE ALFEE Spring Celebration 2027「Rhapsody in Dreams」",
    "kind": "ワンマン",
@@ -16155,6 +16263,24 @@
    "confidence": "low"
   },
   {
+   "artist": "SiM",
+   "date": "2027-06-30",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "米子 AZTiC laughs（鳥取）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "[Alexandros]",
    "date": "2027-07-01",
    "title": "[Alexandros] DEAR ENEMIES TOUR 2027",
@@ -16166,6 +16292,24 @@
    "ticket_url": "https://alexandros.jp/contents/1124116",
    "ticket_name": "公式",
    "with": "ゲスト有（未発表）"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-07-01",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "KYOTO MUSE（京都）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "10-FEET",
@@ -16358,6 +16502,24 @@
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
+   "artist": "SiM",
+   "date": "2027-07-06",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "福井 CHOP（福井）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "[Alexandros]",
    "date": "2027-07-09",
    "title": "[Alexandros] DEAR ENEMIES TOUR 2027",
@@ -16517,6 +16679,24 @@
    ]
   },
   {
+   "artist": "SiM",
+   "date": "2027-07-10",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "苫小牧 ELLCUBE（北海道）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "10-FEET",
    "date": "2027-07-11",
    "title": "京都大作戦2027（10-FEET主催）",
@@ -16663,6 +16843,42 @@
    "sale_info": "開場16:00／開演17:00。全席指定10,000円（税込）。未就学児入場不可"
   },
   {
+   "artist": "SiM",
+   "date": "2027-07-11",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "小樽 GOLDSTONE（北海道）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-07-13",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "帯広 MEGA STONE（北海道）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "[Alexandros]",
    "date": "2027-07-14",
    "title": "[Alexandros] DEAR ENEMIES TOUR 2027",
@@ -16676,6 +16892,24 @@
    "with": "ゲスト有（未発表）"
   },
   {
+   "artist": "SiM",
+   "date": "2027-07-14",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "北見 ONION HOLL（北海道）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "[Alexandros]",
    "date": "2027-07-15",
    "title": "[Alexandros] DEAR ENEMIES TOUR 2027",
@@ -16687,6 +16921,24 @@
    "ticket_url": "https://alexandros.jp/contents/1124116",
    "ticket_name": "公式",
    "with": "ゲスト有（未発表）"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-07-16",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "旭川 CASINO DRIVE（北海道）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
   },
   {
    "artist": "[Alexandros]",
@@ -16837,6 +17089,60 @@
    "ticket_name": "ローソンチケット"
   },
   {
+   "artist": "SiM",
+   "date": "2027-07-26",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "LiveHouse浜松窓枠（静岡）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-07-28",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "松阪 M'AXA（三重）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-07-29",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "岐阜 CLUB-G（岐阜）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "04 Limited Sazabys",
    "date": "2027-07-31",
    "title": "TRIANGLE 2027千葉",
@@ -16983,6 +17289,24 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-08-02",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "渋谷 Spotify O-EAST（東京）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-08-04",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -16990,6 +17314,60 @@
    "venue": "横浜ベイホール（神奈川）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-05",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "柏 PALOOZA（千葉）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-07",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "甲府 KAZOO HALL（山梨）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-10",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "広島クラブクアトロ（広島）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17003,6 +17381,24 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-08-11",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "周南 RISING HALL（山口）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-08-12",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17010,6 +17406,24 @@
    "venue": "富山 SoulPower（富山）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-13",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "岡山 CRAZYMAMA KINGDOM（岡山）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17023,6 +17437,24 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-08-17",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "大津 U★STONE（滋賀）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-08-19",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17030,6 +17462,24 @@
    "venue": "UNITEDLAB（福岡）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-19",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "神戸 Harbor Studio（兵庫）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17043,6 +17493,42 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-08-24",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "松山 WstudioRED（愛媛）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-26",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "高知 キャラバンサライ（高知）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-08-28",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17050,6 +17536,24 @@
    "venue": "SENDAI GIGS（宮城）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-08-31",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "水戸 LIGHT HOUSE（茨城）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17109,6 +17613,24 @@
    "venue": "水戸ライトハウス（茨城）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-02",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "HEAVEN'S ROCK さいたま新都心VJ-3（埼玉）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17302,6 +17824,42 @@
    "with": ""
   },
   {
+   "artist": "SiM",
+   "date": "2027-09-06",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "HEAVEN'S ROCK 宇都宮VJ-2（栃木）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-08",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "青森 Quarter（青森）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-09-09",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17309,6 +17867,24 @@
    "venue": "岐阜 CLUB ROOTS（岐阜）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-09",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "盛岡 CLUBCHANGE WAVE（岩手）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17406,6 +17982,24 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-09-11",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "秋田 Club SWINDLE（秋田）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "[Alexandros]",
    "date": "2027-09-12",
    "title": "[Alexandros] VIP PARTY TOUR",
@@ -17429,6 +18023,42 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-09-12",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "山形 ミュージック昭和セッション（山形）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-14",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "郡山 HIPSHOT JAPAN（福島）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-09-19",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17446,6 +18076,24 @@
    "venue": "周南RISING HALL（山口）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-23",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "長崎 DRUM Be-7（長崎）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -17543,6 +18191,24 @@
    "confidence": "high"
   },
   {
+   "artist": "SiM",
+   "date": "2027-09-25",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "佐賀 GEILS（佐賀）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
    "artist": "coldrain",
    "date": "2027-09-26",
    "title": "coldrain 20TH ANNIVERSARY TOUR",
@@ -17550,6 +18216,78 @@
    "venue": "札幌PENNY LANE24（北海道）",
    "sale_info": "チケット受付の詳細は後日発表（2026-12-10発表）",
    "source_url": "https://realsound.jp/2026/12/post-2609341.html",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-26",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "熊本 B.9 V1（熊本）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-28",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "大分 DRUM Be-0（大分）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-09-30",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "宮崎 FLOOR（宮崎）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
+   "confidence": "high"
+  },
+  {
+   "artist": "SiM",
+   "date": "2027-10-01",
+   "title": "HOOMAN AFTER ALL 47 TOUR 2027",
+   "kind": "その他",
+   "venue": "鹿児島 CAPARVO HALL（鹿児島）",
+   "sale_info": "チケット先行受付は1/25（月）18:00開始予定。詳細は後日発表",
+   "sales": [
+    {
+     "label": "先行受付",
+     "start": "2027-01-25",
+     "url": "https://sxixm.com/news/detail/1585",
+     "note": "1/25 18:00〜。締切・受付先は後日発表"
+    }
+   ],
+   "source_url": "https://gekirock.com/news/2026/12/sim_hooman_after_all_47tour_2027.php",
    "confidence": "high"
   },
   {
@@ -18491,7 +19229,7 @@
    "with": "日本センチュリー交響楽団（指揮：久石譲）",
    "ticket_name": "日本センチュリー交響楽団",
    "ticket_url": "https://jcso.or.jp/news/info/14551/",
-   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表。定期会員の受付日程（継続12/17〜・新規1/21〜の予定）は変更になり、新しい日程は後日発表（12/7発表）",
+   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表。定期会員の受付は日程変更になり、継続・座席変更は2027年1月中旬、新規（セレクト会員を含む）は1月下旬の開始予定（12/28発表・変更の可能性あり）",
    "sales": [],
    "source_url": "https://joehisaishi.com/concert_category/2028/",
    "confidence": "high"
@@ -18505,7 +19243,7 @@
    "with": "日本センチュリー交響楽団（指揮：久石譲）",
    "ticket_name": "日本センチュリー交響楽団",
    "ticket_url": "https://jcso.or.jp/news/info/14551/",
-   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表。定期会員の受付日程（継続12/17〜・新規1/21〜の予定）は変更になり、新しい日程は後日発表（12/7発表）",
+   "sale_info": "2/28・29の2日間。開演時間・1回券の料金は未発表。定期会員の受付は日程変更になり、継続・座席変更は2027年1月中旬、新規（セレクト会員を含む）は1月下旬の開始予定（12/28発表・変更の可能性あり）",
    "sales": [],
    "source_url": "https://joehisaishi.com/concert_category/2028/",
    "confidence": "high"
@@ -19666,182 +20404,6 @@
    "sales": []
   },
   {
-   "name": "5時SAT ROCKWAVE",
-   "start": "2026-12-29",
-   "end": "2026-12-30",
-   "pref": "愛知",
-   "status": "lineup",
-   "source_url": "https://www.ragnet.co.jp/rock-festival",
-   "lineup_checked": "2026-12-30",
-   "official_url": "https://www.ctv.co.jp/rockwave2026/",
-   "lineup": [
-    "INGRY'S(前島正義・永島浩之)",
-    "AURA",
-    "KUSU KUSU",
-    "永井真理子",
-    "MAGUMI(LÄ-PPISCH)",
-    "松岡英明",
-    "ラフィンノーズ",
-    "青木さやか(ファン代表)",
-    "嘉門タツオ",
-    "ダイアモンド☆ユカイ(RED WARRIORS)",
-    "田村直美",
-    "爆風スランプ",
-    "モダンチョキチョキズ",
-    "大竹まこと",
-    "柴山一幸",
-    "5時SAT SPECIAL BAND"
-   ],
-   "ticket_name": "チケットぴあ／サンデーチケットセンター",
-   "ticket_url": "https://www.sundayfolk.com/go/rockwave2026/",
-   "sales": [
-    {
-     "label": "1次先行",
-     "start": "2026-10-07",
-     "end": "2026-10-18",
-     "url": "https://w.pia.jp/t/gojisat-rockwave2026/",
-     "note": "受付終了"
-    },
-    {
-     "label": "2次先行",
-     "start": "2026-10-24",
-     "end": "2026-11-01",
-     "url": "https://w.pia.jp/t/gojisat-rockwave2026/",
-     "note": "受付終了"
-    },
-    {
-     "label": "一般発売",
-     "start": "2026-11-07",
-     "url": "https://www.sundayfolk.com/go/rockwave2026/",
-     "note": "10:00〜。締切の記載なし"
-    }
-   ],
-   "image": "https://www.ctv.co.jp/rockwave2026/assets/img/ogp-20261008.png",
-   "lineup_days": {
-    "2026-12-29": [
-     "INGRY'S",
-     "AURA",
-     "KUSU KUSU",
-     "永井真理子",
-     "MAGUMI",
-     "松岡英明",
-     "ラフィンノーズ",
-     "青木さやか",
-     "大竹まこと",
-     "柴山一幸",
-     "5時SAT SPECIAL BAND"
-    ],
-    "2026-12-30": [
-     "INGRY'S",
-     "嘉門タツオ",
-     "ダイアモンド☆ユカイ",
-     "田村直美",
-     "爆風スランプ",
-     "松岡英明",
-     "モダンチョキチョキズ",
-     "青木さやか",
-     "柴山一幸",
-     "5時SAT SPECIAL BAND"
-    ]
-   },
-   "venue": "COMTEC PORTBASE",
-   "note": "開場15:00／開演16:00。会場名（名古屋市港区 COMTEC PORTBASE）が登録に無かったので補足。ぴあの販売ページは https://w.pia.jp/t/gojisat-rockwave2026/（Pコード339-345、本文未読）"
-  },
-  {
-   "name": "CIRCUS × CIRCUS",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "pref": "大阪府",
-   "status": "lineup",
-   "source_url": "https://eplus.jp/sf/detail/2950550001-P0030013",
-   "venue": "クリエイティブセンター大阪",
-   "note": "開場12:00／開演13:00。出演者はイープラス掲載の名前",
-   "ticket_url": "https://eplus.jp/circuscircus/",
-   "ticket_name": "イープラス",
-   "sales": [
-    {
-     "label": "先着早割受付",
-     "start": "2026-11-11",
-     "end": "2026-11-25",
-     "url": "https://eplus.jp/sf/detail/2950550001-P0030013",
-     "note": "開始 12:00／締切 23:59"
-    },
-    {
-     "label": "先着一般発売",
-     "start": "2026-11-26",
-     "end": "2026-12-29",
-     "url": "https://eplus.jp/circuscircus/",
-     "note": "11/26 12:00〜12/29 23:59"
-    },
-    {
-     "label": "先着早割",
-     "start": "2026-11-11",
-     "end": "2026-11-25",
-     "url": "https://eplus.jp/circuscircus/",
-     "note": "受付終了"
-    },
-    {
-     "label": "一般発売（先着）",
-     "start": "2026-11-26",
-     "end": "2026-12-29",
-     "url": "https://eplus.jp/circuscircus/"
-    }
-   ],
-   "lineup_checked": "2026-12-29",
-   "lineup": [
-    "BabyNyca",
-    "e5",
-    "Jairo nark",
-    "Jellyy",
-    "ksr:3",
-    "kZm",
-    "lil soft tennis",
-    "Lucas",
-    "Manaka",
-    "ODETRASH",
-    "Sad Kid Yaz",
-    "Saggypants Shimba",
-    "Saren",
-    "VERRY SMoL",
-    "Age Factory",
-    "aryy",
-    "gummyboy",
-    "kegon",
-    "RYON4",
-    "lilbesh ramko",
-    "Filix王",
-    "Worldwide Skippa",
-    "yvnlaz"
-   ],
-   "lineup_days": {
-    "2026-12-30": [
-     "BabyNyca",
-     "e5",
-     "Jairo nark",
-     "Jellyy",
-     "ksr:3",
-     "kZm",
-     "lil soft tennis",
-     "Lucas",
-     "Manaka",
-     "ODETRASH",
-     "Sad Kid Yaz",
-     "Saggypants Shimba",
-     "Saren",
-     "VERRY SMoL",
-     "Age Factory",
-     "aryy",
-     "gummyboy",
-     "kegon",
-     "RYON4",
-     "lilbesh ramko",
-     "Filix王",
-     "Worldwide Skippa",
-     "yvnlaz"
-    ]
-   }
-  },
-  {
    "name": "LIVE DI:GA JUDGEMENT 2026",
    "start": "2026-12-30",
    "end": "2026-12-31",
@@ -19921,28 +20483,6 @@
      "start": "2026-12-05",
      "url": "http://livedigajudgement.net",
      "note": "10:00〜。イープラス・チケットぴあ・ローソンチケット。1人4枚まで"
-    }
-   ]
-  },
-  {
-   "name": "AUF Booth 2026 -End of the year- in 岡崎額田NNF",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "pref": "愛知県",
-   "venue": "NNF-Nukata Nature Field（愛知県）",
-   "status": "unknown",
-   "source_url": "https://festival-life.com/festival/aufbooth_2026-2",
-   "lineup_checked": "2026-12-28",
-   "note": "会場住所：愛知県岡崎市石原町宮ノ入30（festival-life 掲載）。告知は主催のX・Instagramのみで公式サイトは見当たらない。出演者はぴあ・festival-life とも記載なし（2026-12-14）",
-   "lineup": [],
-   "ticket_name": "チケットぴあ",
-   "ticket_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671638",
-   "sales": [
-    {
-     "label": "一般発売（チケットぴあ）",
-     "end": "2026-12-29",
-     "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671638",
-     "note": "販売中。12/29 23:59まで。開始日は記載なし。入場券・駐車券・キャンプサイト券"
     }
    ]
   },
@@ -20659,12 +21199,11 @@
     "ルルネージュ",
     "ワガママなラストノート",
     "わーすた",
-    "Menkoiガールズ",
     "unFinale Tokyo",
     "ROOKEY♡ROOKEYS"
    ],
    "source_url": "https://atjam.jp/event/detail/tiTO9j6w3z9hT2sWycKH",
-   "lineup_checked": "2026-12-27",
+   "lineup_checked": "2026-12-31",
    "venue": "Zepp DiverCity(TOKYO)／ダイバーシティ東京 プラザ フェスティバル広場",
    "official_url": "https://atjam.jp/event/detail/tiTO9j6w3z9hT2sWycKH",
    "image": "https://atjam.jp/ogp.png",
@@ -21630,7 +22169,7 @@
      "かのやカンパチロウ（OA）"
     ]
    },
-   "lineup_checked": "2026-12-27",
+   "lineup_checked": "2026-12-31",
    "sales": [
     {
      "label": "1次販売（e+）",
@@ -21734,7 +22273,7 @@
     "KRD8"
    ],
    "source_url": "https://eplus.jp/kolokol_eden",
-   "lineup_checked": "2026-12-27",
+   "lineup_checked": "2026-12-31",
    "sales": [
     {
      "label": "一般発売",
@@ -22070,7 +22609,7 @@
     "バックドロップシンデレラ"
    ],
    "source_url": "https://thickfestival.com/",
-   "lineup_checked": "2026-12-27",
+   "lineup_checked": "2026-12-31",
    "venue": "CLUB CITTA'（川崎）",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/thickfestival/",
@@ -22914,18 +23453,18 @@
    "pref": "茨城県",
    "status": "lineup",
    "source_url": "https://www.town.oarai.lg.jp/news/oaraimusicfestival2027/",
-   "lineup_checked": "2026-12-26",
+   "lineup_checked": "2026-12-31",
    "venue": "トヨペットスマイルホール大洗",
    "lineup": [
     "KEN EBISAWA",
-    "藤良太",
     "BxAxG",
-    "工藤たける"
+    "工藤たける",
+    "藤良多"
    ],
    "lineup_days": {
     "2027-01-17": [
      "KEN EBISAWA",
-     "藤良太",
+     "藤良多",
      "BxAxG",
      "工藤たける"
     ]
@@ -22952,12 +23491,12 @@
    "start": "2027-01-17",
    "end": "2027-01-17",
    "pref": "東京都",
-   "venue": "新宿歌舞伎町の複数会場",
+   "venue": "新宿ライブハウス8会場（総合受付：club SCIENCE）",
    "official_url": "https://note.com/melodyline201610/",
    "status": "lineup",
-   "source_url": "https://fes.ragnet.co.jp/music-festival-winter/7",
+   "source_url": "https://livepocket.jp/e/melodyline20270117",
    "image": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_5-043439195e40e86fd7641a3a1daf982637d77ec6f14b67d3fc98ab92374404ac.png",
-   "lineup_checked": "2026-12-18",
+   "lineup_checked": "2026-12-31",
    "lineup": [
     "AKAMONE",
     "Almi",
@@ -23032,9 +23571,36 @@
     "あれくん",
     "弁天ランド",
     "琳子",
-    "95"
+    "95",
+    "ARISA",
+    "AftrCoAst",
+    "Cosmic Mauve",
+    "HALLEY",
+    "NEPPA",
+    "アヤセミサキ",
+    "かいじゅうと花束",
+    "叶芽フウカ",
+    "我生",
+    "こどもの揺れかた",
+    "サカグチアミ",
+    "人装美人",
+    "すず",
+    "青空",
+    "ドロップワンドル",
+    "ニシナオキ",
+    "やさしいみらい"
    ],
-   "sales": []
+   "sales": [
+    {
+     "label": "一般発売（先着）",
+     "start": "2026-10-20",
+     "end": "2027-01-17",
+     "url": "https://livepocket.jp/e/melodyline20270117",
+     "note": "10/20 20:00〜1/17 1:00。前売4,500円、学割3,500円、別途ドリンク700円"
+    }
+   ],
+   "ticket_name": "LivePocket",
+   "ticket_url": "https://livepocket.jp/e/melodyline20270117"
   },
   {
    "name": "八丈島文化フェスティバル",
@@ -23045,7 +23611,7 @@
    "official_url": "https://8jobunka.jimdofree.com/",
    "status": "unknown",
    "source_url": "https://8jobunka.jimdofree.com/",
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "lineup": [],
    "note": "第37回。舞台部門 1/17（第1部10:00／第2部13:00／第3部14:35開演）。賛助入場料500円（高校生以下無料）。作品展部門は1/9〜11、八丈町民ギャラリー＆商工会研修室（入場無料）。出演団体の記載なし",
    "sales": []
@@ -23575,7 +24141,7 @@
     }
    ],
    "image": "https://niigatajazzstreet--com.a07.cms-login.site/_file/ja/file/1/file/",
-   "lineup_checked": "2026-12-26",
+   "lineup_checked": "2026-12-31",
    "lineup": [
     "はやかわよしこQuartet",
     "有地裕之トリオ",
@@ -23720,7 +24286,8 @@
     "Salvador",
     "JUST FINE DAY!",
     "スイングハードジャズオーケストラ",
-    "荒井武浩トリオ+かよ"
+    "荒井武浩トリオ+かよ",
+    "小松原崇・小林櫂"
    ],
    "note": "1/22（金）は前夜祭（りゅーとぴあ劇場 19:00〜21:00、出演者は未記載）。本祭は 1/23（土）、全31会場（公式スケジュールの記載）。出演者は公式のスケジュール（/jazzstreet/）に会場別で掲載（地元の出演者多数、変更の可能性あり）。フリーパス1日2,000円（ドリンク券500円付、前売・当日共通）、中学生以下無料",
    "lineup_days": {
@@ -23868,7 +24435,8 @@
      "Salvador",
      "JUST FINE DAY!",
      "スイングハードジャズオーケストラ",
-     "荒井武浩トリオ+かよ"
+     "荒井武浩トリオ+かよ",
+     "小松原崇・小林櫂"
     ]
    }
   },
@@ -24187,7 +24755,7 @@
    "status": "unknown",
    "source_url": "https://rifunosu.jp/event/3939/",
    "lineup": [],
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "image": "https://rifunosu.jp/wp-content/uploads/2026/12/ce7d543cb689b5c6b3bfa46837083f24.jpeg",
    "note": "RIFU MUSIC FES.2027。10:00〜17:30、入場無料。事前に申し込んだ地域の人がダンスや音楽を披露する催しで、出演者名の掲載なし。キッチンカー出店予定",
    "sales": []
@@ -24260,15 +24828,80 @@
    "start": "2027-01-23",
    "end": "2027-01-24",
    "pref": "埼玉県",
-   "status": "unknown",
-   "lineup": [],
-   "lineup_checked": "2026-12-30",
+   "status": "lineup",
+   "lineup": [
+    "万華鏡",
+    "Luana",
+    "マミーズ",
+    "カスタネットⅡ＆ミニバンド",
+    "４hearts",
+    "Tack-Me",
+    "八重泉",
+    "GLANZ-V",
+    "M'ｓ Ｆａｃｔｏｒｙ",
+    "けんちゃん",
+    "音楽サークルスタジオN.E.J.I",
+    "ばーりー556",
+    "グリグロ",
+    "Lemon Lime",
+    "５LDK",
+    "ド田舎しずか・のどか",
+    "HY-BRID",
+    "Sween",
+    "Sana＆Nobu",
+    "トリオ of ３ジ",
+    "元祖STAR＆LEGEND",
+    "ARAN",
+    "ＯＬＤ ＣＲＯＷ",
+    "かむな",
+    "南極Ⅱ号",
+    "Ｅｎｅｒｇｙ Ｆｌｏｗ",
+    "Miwa",
+    "Ti-Band",
+    "キャッスル オブ チャイルド"
+   ],
+   "lineup_checked": "2026-12-31",
    "source_url": "https://www.ageo-kousya.or.jp/event/detail.php?eid=00081&fa_page=ikosu",
-   "note": "各日10:00開場／10:30開演、18:00ごろ終了予定。観覧無料、各286人（先着順）。一般公募の市民アーティスト31組によるライブ（出演者一覧は施設の公式ページ）",
+   "note": "各日10:00開場／10:30開演、18:00ごろ終了予定。観覧無料、各286人（先着順）。一般公募の市民アーティスト31組によるライブ（出演者は一部省略。全31組の一覧は施設の公式ページ）",
    "sales": [],
    "venue": "イコス上尾 ホール（埼玉県上尾市）",
    "official_url": "https://www.ageo-kousya.or.jp/event/detail.php?eid=00081&fa_page=ikosu",
-   "image": "https://www.ageo-kousya.or.jp/assets/img/shared/ogp.jpg"
+   "image": "https://www.ageo-kousya.or.jp/assets/img/shared/ogp.jpg",
+   "lineup_days": {
+    "2027-01-23": [
+     "万華鏡",
+     "Luana",
+     "マミーズ",
+     "カスタネットⅡ＆ミニバンド",
+     "４hearts",
+     "Tack-Me",
+     "八重泉",
+     "GLANZ-V",
+     "M'ｓ Ｆａｃｔｏｒｙ",
+     "けんちゃん",
+     "音楽サークルスタジオN.E.J.I",
+     "ばーりー556",
+     "グリグロ",
+     "Lemon Lime",
+     "５LDK"
+    ],
+    "2027-01-24": [
+     "ド田舎しずか・のどか",
+     "HY-BRID",
+     "Sween",
+     "Sana＆Nobu",
+     "トリオ of ３ジ",
+     "元祖STAR＆LEGEND",
+     "ARAN",
+     "ＯＬＤ ＣＲＯＷ",
+     "かむな",
+     "南極Ⅱ号",
+     "Ｅｎｅｒｇｙ Ｆｌｏｗ",
+     "Miwa",
+     "Ti-Band",
+     "キャッスル オブ チャイルド"
+    ]
+   }
   },
   {
    "name": "NOBROCK FES 2027 ～この夢に、賭けてみろ。～",
@@ -24366,7 +24999,7 @@
    "image": "https://freehoudaicalling.com/wp-content/uploads/2024/09/ff.jpg"
   },
   {
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "name": "Anything Allright Festival",
    "start": "2027-01-24",
    "end": "2027-01-24",
@@ -24390,7 +25023,7 @@
    "note": "第19回。入場無料。開場12:45／開演13:00。出演者の記載なし",
    "lineup": [],
    "status": "unknown",
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "venue": "新宮市文化複合施設「丹鶴ホール」文化ホール",
    "official_url": "https://www.shingu-bunka.jp/event/40473/",
    "sales": []
@@ -24440,7 +25073,7 @@
   },
   {
    "name": "HERO GATE",
-   "start": "2027-01-24",
+   "start": "2027-01-22",
    "end": "2027-01-24",
    "pref": "東京都",
    "venue": "代々木公園野外ステージ・特設ステージ",
@@ -24462,7 +25095,6 @@
     "宵越しのアンサンブル",
     "@onefive",
     "THE ENCORE",
-    "いつかの夜に僕たちが、、",
     "サイレントフィルム",
     "XINXIN",
     "手羽先センセーション",
@@ -24471,20 +25103,122 @@
     "ファーストプレイリスト",
     "MAGICAL SPEC",
     "RealRomantic",
-    "Lastmira"
+    "Lastmira",
+    "ESPICE/REAL AKIBA BOYZ",
+    "神楽SCOPE",
+    "佐藤三兄弟",
+    "福本大晴",
+    "龍(REAL AKIBA BOYZ)",
+    "JAM HEADS",
+    "手島章斗",
+    "ハリウリサ",
+    "真凛",
+    "浪漫革命",
+    "パンプキンポテトフライ",
+    "青春CYBER",
+    "双極スペクトラム",
+    "とぅーし(REAL AKIBA BOYZ)",
+    "BAKUCHU",
+    "BANGERS",
+    "100STARS",
+    "GALEDGE.",
+    "FULL FRAME",
+    "└BHNX┘",
+    "WhoAreYou?",
+    "POP HOPPER",
+    "ARTiQ",
+    "いつかの夜に僕たちが、",
+    "野島樺乃",
+    "Maison de Queen",
+    "結城りな",
+    "BudLaB"
    ],
    "sales": [
     {
-     "label": "一般発売",
+     "label": "1/24 チケットぴあ 一般発売",
+     "start": "2026-12-24",
      "end": "2027-01-23",
-     "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208"
+     "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
+     "note": "12/24 18:00〜"
+    },
+    {
+     "label": "1/24 一般販売（TIGET）",
+     "start": "2026-12-18",
+     "end": "2027-01-23",
+     "url": "https://tiget.net/events/532415",
+     "note": "12/18 18:00〜1/23 23:59"
+    },
+    {
+     "label": "1/23 一般販売（TIGET）",
+     "start": "2026-12-25",
+     "end": "2027-01-22",
+     "url": "https://tiget.net/events/540227",
+     "note": "12/25 18:00〜1/22 23:59"
     }
    ],
    "ticket_name": "チケットぴあ",
    "ticket_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
    "source_url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2673208",
-   "lineup_checked": "2026-12-25",
-   "image": "https://herogate.jp/2027-1/assets/img/ogp.jpg"
+   "lineup_checked": "2026-12-31",
+   "image": "https://herogate.jp/2027-1/assets/img/ogp.jpg",
+   "lineup_days": {
+    "2027-01-23": [
+     "ESPICE/REAL AKIBA BOYZ",
+     "神楽SCOPE",
+     "佐藤三兄弟",
+     "福本大晴",
+     "龍(REAL AKIBA BOYZ)",
+     "JAM HEADS",
+     "手島章斗",
+     "ハリウリサ",
+     "真凛",
+     "浪漫革命",
+     "パンプキンポテトフライ",
+     "青春CYBER",
+     "双極スペクトラム",
+     "とぅーし(REAL AKIBA BOYZ)",
+     "BAKUCHU",
+     "BANGERS",
+     "100STARS",
+     "GALEDGE.",
+     "FULL FRAME",
+     "└BHNX┘",
+     "WhoAreYou?",
+     "POP HOPPER",
+     "ARTiQ"
+    ],
+    "2027-01-24": [
+     "ARCANA PROJECT",
+     "稲場愛香",
+     "カラフルスクリーム",
+     "可憐なアイボリー",
+     "鈴木萌花",
+     "ドラマチックレコード",
+     "フルコース",
+     "WHITE SCORPION",
+     "前橋ウィッチーズ",
+     "Root mimi",
+     "REIRIE",
+     "宵越しのアンサンブル",
+     "LinQ",
+     "@onefive",
+     "THE ENCORE",
+     "いつかの夜に僕たちが、",
+     "サイレントフィルム",
+     "XINXIN",
+     "手羽先センセーション",
+     "野島樺乃",
+     "hakanai",
+     "HelloYouth",
+     "ファーストプレイリスト",
+     "MAGICAL SPEC",
+     "Maison de Queen",
+     "結城りな",
+     "RealRomantic",
+     "BudLaB",
+     "Lastmira"
+    ]
+   }
   },
   {
    "name": "murffin night in TOKYO",
@@ -24580,7 +25314,7 @@
    ],
    "source_url": "https://spice.eplus.jp/articles/350806",
    "note": "オールナイト（23:30〜5:00頃）。ライブ・お笑い・DJの混合イベント。20歳未満入場不可。公式サイトは無くSNSのみ",
-   "lineup_checked": "2026-12-25"
+   "lineup_checked": "2026-12-31"
   },
   {
    "name": "FUKUOKA MUSIC FES.2027 supported by Trunk",
@@ -24740,13 +25474,13 @@
    "status": "unknown",
    "lineup": [],
    "source_url": "https://www.riviera.co.jp/npo_mirai/event/loveocean07_2026_schedule/",
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "venue": "リビエラ逗子マリーナ（神奈川県）",
    "note": "主催の日程では1/30は「海のシンポジウム」（時間未定）。音楽フェスとしての開催告知は確認できない（2026-12-26）",
    "sales": []
   },
   {
-   "lineup_checked": "2026-12-25",
+   "lineup_checked": "2026-12-31",
    "name": "UNDER FLOWER FESTIVAL Vol.3",
    "start": "2027-01-30",
    "end": "2027-01-30",
@@ -24788,7 +25522,7 @@
      "Kanetsugu Tanaka"
     ]
    },
-   "venue": "CLUB SEATA/他（吉祥寺）",
+   "venue": "吉祥寺CLUB SEATA／吉祥寺Warp",
    "ticket_name": "イープラス",
    "ticket_url": "https://eplus.jp/sf/detail/4569030001-P0030001",
    "sales": [
@@ -25070,7 +25804,7 @@
     "AS undecide",
     "RisGrasyu"
    ],
-   "source_url": "https://fes.ragnet.co.jp/rock-festival/3",
+   "source_url": "https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/seisyonen/1006601/1035003/index.html",
    "lineup_checked": "2026-12-26",
    "venue": "相模原市民会館ホール",
    "official_url": "https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/seisyonen/1006601/1035003/index.html",
@@ -26520,7 +27254,7 @@
    "status": "unknown",
    "source_url": "https://aomori-tourism.com/event/detail_9789.html",
    "lineup": [],
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "image": "https://aomori-tourism.com/lsc/upfile/spot/0000/9789/9789_1_l.png",
    "note": "観光協会ページの開催日（2/7）と時間欄（24日・25日）が合わない。日程は要確認（2026-12-21）"
   },
@@ -26531,7 +27265,7 @@
    "pref": "東京都",
    "status": "unknown",
    "lineup": [],
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "source_url": "https://www.k-mil.gr.jp/bunka-souzou/event/band_fest_2027.html",
    "note": "2027は「アコースティック編」。本番2/7（リハ2/6）。出演バンドは募集（12/20締切）後で未発表",
    "sales": [],
@@ -27020,7 +27754,7 @@
    "status": "unknown",
    "source_url": "https://www.heavensrock.com/utsunomiya/schedule/2027-02-11/",
    "lineup": [],
-   "lineup_checked": "2026-12-30",
+   "lineup_checked": "2026-12-31",
    "note": "栃木県内の高校生だけのサーキット（HOMETOWN YOUTH'27）。開場11:00／開演11:30。前売1,000円（ドリンク代別500円）"
   },
   {
@@ -31295,6 +32029,13 @@
      "end": "2026-12-13",
      "url": "https://w.pia.jp/t/domannaka2027/",
      "note": "11/22 正午〜12/13 正午。通行手形（入場券）8,000円／駐車場付き10,000円（BARKS 2026-11-22 の記事で確認）"
+    },
+    {
+     "label": "一般販売",
+     "start": "2026-12-27",
+     "end": "2027-03-16",
+     "url": "https://eplus.jp/sf/detail/4439820001-P0030002P021001",
+     "note": "12/27 正午〜。締切はe+ 3/16 18:00、ぴあ 3/11 23:59、ローチケ 3/11 23:00"
     }
    ],
    "lineup_checked": "2026-12-29",
@@ -37557,12 +38298,44 @@
    "end": "2027-01-11",
    "pref": "東京都",
    "venue": "神田明神ホール",
-   "status": "unknown",
+   "status": "lineup",
    "ticket_name": "TIGET",
    "ticket_url": "https://tiget.net/events/540753",
    "source_url": "https://tiget.net/events/540753",
-   "lineup": [],
-   "lineup_checked": "2026-12-30"
+   "lineup": [
+    "かすみ草とステラ",
+    "シャニムニ=パレード",
+    "シャルロット",
+    "chuLa",
+    "ドレスコード",
+    "Pastel Closet",
+    "MAGICAL SPEC",
+    "アイドルカレッジ",
+    "AQUAPLANET",
+    "君に、胸キュン。",
+    "17秒前の瞬きに光を",
+    "STAiNY",
+    "NO SEED",
+    "ハルニシオン"
+   ],
+   "lineup_checked": "2026-12-31",
+   "note": "1部 12:40開演／2部 16:45開演。各部とも前方8,000円・通常4,000円（ドリンク代別）",
+   "sales": [
+    {
+     "label": "一般発売（カード決済）",
+     "start": "2026-11-27",
+     "end": "2027-01-11",
+     "url": "https://tiget.net/events/540753",
+     "note": "11/27 19:00〜1/11 11:00"
+    },
+    {
+     "label": "一般発売（コンビニ決済）",
+     "start": "2026-11-27",
+     "end": "2027-01-07",
+     "url": "https://tiget.net/events/540753",
+     "note": "11/27 19:00〜1/7 23:59"
+    }
+   ]
   },
   {
    "name": "KAWAII PARTY CIRCUIT（2027年1月）",
@@ -38249,13 +39022,13 @@
  "artist_status": {
   "Hi-STANDARD": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "Mrs. GREEN APPLE": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "back number": {
    "state": "ok",
@@ -38285,7 +39058,7 @@
   },
   "HEY-SMITH": {
    "state": "ok",
-   "checked": "2026-12-30T20:14:02+09:00",
+   "checked": "2026-12-31T07:11:05+09:00",
    "news_checked": "2026-12-27T07:12:33+09:00"
   },
   "マキシマム ザ ホルモン": {
@@ -38310,29 +39083,29 @@
   },
   "SHANK": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00",
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00",
    "note": "2026-11-25 福岡 BEAT STATION の中止分は、2027-05-19（水）同会場に振替（公式NEWS 2026-12-10）。登録済み"
   },
   "ROTTENGRAFFTY": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "SiM": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "[Alexandros]": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "RADWIMPS": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "a flood of circle": {
    "state": "ok",
@@ -38351,7 +39124,7 @@
   },
   "TenTwenty": {
    "state": "ok",
-   "checked": "2026-12-30T20:14:02+09:00",
+   "checked": "2026-12-31T07:11:05+09:00",
    "news_checked": "2026-12-27T07:12:33+09:00"
   },
   "Wienners": {
@@ -38403,12 +39176,12 @@
   },
   "久石譲": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "福山雅治": {
    "state": "ok",
-   "checked": "2026-12-30T20:14:02+09:00",
+   "checked": "2026-12-31T07:11:05+09:00",
    "news_checked": "2026-12-27T07:12:33+09:00"
   },
   "竹内まりや": {
@@ -38428,8 +39201,8 @@
   },
   "バブルガム・ブラザーズ": {
    "state": "no_events",
-   "checked": "2026-12-30T20:14:02+09:00",
-   "news_checked": "2026-12-28T20:09:16+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   },
   "Bro.KORN": {
    "state": "no_events",
@@ -38458,13 +39231,13 @@
   },
   "『ユイカ』": {
    "state": "ok",
-   "checked": "2026-12-30T20:14:02+09:00",
+   "checked": "2026-12-31T07:11:05+09:00",
    "news_checked": "2026-12-27T07:12:33+09:00"
   },
   "SixTONES": {
    "state": "ok",
-   "checked": "2026-12-29T07:10:46+09:00",
-   "news_checked": "2026-12-29T07:10:46+09:00"
+   "checked": "2026-12-31T07:11:05+09:00",
+   "news_checked": "2026-12-31T07:11:05+09:00"
   }
  }
 }
