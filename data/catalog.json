@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:12:17+09:00",
+ "updated": "2027-01-01T20:11:54+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -1743,6 +1743,14 @@
      "kind": "フェス",
      "venue": "仙台PIT（宮城県）",
      "source_url": "https://eplus.jp/sf/detail/2766980001-P0030006",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "コカフェス2027（Kagoshima見っどナイト presents）（2/21）",
+     "kind": "フェス",
+     "venue": "SSプラザせんだい（鹿児島県）",
+     "source_url": "https://www.kts-tv.co.jp/kokafes2027/",
      "confidence": "high"
     }
    ]
@@ -3657,6 +3665,22 @@
      "kind": "フェス",
      "venue": "国営みちのく杜の湖畔公園 北地区 エコキャンプみちのく（宮城県）",
      "source_url": "https://www.arabaki.com/lineup/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-11-27",
+     "title": "SAITAMA ROCK FESTIVAL \"SAI\" 2027（11/27）",
+     "kind": "フェス",
+     "venue": "GMOアリーナさいたま（埼玉県）",
+     "source_url": "https://sai-fes.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-11-28",
+     "title": "SAITAMA ROCK FESTIVAL \"SAI\" 2027（11/28）",
+     "kind": "フェス",
+     "venue": "GMOアリーナさいたま（埼玉県）",
+     "source_url": "https://sai-fes.jp",
      "confidence": "high"
     }
    ]
@@ -11043,6 +11067,14 @@
      "venue": "国立代々木競技場 第一体育館（東京都）",
      "source_url": "https://festival-life.com/169315",
      "confidence": "high"
+    },
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
     }
    ]
   },
@@ -12065,6 +12097,14 @@
      "kind": "フェス",
      "venue": "名古屋 新栄・栄・大須のライブハウス15会場以上（愛知県）",
      "source_url": "http://derarockfes.radcreation.jp",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-07",
+     "title": "ゼロフェス2027（大阪）",
+     "kind": "フェス",
+     "venue": "GORILLA HALL OSAKA（大阪府）",
+     "source_url": "https://www.billboard-japan.com/d_news/detail/168645/2",
      "confidence": "high"
     },
     {
@@ -43506,6 +43546,14 @@
    "aliases": [],
    "events": [
     {
+     "date": "2027-02-21",
+     "title": "コカフェス2027（Kagoshima見っどナイト presents）（2/21）",
+     "kind": "フェス",
+     "venue": "SSプラザせんだい（鹿児島県）",
+     "source_url": "https://www.kts-tv.co.jp/kokafes2027/",
+     "confidence": "high"
+    },
+    {
      "date": "2027-04-27",
      "title": "ASOBIEXPO OSAKA 2027",
      "kind": "フェス",
@@ -55203,6 +55251,110 @@
      "kind": "フェス",
      "venue": "古町・万代周辺の各会場（新潟県）",
      "source_url": "https://niigatajazzstreet.com/",
+     "confidence": "high"
+    }
+   ]
+  },
+  "青葉市子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Elephant Gym": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OGRE YOU ASSHOLE": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "大貫妙子": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "小袋成彬": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TOWA TEI": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Lamp": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-05-15",
+     "title": "CIRCLE'27（5/15・16のどちらか。日割り未発表）",
+     "kind": "フェス",
+     "venue": "海の中道海浜公園 野外劇場（福岡県）",
+     "source_url": "http://circle.fukuoka.jp",
+     "confidence": "high"
+    }
+   ]
+  },
+  "harha": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-07",
+     "title": "ゼロフェス2027（大阪）",
+     "kind": "フェス",
+     "venue": "GORILLA HALL OSAKA（大阪府）",
+     "source_url": "https://www.billboard-japan.com/d_news/detail/168645/2",
      "confidence": "high"
     }
    ]
