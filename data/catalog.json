@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:11:54+09:00",
+ "updated": "2027-01-02T20:08:46+09:00",
  "artists": {
   "Saucy Dog": {
    "aliases": [
@@ -1772,6 +1772,14 @@
      "kind": "フェス",
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
      "confidence": "high"
     },
     {
@@ -7093,6 +7101,14 @@
   "Hammer Head Shark": {
    "aliases": [],
    "events": [
+    {
+     "date": "2027-02-28",
+     "title": "Hyper Luv Pop 2027",
+     "kind": "フェス",
+     "venue": "心斎橋 SUNHALL／ANIMA／Pangea／火影／iiie（5会場サーキット）（大阪府）",
+     "source_url": "https://liveanima.jp/live/gig/hyper-luv-pop-2027",
+     "confidence": "high"
+    },
     {
      "date": "2027-04-10",
      "title": "SYNCHRONICITY' Wonder Vision（4/10）",
@@ -13015,6 +13031,14 @@
      "venue": "幕張メッセ 国際展示場 1～3ホール（千葉）",
      "source_url": "https://www.ragnet.co.jp/rock-festival",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
     }
    ]
   },
@@ -18135,6 +18159,14 @@
      "kind": "フェス",
      "venue": "SUNHALL・SUNHALL WEST・ANIMA・BRONZE・新神楽（大阪府）",
      "source_url": "https://byebyehand.com/live/pot-presents-dynamite-hustle-brotherz-2027/",
+     "confidence": "high"
+    },
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
      "confidence": "high"
     }
    ]
@@ -38670,6 +38702,14 @@
      "venue": "KBSホール（京都府）",
      "source_url": "https://kinopo.jp/pofes27/",
      "confidence": "high"
+    },
+    {
+     "date": "2027-02-28",
+     "title": "Hyper Luv Pop 2027",
+     "kind": "フェス",
+     "venue": "心斎橋 SUNHALL／ANIMA／Pangea／火影／iiie（5会場サーキット）（大阪府）",
+     "source_url": "https://liveanima.jp/live/gig/hyper-luv-pop-2027",
+     "confidence": "high"
     }
    ]
   },
@@ -55355,6 +55395,110 @@
      "kind": "フェス",
      "venue": "GORILLA HALL OSAKA（大阪府）",
      "source_url": "https://www.billboard-japan.com/d_news/detail/168645/2",
+     "confidence": "high"
+    }
+   ]
+  },
+  "天国注射": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-28",
+     "title": "Hyper Luv Pop 2027",
+     "kind": "フェス",
+     "venue": "心斎橋 SUNHALL／ANIMA／Pangea／火影／iiie（5会場サーキット）（大阪府）",
+     "source_url": "https://liveanima.jp/live/gig/hyper-luv-pop-2027",
+     "confidence": "high"
+    }
+   ]
+  },
+  "Baby smoker": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BURGER-G": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "BUZZ THE BEARS": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "MARIO2BLOOK": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "OVER ARM THROW": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "TOYSNAIL": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
+     "confidence": "high"
+    }
+   ]
+  },
+  "YOSHIYAxxx": {
+   "aliases": [],
+   "events": [
+    {
+     "date": "2027-02-21",
+     "title": "HOTSQUALL presents ONION ROCK FESTIVAL 2027",
+     "kind": "フェス",
+     "venue": "新宿LOFT（東京都）",
+     "source_url": "https://eplus.jp/sf/detail/4642620001-P0030001",
      "confidence": "high"
     }
    ]
